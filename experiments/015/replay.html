@@ -1,0 +1,43 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>015 | 미리 심은 기억</title>
+<style>body{background:#101921;color:#ecf1ec;margin:4vh auto;width:min(94%,920px);font:16px/1.65 system-ui}small{color:#82dbc1;letter-spacing:2px}h1{margin:8px 0}main{display:grid;grid-template-columns:1fr 1fr;gap:14px}section{padding:12px;background:#1c2932;border-radius:14px}canvas{display:block;width:100%;margin:6px auto}button{font:inherit;background:#314757;color:white;border:0;border-radius:6px;padding:6px 12px;margin:4px;cursor:pointer}input{width:100%;accent-color:#82dbc1}p{color:#bed0d6}b{color:#f6c47f}@media(max-width:620px){body{font-size:14px}section{padding:5px}h1{font-size:23px}}</style>
+<small>DECALCO-LOGICAL / 015</small><h1>가 본 적 없는 곳에 기억을 심으면</h1>
+<p>81×81 공간에서 첫 열을 지난 뒤 아직 가지 않은 칸에 표시를 심습니다. 주황 점은 미리 쓴 표시, 흰 점은 지금 위치입니다. 아래에서 마지막 두 줄을 비교해 보세요.</p>
+<label>미리 쓴 표시 <b id=count></b>개 · 방문 <b id=save></b>회 절약<input type=range id=k min=0 max=80 value=80></label>
+<main><section>정상 · 6,722회<canvas id=a width=486 height=486></canvas><output id=x></output></section><section>미리 표시 · <span id=finish></span>회<canvas id=b width=486 height=486></canvas><output id=y></output></section></main>
+<label>방문 순번 <b id=num></b><input type=range id=t min=1 max=6722 value=6562></label>
+<button id=play>재생</button><button onclick="seek(82)">시작 위치</button><button onclick="seek(6722-2*k.value)">오른쪽 완주</button><button onclick="seek(6722)">끝</button>
+<p>출발 칸을 1로 셉니다. 표시를 쓰는 데 이동 한 번과 같은 비용이 든다면 절약한 만큼 준비 비용이 들어요.</p>
+<script>
+const el=id=>document.getElementById(id),k=el('k'),t=el('t')
+function path(turns){
+ let grid=new Uint8Array(6561),markers=[],seen=new Set(),route=[],x=0,y=0,d=0
+ for(let i=0;i<turns;i++){
+ const p=(80-turns+i)*81+(i%2?1:80)
+ for(let j of [p,p+81]){markers.push(j);grid[j]=i%2?1:2}
+ }
+ while(seen.size<6561&&route.length<6723){
+ let j=y*81+x;seen.add(j);route.push(j)
+ d=(d+[0,1,-1,0][grid[j]]+4)%4;grid[j]=(grid[j]+1)%4
+ x=(x+[0,1,0,-1][d]+81)%81;y=(y+[1,0,-1,0][d]+81)%81
+ }
+ if(route.length!==6722-2*turns)throw Error('coverage')
+ return {route,markers}
+}
+const left=path(0);let right,timer
+function paint(id,stats,{route,markers},n){
+ let c=el(id).getContext('2d'),a=route.slice(0,n),s=new Set(a)
+ function dot(p){c.fillRect(p%81*6,480-Math.floor(p/81)*6,5,5)}
+ c.fillStyle='#101921';c.fillRect(0,0,486,486)
+ c.fillStyle=id==='a'?'#739ed6':'#78dabc';s.forEach(dot)
+ c.fillStyle='#ffb15d';if(n>81)markers.filter(p=>!s.has(p)).forEach(dot)
+ c.fillStyle='white';dot(a.at(-1))
+ el(stats).textContent='남은 칸 '+(6561-s.size)+' · 재방문 '+(a.length-s.size)
+}
+function draw(){let n=+t.value;el('num').textContent=n;paint('a','x',left,n);paint('b','y',right,n)}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='재생'}
+function seek(n){stop();t.value=n;draw()}
+k.oninput=()=>{right=path(+k.value);el('count').textContent=el('save').textContent=2*k.value;el('finish').textContent=right.route.length;seek(right.route.length)}
+t.oninput=()=>seek(t.value)
+el('play').onclick=()=>{if(timer)return stop();if(+t.value>=right.route.length)t.value=1;el('play').textContent='정지';timer=setInterval(()=>{t.value=Math.min(6722,+t.value+(+t.value<6400?38:3));draw();if(+t.value>=6722)stop()},35)}
+k.oninput()
+</script></html>
