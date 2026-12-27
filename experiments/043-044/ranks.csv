@@ -1,0 +1,776 @@
+method,fold,step,source,label,target,predicted,rank
+plain,0,1,PROCESS.md,실험 기록,experiments/README.md,daily/2026-12-27.md,2
+plain,0,2,PROCESS.md,기술 카드,discoveries/README.md,discoveries/README.md,1
+plain,0,3,PROCESS.md,응용 기록,applications/README.md,applications/README.md,1
+plain,0,4,PROCESS.md,데모,prototypes/README.md,README.md,27
+plain,0,5,PROCESS.md,벤치마크,benchmarks/README.md,experiments/017-036/README.md,5
+plain,0,6,PROCESS.md,재검토 목록,graveyard/README.md,experiments/017-036/README.md,25
+plain,0,7,PROCESS.md,라이브러리,library/README.md,discoveries/DL-001.md,3
+plain,0,8,discoveries/DL-001.md,EXP.010,experiments/README.md,discoveries/README.md,14
+plain,0,9,discoveries/DL-001.md,EXP.011의 유도와 선행 사례,experiments/011/README.md,experiments/011/README.md,1
+plain,0,10,discoveries/DL-001.md,응용 후보,applications/README.md,applications/README.md,1
+plain,0,11,discoveries/DL-001.md,데모,prototypes/README.md,PROCESS.md,27
+plain,0,12,discoveries/DL-001.md,Python 코드,library/README.md,experiments/017-036/README.md,2
+plain,0,13,discoveries/DL-001.md,이동 횟수 비교,benchmarks/README.md,benchmarks/README.md,1
+plain,0,14,discoveries/DL-001.md,실패 기록,graveyard/README.md,PROCESS.md,8
+plain,0,15,discoveries/DL-001.md,EXP.012,experiments/012/README.md,experiments/017-036/README.md,5
+plain,0,16,discoveries/DL-001.md,EXP.013,experiments/013/README.md,experiments/017-036/README.md,3
+plain,0,17,discoveries/DL-001.md,EXP.014,experiments/014/README.md,discoveries/README.md,6
+plain,0,18,discoveries/DL-001.md,EXP.015,experiments/015/README.md,experiments/017-036/README.md,7
+plain,0,19,discoveries/DL-001.md,EXP.016,experiments/016/README.md,experiments/017-036/README.md,6
+plain,0,20,discoveries/DL-001.md,EXP.017–022,experiments/017-036/README.md,experiments/017-036/README.md,1
+plain,0,21,discoveries/DL-001.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,0,22,discoveries/DL-001.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+plain,0,23,discoveries/DL-001.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+plain,0,24,discoveries/DL-001.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+plain,0,25,experiments/013/README.md,012,experiments/012/README.md,benchmarks/README.md,6
+plain,0,26,experiments/013/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+plain,0,27,experiments/037/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,0,28,experiments/037/README.md,011,experiments/011/README.md,README.md,6
+plain,0,29,experiments/041/README.md,037,experiments/037/README.md,daily/2026-12-27.md,5
+plain,0,30,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+plain,0,31,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+plain,0,32,experiments/041/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,0,33,experiments/041/README.md,042,experiments/042/README.md,daily/2026-12-27.md,4
+plain,0,34,library/README.md,시제품,prototypes/README.md,PROCESS.md,3
+plain,0,35,library/README.md,검사 방법,benchmarks/README.md,PROCESS.md,3
+plain,0,36,library/README.md,적용 한계,discoveries/DL-001.md,daily/2026-12-27.md,8
+plain,1,1,README.md,12월 27일 연구 일지 · 001–041과 공동연구 두 건,daily/2026-12-27.md,daily/2026-12-27.md,1
+plain,1,2,README.md,첫 실험 001–010,experiments/README.md,experiments/017-036/PLAN.md,2
+plain,1,3,README.md,실험 011,experiments/011/README.md,daily/2026-12-27.md,2
+plain,1,4,README.md,첫 기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+plain,1,5,README.md,experiments,experiments/README.md,experiments/011/README.md,17
+plain,1,6,README.md,discoveries,discoveries/README.md,discoveries/DL-001.md,3
+plain,1,7,README.md,applications,applications/README.md,applications/README.md,1
+plain,1,8,README.md,prototypes,prototypes/README.md,prototypes/README.md,1
+plain,1,9,README.md,benchmarks,benchmarks/README.md,benchmarks/README.md,1
+plain,1,10,README.md,library,library/README.md,library/README.md,1
+plain,1,11,README.md,graveyard,graveyard/README.md,graveyard/README.md,1
+plain,1,12,README.md,연구와 기술 이전 절차,PROCESS.md,PROCESS.md,1
+plain,1,13,README.md,012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다,experiments/012/README.md,experiments/012/README.md,1
+plain,1,14,README.md,013 · 기억을 여러 개 지우면 지연도 더해질까?,experiments/013/README.md,experiments/013/README.md,1
+plain,1,15,README.md,014 · 같은 칸을 지우거나 잘못 기록하면,experiments/014/README.md,experiments/014/README.md,1
+plain,1,16,README.md,015 · 여러 칸에 잘못된 기억을 심으면,experiments/015/README.md,experiments/015/README.md,1
+plain,1,17,README.md,016 · 표시 세 개가 서로 살려 낸 경로,experiments/016/README.md,experiments/016/README.md,1
+plain,1,18,README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+plain,1,19,README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,1,20,README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+plain,1,21,README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+plain,1,22,README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,3
+plain,1,23,README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,experiments/041/README.md,3
+plain,1,24,README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,2
+plain,1,25,README.md,042 · 세 칸으로 이기려면 왜 87번이어야 할까?,experiments/042/README.md,experiments/042/README.md,1
+plain,1,26,discoveries/DL-002.md,EXP.018,experiments/017-036/README.md,discoveries/README.md,2
+plain,1,27,discoveries/DL-002.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,1,28,discoveries/DL-002.md,EXP.037,experiments/037/README.md,experiments/017-036/README.md,4
+plain,1,29,discoveries/DL-002.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+plain,1,30,discoveries/DL-002.md,042,experiments/042/README.md,daily/2026-12-27.md,5
+plain,1,31,experiments/014/README.md,013,experiments/013/README.md,daily/2026-12-27.md,3
+plain,1,32,experiments/014/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,1,33,experiments/038/PLAN.md,015,experiments/015/README.md,README.md,8
+plain,1,34,experiments/038/PLAN.md,016,experiments/016/README.md,benchmarks/README.md,8
+plain,1,35,experiments/042/PLAN.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+plain,1,36,prototypes/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+plain,2,1,applications/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,2,2,applications/README.md,기준 출력,prototypes/README.md,PROCESS.md,14
+plain,2,3,applications/README.md,현재 비교,benchmarks/README.md,experiments/README.md,4
+plain,2,4,discoveries/README.md,DL-001 · 흔적 기반 격자 탐색,discoveries/DL-001.md,discoveries/DL-001.md,1
+plain,2,5,discoveries/README.md,DL-002 · 작은 격자에서 고른 배치의 이식,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,2,6,discoveries/README.md,연구 절차,PROCESS.md,README.md,11
+plain,2,7,experiments/015/README.md,014,experiments/014/README.md,README.md,8
+plain,2,8,experiments/015/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+plain,2,9,experiments/038/README.md,016,experiments/016/README.md,benchmarks/README.md,8
+plain,2,10,experiments/038/README.md,모형,experiments/038/PLAN.md,applications/README.md,3
+plain,2,11,experiments/038/README.md,015,experiments/015/README.md,README.md,8
+plain,2,12,experiments/038/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+plain,2,13,experiments/038/README.md,가정,experiments/038/PLAN.md,daily/2026-12-27.md,20
+plain,2,14,experiments/038/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,2,15,experiments/042/README.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+plain,2,16,experiments/042/README.md,038의 구간 계산,experiments/038/README.md,experiments/017-036/README.md,2
+plain,2,17,experiments/042/README.md,041의 경로 합산,experiments/041/README.md,experiments/017-036/README.md,3
+plain,2,18,experiments/042/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+plain,2,19,experiments/042/README.md,계획,experiments/042/PLAN.md,experiments/017-036/PLAN.md,23
+plain,2,20,experiments/042/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,2,21,experiments/042/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,2,22,experiments/042/README.md,연구소,README.md,daily/2026-12-27.md,11
+plain,3,1,benchmarks/README.md,실험 011,experiments/011/README.md,README.md,3
+plain,3,2,benchmarks/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+plain,3,3,experiments/011/README.md,DL-001 기술 카드,discoveries/DL-001.md,PROCESS.md,3
+plain,3,4,experiments/011/README.md,비교 실험,benchmarks/README.md,PROCESS.md,12
+plain,3,5,experiments/016/README.md,015,experiments/015/README.md,README.md,8
+plain,3,6,experiments/016/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,3,7,experiments/016/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+plain,3,8,experiments/016/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+plain,3,9,experiments/039/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+plain,3,10,experiments/039/README.md,016,experiments/016/README.md,benchmarks/README.md,8
+plain,3,11,experiments/039/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,3,12,experiments/README.md,연구소의 출발점,README.md,daily/2026-12-27.md,4
+plain,3,13,experiments/README.md,011,experiments/011/README.md,README.md,6
+plain,3,14,experiments/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+plain,3,15,experiments/README.md,011 · 네 번째 명령은 쓰이지 않았다,experiments/011/README.md,experiments/011/README.md,1
+plain,3,16,experiments/README.md,012 · 지운 표시와 완주 지연,experiments/012/README.md,experiments/013/README.md,4
+plain,3,17,experiments/README.md,013 · 여러 표시를 동시에 지웠을 때의 지연,experiments/013/README.md,experiments/012/README.md,2
+plain,3,18,experiments/README.md,014 · 같은 칸의 삭제와 왜곡 비교,experiments/014/README.md,experiments/014/README.md,1
+plain,3,19,experiments/README.md,015 · 잘못된 기억으로 완주 단축하기,experiments/015/README.md,experiments/015/README.md,1
+plain,3,20,experiments/README.md,016 · 거짓 기억 두세 개로 최단 경로가 가능할까?,experiments/016/README.md,experiments/017-036/README.md,2
+plain,3,21,experiments/README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+plain,3,22,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,3,23,experiments/README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+plain,3,24,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,3,25,experiments/README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+plain,3,26,experiments/README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,3
+plain,3,27,experiments/README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,experiments/041/README.md,3
+plain,3,28,experiments/README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,2
+plain,3,29,experiments/README.md,042 · 세 좌표가 결정되는 과정,experiments/042/README.md,README.md,2
+plain,4,1,daily/2026-12-27.md,실험 목록,experiments/README.md,PROCESS.md,15
+plain,4,2,daily/2026-12-27.md,연구 철학,README.md,discoveries/DL-001.md,11
+plain,4,3,daily/2026-12-27.md,001–010,experiments/README.md,discoveries/DL-002.md,10
+plain,4,4,daily/2026-12-27.md,011,experiments/011/README.md,README.md,5
+plain,4,5,daily/2026-12-27.md,012,experiments/012/README.md,benchmarks/README.md,5
+plain,4,6,daily/2026-12-27.md,013,experiments/013/README.md,discoveries/DL-002.md,2
+plain,4,7,daily/2026-12-27.md,014,experiments/014/README.md,README.md,7
+plain,4,8,daily/2026-12-27.md,015,experiments/015/README.md,README.md,7
+plain,4,9,daily/2026-12-27.md,016,experiments/016/README.md,benchmarks/README.md,7
+plain,4,10,daily/2026-12-27.md,017–036 전체 결과표,experiments/017-036/README.md,experiments/017-036/README.md,1
+plain,4,11,daily/2026-12-27.md,037,experiments/037/README.md,experiments/013/README.md,4
+plain,4,12,daily/2026-12-27.md,038,experiments/038/README.md,experiments/014/README.md,6
+plain,4,13,daily/2026-12-27.md,039,experiments/039/README.md,experiments/013/README.md,6
+plain,4,14,daily/2026-12-27.md,040,experiments/040/README.md,experiments/013/README.md,3
+plain,4,15,daily/2026-12-27.md,041,experiments/041/README.md,experiments/013/README.md,4
+plain,4,16,daily/2026-12-27.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,4,17,daily/2026-12-27.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+plain,4,18,experiments/012/README.md,011,experiments/011/README.md,README.md,6
+plain,4,19,experiments/012/README.md,DL-001 기술 카드,discoveries/DL-001.md,PROCESS.md,3
+plain,4,20,experiments/017-036/README.md,실행 전 질문과 기준,experiments/017-036/PLAN.md,daily/2026-12-27.md,3
+plain,4,21,experiments/017-036/README.md,연구소,README.md,daily/2026-12-27.md,12
+plain,4,22,experiments/017-036/README.md,기존 기술 카드,discoveries/DL-001.md,PROCESS.md,4
+plain,4,23,experiments/017-036/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,4,24,experiments/017-036/README.md,DL-002 기술 카드,discoveries/DL-002.md,PROCESS.md,2
+plain,4,25,experiments/017-036/README.md,016의 세 칸,experiments/016/README.md,experiments/017-036/PLAN.md,5
+plain,4,26,experiments/040/README.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+plain,4,27,experiments/040/README.md,011,experiments/011/README.md,README.md,6
+plain,4,28,experiments/040/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+plain,4,29,experiments/040/README.md,041의 세 표시,experiments/041/README.md,daily/2026-12-27.md,12
+plain,4,30,graveyard/README.md,실험 노트,experiments/README.md,experiments/README.md,1
+plain,4,31,graveyard/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+plain,4,32,graveyard/README.md,16회 비교,experiments/017-036/README.md,daily/2026-12-27.md,3
+history,0,1,PROCESS.md,실험 기록,experiments/README.md,daily/2026-12-27.md,2
+history,0,2,PROCESS.md,기술 카드,discoveries/README.md,discoveries/README.md,1
+history,0,3,PROCESS.md,응용 기록,applications/README.md,applications/README.md,1
+history,0,4,PROCESS.md,데모,prototypes/README.md,applications/README.md,27
+history,0,5,PROCESS.md,벤치마크,benchmarks/README.md,experiments/017-036/README.md,6
+history,0,6,PROCESS.md,재검토 목록,graveyard/README.md,experiments/017-036/README.md,25
+history,0,7,PROCESS.md,라이브러리,library/README.md,discoveries/DL-001.md,3
+history,0,8,discoveries/DL-001.md,EXP.010,experiments/README.md,experiments/017-036/README.md,14
+history,0,9,discoveries/DL-001.md,EXP.011의 유도와 선행 사례,experiments/011/README.md,experiments/011/README.md,1
+history,0,10,discoveries/DL-001.md,응용 후보,applications/README.md,applications/README.md,1
+history,0,11,discoveries/DL-001.md,데모,prototypes/README.md,applications/README.md,27
+history,0,12,discoveries/DL-001.md,Python 코드,library/README.md,experiments/011/README.md,3
+history,0,13,discoveries/DL-001.md,이동 횟수 비교,benchmarks/README.md,benchmarks/README.md,1
+history,0,14,discoveries/DL-001.md,실패 기록,graveyard/README.md,PROCESS.md,8
+history,0,15,discoveries/DL-001.md,EXP.012,experiments/012/README.md,experiments/017-036/README.md,5
+history,0,16,discoveries/DL-001.md,EXP.013,experiments/013/README.md,experiments/017-036/README.md,3
+history,0,17,discoveries/DL-001.md,EXP.014,experiments/014/README.md,experiments/017-036/README.md,6
+history,0,18,discoveries/DL-001.md,EXP.015,experiments/015/README.md,experiments/017-036/README.md,7
+history,0,19,discoveries/DL-001.md,EXP.016,experiments/016/README.md,experiments/017-036/README.md,6
+history,0,20,discoveries/DL-001.md,EXP.017–022,experiments/017-036/README.md,experiments/017-036/README.md,1
+history,0,21,discoveries/DL-001.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,0,22,discoveries/DL-001.md,038,experiments/038/README.md,experiments/017-036/README.md,7
+history,0,23,discoveries/DL-001.md,039,experiments/039/README.md,experiments/017-036/README.md,7
+history,0,24,discoveries/DL-001.md,040,experiments/040/README.md,experiments/017-036/README.md,4
+history,0,25,experiments/013/README.md,012,experiments/012/README.md,experiments/017-036/README.md,7
+history,0,26,experiments/013/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+history,0,27,experiments/037/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,0,28,experiments/037/README.md,011,experiments/011/README.md,discoveries/DL-002.md,8
+history,0,29,experiments/041/README.md,037,experiments/037/README.md,daily/2026-12-27.md,5
+history,0,30,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+history,0,31,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+history,0,32,experiments/041/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,0,33,experiments/041/README.md,042,experiments/042/README.md,daily/2026-12-27.md,4
+history,0,34,library/README.md,시제품,prototypes/README.md,PROCESS.md,3
+history,0,35,library/README.md,검사 방법,benchmarks/README.md,PROCESS.md,4
+history,0,36,library/README.md,적용 한계,discoveries/DL-001.md,daily/2026-12-27.md,8
+history,1,1,README.md,12월 27일 연구 일지 · 001–041과 공동연구 두 건,daily/2026-12-27.md,daily/2026-12-27.md,1
+history,1,2,README.md,첫 실험 001–010,experiments/README.md,experiments/017-036/PLAN.md,2
+history,1,3,README.md,실험 011,experiments/011/README.md,daily/2026-12-27.md,3
+history,1,4,README.md,첫 기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+history,1,5,README.md,experiments,experiments/README.md,experiments/017-036/PLAN.md,17
+history,1,6,README.md,discoveries,discoveries/README.md,discoveries/DL-001.md,3
+history,1,7,README.md,applications,applications/README.md,applications/README.md,1
+history,1,8,README.md,prototypes,prototypes/README.md,prototypes/README.md,1
+history,1,9,README.md,benchmarks,benchmarks/README.md,benchmarks/README.md,1
+history,1,10,README.md,library,library/README.md,library/README.md,1
+history,1,11,README.md,graveyard,graveyard/README.md,graveyard/README.md,1
+history,1,12,README.md,연구와 기술 이전 절차,PROCESS.md,PROCESS.md,1
+history,1,13,README.md,012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다,experiments/012/README.md,experiments/012/README.md,1
+history,1,14,README.md,013 · 기억을 여러 개 지우면 지연도 더해질까?,experiments/013/README.md,experiments/013/README.md,1
+history,1,15,README.md,014 · 같은 칸을 지우거나 잘못 기록하면,experiments/014/README.md,experiments/014/README.md,1
+history,1,16,README.md,015 · 여러 칸에 잘못된 기억을 심으면,experiments/015/README.md,experiments/015/README.md,1
+history,1,17,README.md,016 · 표시 세 개가 서로 살려 낸 경로,experiments/016/README.md,experiments/016/README.md,1
+history,1,18,README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+history,1,19,README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,1,20,README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+history,1,21,README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+history,1,22,README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+history,1,23,README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+history,1,24,README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+history,1,25,README.md,042 · 세 칸으로 이기려면 왜 87번이어야 할까?,experiments/042/README.md,experiments/042/README.md,1
+history,1,26,discoveries/DL-002.md,EXP.018,experiments/017-036/README.md,discoveries/README.md,2
+history,1,27,discoveries/DL-002.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,1,28,discoveries/DL-002.md,EXP.037,experiments/037/README.md,experiments/017-036/README.md,5
+history,1,29,discoveries/DL-002.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+history,1,30,discoveries/DL-002.md,042,experiments/042/README.md,experiments/017-036/README.md,5
+history,1,31,experiments/014/README.md,013,experiments/013/README.md,experiments/017-036/README.md,4
+history,1,32,experiments/014/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,1,33,experiments/038/PLAN.md,015,experiments/015/README.md,experiments/017-036/README.md,9
+history,1,34,experiments/038/PLAN.md,016,experiments/016/README.md,benchmarks/README.md,9
+history,1,35,experiments/042/PLAN.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+history,1,36,prototypes/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,8
+history,2,1,applications/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,2,2,applications/README.md,기준 출력,prototypes/README.md,PROCESS.md,14
+history,2,3,applications/README.md,현재 비교,benchmarks/README.md,experiments/README.md,3
+history,2,4,discoveries/README.md,DL-001 · 흔적 기반 격자 탐색,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,2,5,discoveries/README.md,DL-002 · 작은 격자에서 고른 배치의 이식,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,2,6,discoveries/README.md,연구 절차,PROCESS.md,discoveries/DL-001.md,11
+history,2,7,experiments/015/README.md,014,experiments/014/README.md,discoveries/DL-002.md,8
+history,2,8,experiments/015/README.md,기술 카드 DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,2,9,experiments/038/README.md,016,experiments/016/README.md,discoveries/DL-001.md,8
+history,2,10,experiments/038/README.md,모형,experiments/038/PLAN.md,applications/README.md,3
+history,2,11,experiments/038/README.md,015,experiments/015/README.md,discoveries/DL-001.md,8
+history,2,12,experiments/038/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+history,2,13,experiments/038/README.md,가정,experiments/038/PLAN.md,daily/2026-12-27.md,20
+history,2,14,experiments/038/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,2,15,experiments/042/README.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+history,2,16,experiments/042/README.md,038의 구간 계산,experiments/038/README.md,daily/2026-12-27.md,3
+history,2,17,experiments/042/README.md,041의 경로 합산,experiments/041/README.md,daily/2026-12-27.md,3
+history,2,18,experiments/042/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+history,2,19,experiments/042/README.md,계획,experiments/042/PLAN.md,experiments/017-036/PLAN.md,23
+history,2,20,experiments/042/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,2,21,experiments/042/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,2,22,experiments/042/README.md,연구소,README.md,discoveries/DL-002.md,12
+history,3,1,benchmarks/README.md,실험 011,experiments/011/README.md,README.md,3
+history,3,2,benchmarks/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,3,3,experiments/011/README.md,DL-001 기술 카드,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,3,4,experiments/011/README.md,비교 실험,benchmarks/README.md,README.md,13
+history,3,5,experiments/016/README.md,015,experiments/015/README.md,README.md,8
+history,3,6,experiments/016/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+history,3,7,experiments/016/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+history,3,8,experiments/016/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+history,3,9,experiments/039/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+history,3,10,experiments/039/README.md,016,experiments/016/README.md,daily/2026-12-27.md,8
+history,3,11,experiments/039/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,3,12,experiments/README.md,연구소의 출발점,README.md,daily/2026-12-27.md,4
+history,3,13,experiments/README.md,011,experiments/011/README.md,benchmarks/README.md,6
+history,3,14,experiments/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+history,3,15,experiments/README.md,011 · 네 번째 명령은 쓰이지 않았다,experiments/011/README.md,experiments/011/README.md,1
+history,3,16,experiments/README.md,012 · 지운 표시와 완주 지연,experiments/012/README.md,experiments/013/README.md,5
+history,3,17,experiments/README.md,013 · 여러 표시를 동시에 지웠을 때의 지연,experiments/013/README.md,experiments/012/README.md,2
+history,3,18,experiments/README.md,014 · 같은 칸의 삭제와 왜곡 비교,experiments/014/README.md,experiments/014/README.md,1
+history,3,19,experiments/README.md,015 · 잘못된 기억으로 완주 단축하기,experiments/015/README.md,experiments/015/README.md,1
+history,3,20,experiments/README.md,016 · 거짓 기억 두세 개로 최단 경로가 가능할까?,experiments/016/README.md,experiments/017-036/README.md,2
+history,3,21,experiments/README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+history,3,22,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,3,23,experiments/README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+history,3,24,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,3,25,experiments/README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+history,3,26,experiments/README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+history,3,27,experiments/README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+history,3,28,experiments/README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+history,3,29,experiments/README.md,042 · 세 좌표가 결정되는 과정,experiments/042/README.md,experiments/042/README.md,1
+history,4,1,daily/2026-12-27.md,실험 목록,experiments/README.md,PROCESS.md,15
+history,4,2,daily/2026-12-27.md,연구 철학,README.md,discoveries/DL-001.md,11
+history,4,3,daily/2026-12-27.md,001–010,experiments/README.md,discoveries/DL-002.md,10
+history,4,4,daily/2026-12-27.md,011,experiments/011/README.md,discoveries/DL-002.md,5
+history,4,5,daily/2026-12-27.md,012,experiments/012/README.md,discoveries/DL-001.md,5
+history,4,6,daily/2026-12-27.md,013,experiments/013/README.md,discoveries/DL-002.md,2
+history,4,7,daily/2026-12-27.md,014,experiments/014/README.md,discoveries/DL-002.md,7
+history,4,8,daily/2026-12-27.md,015,experiments/015/README.md,discoveries/DL-001.md,7
+history,4,9,daily/2026-12-27.md,016,experiments/016/README.md,discoveries/DL-001.md,7
+history,4,10,daily/2026-12-27.md,017–036 전체 결과표,experiments/017-036/README.md,experiments/017-036/README.md,1
+history,4,11,daily/2026-12-27.md,037,experiments/037/README.md,experiments/017-036/README.md,4
+history,4,12,daily/2026-12-27.md,038,experiments/038/README.md,experiments/017-036/README.md,6
+history,4,13,daily/2026-12-27.md,039,experiments/039/README.md,experiments/017-036/README.md,6
+history,4,14,daily/2026-12-27.md,040,experiments/040/README.md,experiments/017-036/README.md,3
+history,4,15,daily/2026-12-27.md,041,experiments/041/README.md,experiments/017-036/README.md,4
+history,4,16,daily/2026-12-27.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,4,17,daily/2026-12-27.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+history,4,18,experiments/012/README.md,011,experiments/011/README.md,benchmarks/README.md,7
+history,4,19,experiments/012/README.md,DL-001 기술 카드,discoveries/DL-001.md,benchmarks/README.md,4
+history,4,20,experiments/017-036/README.md,실행 전 질문과 기준,experiments/017-036/PLAN.md,daily/2026-12-27.md,3
+history,4,21,experiments/017-036/README.md,연구소,README.md,daily/2026-12-27.md,13
+history,4,22,experiments/017-036/README.md,기존 기술 카드,discoveries/DL-001.md,PROCESS.md,4
+history,4,23,experiments/017-036/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,4,24,experiments/017-036/README.md,DL-002 기술 카드,discoveries/DL-002.md,PROCESS.md,3
+history,4,25,experiments/017-036/README.md,016의 세 칸,experiments/016/README.md,experiments/017-036/PLAN.md,5
+history,4,26,experiments/040/README.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+history,4,27,experiments/040/README.md,011,experiments/011/README.md,daily/2026-12-27.md,7
+history,4,28,experiments/040/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+history,4,29,experiments/040/README.md,041의 세 표시,experiments/041/README.md,daily/2026-12-27.md,12
+history,4,30,graveyard/README.md,실험 노트,experiments/README.md,experiments/README.md,1
+history,4,31,graveyard/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+history,4,32,graveyard/README.md,16회 비교,experiments/017-036/README.md,daily/2026-12-27.md,4
+only,0,1,PROCESS.md,실험 기록,experiments/README.md,daily/2026-12-27.md,2
+only,0,2,PROCESS.md,기술 카드,discoveries/README.md,discoveries/README.md,1
+only,0,3,PROCESS.md,응용 기록,applications/README.md,applications/README.md,1
+only,0,4,PROCESS.md,데모,prototypes/README.md,README.md,27
+only,0,5,PROCESS.md,벤치마크,benchmarks/README.md,experiments/017-036/README.md,5
+only,0,6,PROCESS.md,재검토 목록,graveyard/README.md,experiments/017-036/README.md,25
+only,0,7,PROCESS.md,라이브러리,library/README.md,discoveries/DL-001.md,3
+only,0,8,discoveries/DL-001.md,EXP.010,experiments/README.md,discoveries/README.md,14
+only,0,9,discoveries/DL-001.md,EXP.011의 유도와 선행 사례,experiments/011/README.md,experiments/011/README.md,1
+only,0,10,discoveries/DL-001.md,응용 후보,applications/README.md,applications/README.md,1
+only,0,11,discoveries/DL-001.md,데모,prototypes/README.md,PROCESS.md,27
+only,0,12,discoveries/DL-001.md,Python 코드,library/README.md,experiments/017-036/README.md,2
+only,0,13,discoveries/DL-001.md,이동 횟수 비교,benchmarks/README.md,benchmarks/README.md,1
+only,0,14,discoveries/DL-001.md,실패 기록,graveyard/README.md,PROCESS.md,8
+only,0,15,discoveries/DL-001.md,EXP.012,experiments/012/README.md,experiments/017-036/README.md,5
+only,0,16,discoveries/DL-001.md,EXP.013,experiments/013/README.md,experiments/017-036/README.md,3
+only,0,17,discoveries/DL-001.md,EXP.014,experiments/014/README.md,discoveries/README.md,6
+only,0,18,discoveries/DL-001.md,EXP.015,experiments/015/README.md,experiments/017-036/README.md,7
+only,0,19,discoveries/DL-001.md,EXP.016,experiments/016/README.md,experiments/017-036/README.md,6
+only,0,20,discoveries/DL-001.md,EXP.017–022,experiments/017-036/README.md,experiments/017-036/README.md,1
+only,0,21,discoveries/DL-001.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,0,22,discoveries/DL-001.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+only,0,23,discoveries/DL-001.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+only,0,24,discoveries/DL-001.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+only,0,25,experiments/013/README.md,012,experiments/012/README.md,benchmarks/README.md,6
+only,0,26,experiments/013/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+only,0,27,experiments/037/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,0,28,experiments/037/README.md,011,experiments/011/README.md,README.md,6
+only,0,29,experiments/041/README.md,037,experiments/037/README.md,daily/2026-12-27.md,5
+only,0,30,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+only,0,31,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+only,0,32,experiments/041/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,0,33,experiments/041/README.md,042,experiments/042/README.md,daily/2026-12-27.md,4
+only,0,34,library/README.md,시제품,prototypes/README.md,PROCESS.md,3
+only,0,35,library/README.md,검사 방법,benchmarks/README.md,PROCESS.md,3
+only,0,36,library/README.md,적용 한계,discoveries/DL-001.md,daily/2026-12-27.md,8
+only,1,1,README.md,12월 27일 연구 일지 · 001–041과 공동연구 두 건,daily/2026-12-27.md,daily/2026-12-27.md,1
+only,1,2,README.md,첫 실험 001–010,experiments/README.md,experiments/017-036/PLAN.md,2
+only,1,3,README.md,실험 011,experiments/011/README.md,experiments/011/README.md,1
+only,1,4,README.md,첫 기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+only,1,5,README.md,experiments,experiments/README.md,experiments/011/README.md,17
+only,1,6,README.md,discoveries,discoveries/README.md,discoveries/DL-001.md,3
+only,1,7,README.md,applications,applications/README.md,applications/README.md,1
+only,1,8,README.md,prototypes,prototypes/README.md,prototypes/README.md,1
+only,1,9,README.md,benchmarks,benchmarks/README.md,benchmarks/README.md,1
+only,1,10,README.md,library,library/README.md,library/README.md,1
+only,1,11,README.md,graveyard,graveyard/README.md,graveyard/README.md,1
+only,1,12,README.md,연구와 기술 이전 절차,PROCESS.md,PROCESS.md,1
+only,1,13,README.md,012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다,experiments/012/README.md,experiments/012/README.md,1
+only,1,14,README.md,013 · 기억을 여러 개 지우면 지연도 더해질까?,experiments/013/README.md,experiments/013/README.md,1
+only,1,15,README.md,014 · 같은 칸을 지우거나 잘못 기록하면,experiments/014/README.md,experiments/014/README.md,1
+only,1,16,README.md,015 · 여러 칸에 잘못된 기억을 심으면,experiments/015/README.md,experiments/015/README.md,1
+only,1,17,README.md,016 · 표시 세 개가 서로 살려 낸 경로,experiments/016/README.md,experiments/016/README.md,1
+only,1,18,README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+only,1,19,README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,1,20,README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+only,1,21,README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+only,1,22,README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,3
+only,1,23,README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,experiments/041/README.md,3
+only,1,24,README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,2
+only,1,25,README.md,042 · 세 칸으로 이기려면 왜 87번이어야 할까?,experiments/042/README.md,experiments/042/README.md,1
+only,1,26,discoveries/DL-002.md,EXP.018,experiments/017-036/README.md,discoveries/README.md,2
+only,1,27,discoveries/DL-002.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,1,28,discoveries/DL-002.md,EXP.037,experiments/037/README.md,experiments/017-036/README.md,4
+only,1,29,discoveries/DL-002.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+only,1,30,discoveries/DL-002.md,042,experiments/042/README.md,daily/2026-12-27.md,5
+only,1,31,experiments/014/README.md,013,experiments/013/README.md,daily/2026-12-27.md,3
+only,1,32,experiments/014/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,1,33,experiments/038/PLAN.md,015,experiments/015/README.md,README.md,8
+only,1,34,experiments/038/PLAN.md,016,experiments/016/README.md,benchmarks/README.md,8
+only,1,35,experiments/042/PLAN.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+only,1,36,prototypes/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+only,2,1,applications/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+only,2,2,applications/README.md,기준 출력,prototypes/README.md,discoveries/DL-001.md,14
+only,2,3,applications/README.md,현재 비교,benchmarks/README.md,experiments/README.md,6
+only,2,4,discoveries/README.md,DL-001 · 흔적 기반 격자 탐색,discoveries/DL-001.md,discoveries/DL-001.md,1
+only,2,5,discoveries/README.md,DL-002 · 작은 격자에서 고른 배치의 이식,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,2,6,discoveries/README.md,연구 절차,PROCESS.md,README.md,11
+only,2,7,experiments/015/README.md,014,experiments/014/README.md,README.md,8
+only,2,8,experiments/015/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+only,2,9,experiments/038/README.md,016,experiments/016/README.md,benchmarks/README.md,8
+only,2,10,experiments/038/README.md,모형,experiments/038/PLAN.md,applications/README.md,3
+only,2,11,experiments/038/README.md,015,experiments/015/README.md,README.md,8
+only,2,12,experiments/038/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+only,2,13,experiments/038/README.md,가정,experiments/038/PLAN.md,daily/2026-12-27.md,20
+only,2,14,experiments/038/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,2,15,experiments/042/README.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+only,2,16,experiments/042/README.md,038의 구간 계산,experiments/038/README.md,experiments/017-036/README.md,2
+only,2,17,experiments/042/README.md,041의 경로 합산,experiments/041/README.md,experiments/017-036/README.md,3
+only,2,18,experiments/042/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+only,2,19,experiments/042/README.md,계획,experiments/042/PLAN.md,experiments/017-036/PLAN.md,23
+only,2,20,experiments/042/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,2,21,experiments/042/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,2,22,experiments/042/README.md,연구소,README.md,daily/2026-12-27.md,11
+only,3,1,benchmarks/README.md,실험 011,experiments/011/README.md,README.md,4
+only,3,2,benchmarks/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+only,3,3,experiments/011/README.md,DL-001 기술 카드,discoveries/DL-001.md,discoveries/DL-001.md,1
+only,3,4,experiments/011/README.md,비교 실험,benchmarks/README.md,PROCESS.md,12
+only,3,5,experiments/016/README.md,015,experiments/015/README.md,README.md,8
+only,3,6,experiments/016/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,3,7,experiments/016/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+only,3,8,experiments/016/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+only,3,9,experiments/039/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+only,3,10,experiments/039/README.md,016,experiments/016/README.md,benchmarks/README.md,8
+only,3,11,experiments/039/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,3,12,experiments/README.md,연구소의 출발점,README.md,daily/2026-12-27.md,4
+only,3,13,experiments/README.md,011,experiments/011/README.md,README.md,6
+only,3,14,experiments/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+only,3,15,experiments/README.md,011 · 네 번째 명령은 쓰이지 않았다,experiments/011/README.md,experiments/011/README.md,1
+only,3,16,experiments/README.md,012 · 지운 표시와 완주 지연,experiments/012/README.md,experiments/013/README.md,4
+only,3,17,experiments/README.md,013 · 여러 표시를 동시에 지웠을 때의 지연,experiments/013/README.md,experiments/012/README.md,2
+only,3,18,experiments/README.md,014 · 같은 칸의 삭제와 왜곡 비교,experiments/014/README.md,experiments/014/README.md,1
+only,3,19,experiments/README.md,015 · 잘못된 기억으로 완주 단축하기,experiments/015/README.md,experiments/015/README.md,1
+only,3,20,experiments/README.md,016 · 거짓 기억 두세 개로 최단 경로가 가능할까?,experiments/016/README.md,experiments/017-036/README.md,2
+only,3,21,experiments/README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+only,3,22,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,3,23,experiments/README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+only,3,24,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,3,25,experiments/README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+only,3,26,experiments/README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,3
+only,3,27,experiments/README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,experiments/041/README.md,3
+only,3,28,experiments/README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,2
+only,3,29,experiments/README.md,042 · 세 좌표가 결정되는 과정,experiments/042/README.md,README.md,2
+only,4,1,daily/2026-12-27.md,실험 목록,experiments/README.md,PROCESS.md,15
+only,4,2,daily/2026-12-27.md,연구 철학,README.md,discoveries/DL-001.md,12
+only,4,3,daily/2026-12-27.md,001–010,experiments/README.md,discoveries/DL-002.md,10
+only,4,4,daily/2026-12-27.md,011,experiments/011/README.md,README.md,5
+only,4,5,daily/2026-12-27.md,012,experiments/012/README.md,benchmarks/README.md,5
+only,4,6,daily/2026-12-27.md,013,experiments/013/README.md,discoveries/DL-002.md,2
+only,4,7,daily/2026-12-27.md,014,experiments/014/README.md,README.md,7
+only,4,8,daily/2026-12-27.md,015,experiments/015/README.md,README.md,7
+only,4,9,daily/2026-12-27.md,016,experiments/016/README.md,benchmarks/README.md,7
+only,4,10,daily/2026-12-27.md,017–036 전체 결과표,experiments/017-036/README.md,experiments/017-036/README.md,1
+only,4,11,daily/2026-12-27.md,037,experiments/037/README.md,experiments/013/README.md,4
+only,4,12,daily/2026-12-27.md,038,experiments/038/README.md,experiments/014/README.md,6
+only,4,13,daily/2026-12-27.md,039,experiments/039/README.md,experiments/013/README.md,6
+only,4,14,daily/2026-12-27.md,040,experiments/040/README.md,experiments/013/README.md,3
+only,4,15,daily/2026-12-27.md,041,experiments/041/README.md,experiments/013/README.md,4
+only,4,16,daily/2026-12-27.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,4,17,daily/2026-12-27.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+only,4,18,experiments/012/README.md,011,experiments/011/README.md,README.md,6
+only,4,19,experiments/012/README.md,DL-001 기술 카드,discoveries/DL-001.md,PROCESS.md,3
+only,4,20,experiments/017-036/README.md,실행 전 질문과 기준,experiments/017-036/PLAN.md,daily/2026-12-27.md,3
+only,4,21,experiments/017-036/README.md,연구소,README.md,daily/2026-12-27.md,12
+only,4,22,experiments/017-036/README.md,기존 기술 카드,discoveries/DL-001.md,PROCESS.md,4
+only,4,23,experiments/017-036/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,4,24,experiments/017-036/README.md,DL-002 기술 카드,discoveries/DL-002.md,PROCESS.md,2
+only,4,25,experiments/017-036/README.md,016의 세 칸,experiments/016/README.md,experiments/017-036/PLAN.md,5
+only,4,26,experiments/040/README.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+only,4,27,experiments/040/README.md,011,experiments/011/README.md,README.md,6
+only,4,28,experiments/040/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+only,4,29,experiments/040/README.md,041의 세 표시,experiments/041/README.md,daily/2026-12-27.md,12
+only,4,30,graveyard/README.md,실험 노트,experiments/README.md,experiments/README.md,1
+only,4,31,graveyard/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+only,4,32,graveyard/README.md,16회 비교,experiments/017-036/README.md,daily/2026-12-27.md,3
+random,0,1,PROCESS.md,실험 기록,experiments/README.md,experiments/README.md,1
+random,0,2,PROCESS.md,기술 카드,discoveries/README.md,discoveries/README.md,1
+random,0,3,PROCESS.md,응용 기록,applications/README.md,experiments/README.md,2
+random,0,4,PROCESS.md,데모,prototypes/README.md,discoveries/README.md,27
+random,0,5,PROCESS.md,벤치마크,benchmarks/README.md,experiments/017-036/README.md,7
+random,0,6,PROCESS.md,재검토 목록,graveyard/README.md,experiments/017-036/README.md,25
+random,0,7,PROCESS.md,라이브러리,library/README.md,discoveries/DL-001.md,3
+random,0,8,discoveries/DL-001.md,EXP.010,experiments/README.md,experiments/017-036/README.md,14
+random,0,9,discoveries/DL-001.md,EXP.011의 유도와 선행 사례,experiments/011/README.md,experiments/011/README.md,1
+random,0,10,discoveries/DL-001.md,응용 후보,applications/README.md,applications/README.md,1
+random,0,11,discoveries/DL-001.md,데모,prototypes/README.md,applications/README.md,27
+random,0,12,discoveries/DL-001.md,Python 코드,library/README.md,experiments/011/README.md,3
+random,0,13,discoveries/DL-001.md,이동 횟수 비교,benchmarks/README.md,benchmarks/README.md,1
+random,0,14,discoveries/DL-001.md,실패 기록,graveyard/README.md,PROCESS.md,8
+random,0,15,discoveries/DL-001.md,EXP.012,experiments/012/README.md,experiments/017-036/README.md,5
+random,0,16,discoveries/DL-001.md,EXP.013,experiments/013/README.md,experiments/017-036/README.md,3
+random,0,17,discoveries/DL-001.md,EXP.014,experiments/014/README.md,experiments/017-036/README.md,6
+random,0,18,discoveries/DL-001.md,EXP.015,experiments/015/README.md,experiments/017-036/README.md,7
+random,0,19,discoveries/DL-001.md,EXP.016,experiments/016/README.md,experiments/017-036/README.md,6
+random,0,20,discoveries/DL-001.md,EXP.017–022,experiments/017-036/README.md,experiments/017-036/README.md,1
+random,0,21,discoveries/DL-001.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,0,22,discoveries/DL-001.md,038,experiments/038/README.md,experiments/017-036/README.md,7
+random,0,23,discoveries/DL-001.md,039,experiments/039/README.md,experiments/017-036/README.md,7
+random,0,24,discoveries/DL-001.md,040,experiments/040/README.md,experiments/017-036/README.md,4
+random,0,25,experiments/013/README.md,012,experiments/012/README.md,experiments/017-036/README.md,7
+random,0,26,experiments/013/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+random,0,27,experiments/037/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,0,28,experiments/037/README.md,011,experiments/011/README.md,discoveries/DL-002.md,8
+random,0,29,experiments/041/README.md,037,experiments/037/README.md,daily/2026-12-27.md,5
+random,0,30,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+random,0,31,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+random,0,32,experiments/041/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,0,33,experiments/041/README.md,042,experiments/042/README.md,daily/2026-12-27.md,4
+random,0,34,library/README.md,시제품,prototypes/README.md,PROCESS.md,3
+random,0,35,library/README.md,검사 방법,benchmarks/README.md,PROCESS.md,4
+random,0,36,library/README.md,적용 한계,discoveries/DL-001.md,daily/2026-12-27.md,8
+random,1,1,README.md,12월 27일 연구 일지 · 001–041과 공동연구 두 건,daily/2026-12-27.md,daily/2026-12-27.md,1
+random,1,2,README.md,첫 실험 001–010,experiments/README.md,experiments/README.md,1
+random,1,3,README.md,실험 011,experiments/011/README.md,daily/2026-12-27.md,3
+random,1,4,README.md,첫 기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+random,1,5,README.md,experiments,experiments/README.md,experiments/README.md,1
+random,1,6,README.md,discoveries,discoveries/README.md,discoveries/DL-001.md,3
+random,1,7,README.md,applications,applications/README.md,applications/README.md,1
+random,1,8,README.md,prototypes,prototypes/README.md,prototypes/README.md,1
+random,1,9,README.md,benchmarks,benchmarks/README.md,benchmarks/README.md,1
+random,1,10,README.md,library,library/README.md,library/README.md,1
+random,1,11,README.md,graveyard,graveyard/README.md,graveyard/README.md,1
+random,1,12,README.md,연구와 기술 이전 절차,PROCESS.md,PROCESS.md,1
+random,1,13,README.md,012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다,experiments/012/README.md,experiments/012/README.md,1
+random,1,14,README.md,013 · 기억을 여러 개 지우면 지연도 더해질까?,experiments/013/README.md,experiments/013/README.md,1
+random,1,15,README.md,014 · 같은 칸을 지우거나 잘못 기록하면,experiments/014/README.md,experiments/014/README.md,1
+random,1,16,README.md,015 · 여러 칸에 잘못된 기억을 심으면,experiments/015/README.md,experiments/015/README.md,1
+random,1,17,README.md,016 · 표시 세 개가 서로 살려 낸 경로,experiments/016/README.md,experiments/016/README.md,1
+random,1,18,README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+random,1,19,README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,1,20,README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+random,1,21,README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+random,1,22,README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+random,1,23,README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+random,1,24,README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+random,1,25,README.md,042 · 세 칸으로 이기려면 왜 87번이어야 할까?,experiments/042/README.md,experiments/042/README.md,1
+random,1,26,discoveries/DL-002.md,EXP.018,experiments/017-036/README.md,discoveries/README.md,2
+random,1,27,discoveries/DL-002.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,1,28,discoveries/DL-002.md,EXP.037,experiments/037/README.md,experiments/017-036/README.md,5
+random,1,29,discoveries/DL-002.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+random,1,30,discoveries/DL-002.md,042,experiments/042/README.md,experiments/017-036/README.md,5
+random,1,31,experiments/014/README.md,013,experiments/013/README.md,experiments/017-036/README.md,4
+random,1,32,experiments/014/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,1,33,experiments/038/PLAN.md,015,experiments/015/README.md,experiments/017-036/README.md,9
+random,1,34,experiments/038/PLAN.md,016,experiments/016/README.md,benchmarks/README.md,9
+random,1,35,experiments/042/PLAN.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+random,1,36,prototypes/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,8
+random,2,1,applications/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,2,2,applications/README.md,기준 출력,prototypes/README.md,experiments/016/README.md,14
+random,2,3,applications/README.md,현재 비교,benchmarks/README.md,experiments/README.md,2
+random,2,4,discoveries/README.md,DL-001 · 흔적 기반 격자 탐색,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,2,5,discoveries/README.md,DL-002 · 작은 격자에서 고른 배치의 이식,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,2,6,discoveries/README.md,연구 절차,PROCESS.md,discoveries/DL-001.md,11
+random,2,7,experiments/015/README.md,014,experiments/014/README.md,discoveries/DL-002.md,8
+random,2,8,experiments/015/README.md,기술 카드 DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,2,9,experiments/038/README.md,016,experiments/016/README.md,discoveries/DL-001.md,8
+random,2,10,experiments/038/README.md,모형,experiments/038/PLAN.md,applications/README.md,3
+random,2,11,experiments/038/README.md,015,experiments/015/README.md,discoveries/DL-001.md,8
+random,2,12,experiments/038/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+random,2,13,experiments/038/README.md,가정,experiments/038/PLAN.md,daily/2026-12-27.md,20
+random,2,14,experiments/038/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,2,15,experiments/042/README.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+random,2,16,experiments/042/README.md,038의 구간 계산,experiments/038/README.md,daily/2026-12-27.md,3
+random,2,17,experiments/042/README.md,041의 경로 합산,experiments/041/README.md,daily/2026-12-27.md,3
+random,2,18,experiments/042/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+random,2,19,experiments/042/README.md,계획,experiments/042/PLAN.md,experiments/017-036/PLAN.md,23
+random,2,20,experiments/042/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,2,21,experiments/042/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,2,22,experiments/042/README.md,연구소,README.md,discoveries/DL-002.md,12
+random,3,1,benchmarks/README.md,실험 011,experiments/011/README.md,README.md,4
+random,3,2,benchmarks/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,3,3,experiments/011/README.md,DL-001 기술 카드,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,3,4,experiments/011/README.md,비교 실험,benchmarks/README.md,README.md,13
+random,3,5,experiments/016/README.md,015,experiments/015/README.md,README.md,8
+random,3,6,experiments/016/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+random,3,7,experiments/016/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+random,3,8,experiments/016/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+random,3,9,experiments/039/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+random,3,10,experiments/039/README.md,016,experiments/016/README.md,daily/2026-12-27.md,8
+random,3,11,experiments/039/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,3,12,experiments/README.md,연구소의 출발점,README.md,daily/2026-12-27.md,4
+random,3,13,experiments/README.md,011,experiments/011/README.md,benchmarks/README.md,6
+random,3,14,experiments/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+random,3,15,experiments/README.md,011 · 네 번째 명령은 쓰이지 않았다,experiments/011/README.md,experiments/011/README.md,1
+random,3,16,experiments/README.md,012 · 지운 표시와 완주 지연,experiments/012/README.md,experiments/013/README.md,5
+random,3,17,experiments/README.md,013 · 여러 표시를 동시에 지웠을 때의 지연,experiments/013/README.md,experiments/012/README.md,2
+random,3,18,experiments/README.md,014 · 같은 칸의 삭제와 왜곡 비교,experiments/014/README.md,experiments/014/README.md,1
+random,3,19,experiments/README.md,015 · 잘못된 기억으로 완주 단축하기,experiments/015/README.md,experiments/015/README.md,1
+random,3,20,experiments/README.md,016 · 거짓 기억 두세 개로 최단 경로가 가능할까?,experiments/016/README.md,experiments/017-036/README.md,2
+random,3,21,experiments/README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+random,3,22,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,3,23,experiments/README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+random,3,24,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,3,25,experiments/README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+random,3,26,experiments/README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+random,3,27,experiments/README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+random,3,28,experiments/README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+random,3,29,experiments/README.md,042 · 세 좌표가 결정되는 과정,experiments/042/README.md,experiments/042/README.md,1
+random,4,1,daily/2026-12-27.md,실험 목록,experiments/README.md,PROCESS.md,15
+random,4,2,daily/2026-12-27.md,연구 철학,README.md,experiments/016/README.md,12
+random,4,3,daily/2026-12-27.md,001–010,experiments/README.md,experiments/016/README.md,10
+random,4,4,daily/2026-12-27.md,011,experiments/011/README.md,experiments/016/README.md,6
+random,4,5,daily/2026-12-27.md,012,experiments/012/README.md,experiments/016/README.md,6
+random,4,6,daily/2026-12-27.md,013,experiments/013/README.md,experiments/016/README.md,3
+random,4,7,daily/2026-12-27.md,014,experiments/014/README.md,README.md,7
+random,4,8,daily/2026-12-27.md,015,experiments/015/README.md,README.md,8
+random,4,9,daily/2026-12-27.md,016,experiments/016/README.md,experiments/016/README.md,1
+random,4,10,daily/2026-12-27.md,017–036 전체 결과표,experiments/017-036/README.md,experiments/017-036/README.md,1
+random,4,11,daily/2026-12-27.md,037,experiments/037/README.md,experiments/017-036/README.md,4
+random,4,12,daily/2026-12-27.md,038,experiments/038/README.md,experiments/017-036/README.md,6
+random,4,13,daily/2026-12-27.md,039,experiments/039/README.md,experiments/017-036/README.md,6
+random,4,14,daily/2026-12-27.md,040,experiments/040/README.md,experiments/017-036/README.md,3
+random,4,15,daily/2026-12-27.md,041,experiments/041/README.md,experiments/017-036/README.md,4
+random,4,16,daily/2026-12-27.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,4,17,daily/2026-12-27.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+random,4,18,experiments/012/README.md,011,experiments/011/README.md,benchmarks/README.md,7
+random,4,19,experiments/012/README.md,DL-001 기술 카드,discoveries/DL-001.md,benchmarks/README.md,4
+random,4,20,experiments/017-036/README.md,실행 전 질문과 기준,experiments/017-036/PLAN.md,daily/2026-12-27.md,3
+random,4,21,experiments/017-036/README.md,연구소,README.md,daily/2026-12-27.md,13
+random,4,22,experiments/017-036/README.md,기존 기술 카드,discoveries/DL-001.md,PROCESS.md,4
+random,4,23,experiments/017-036/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,4,24,experiments/017-036/README.md,DL-002 기술 카드,discoveries/DL-002.md,PROCESS.md,3
+random,4,25,experiments/017-036/README.md,016의 세 칸,experiments/016/README.md,experiments/017-036/PLAN.md,5
+random,4,26,experiments/040/README.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+random,4,27,experiments/040/README.md,011,experiments/011/README.md,daily/2026-12-27.md,7
+random,4,28,experiments/040/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+random,4,29,experiments/040/README.md,041의 세 표시,experiments/041/README.md,daily/2026-12-27.md,12
+random,4,30,graveyard/README.md,실험 노트,experiments/README.md,experiments/README.md,1
+random,4,31,graveyard/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+random,4,32,graveyard/README.md,16회 비교,experiments/017-036/README.md,daily/2026-12-27.md,4
+three,0,1,PROCESS.md,실험 기록,experiments/README.md,daily/2026-12-27.md,2
+three,0,2,PROCESS.md,기술 카드,discoveries/README.md,discoveries/README.md,1
+three,0,3,PROCESS.md,응용 기록,applications/README.md,applications/README.md,1
+three,0,4,PROCESS.md,데모,prototypes/README.md,applications/README.md,27
+three,0,5,PROCESS.md,벤치마크,benchmarks/README.md,experiments/017-036/README.md,6
+three,0,6,PROCESS.md,재검토 목록,graveyard/README.md,experiments/017-036/README.md,25
+three,0,7,PROCESS.md,라이브러리,library/README.md,discoveries/DL-001.md,3
+three,0,8,discoveries/DL-001.md,EXP.010,experiments/README.md,experiments/017-036/README.md,14
+three,0,9,discoveries/DL-001.md,EXP.011의 유도와 선행 사례,experiments/011/README.md,experiments/011/README.md,1
+three,0,10,discoveries/DL-001.md,응용 후보,applications/README.md,applications/README.md,1
+three,0,11,discoveries/DL-001.md,데모,prototypes/README.md,applications/README.md,27
+three,0,12,discoveries/DL-001.md,Python 코드,library/README.md,experiments/011/README.md,3
+three,0,13,discoveries/DL-001.md,이동 횟수 비교,benchmarks/README.md,benchmarks/README.md,1
+three,0,14,discoveries/DL-001.md,실패 기록,graveyard/README.md,PROCESS.md,8
+three,0,15,discoveries/DL-001.md,EXP.012,experiments/012/README.md,experiments/017-036/README.md,5
+three,0,16,discoveries/DL-001.md,EXP.013,experiments/013/README.md,experiments/017-036/README.md,3
+three,0,17,discoveries/DL-001.md,EXP.014,experiments/014/README.md,experiments/017-036/README.md,6
+three,0,18,discoveries/DL-001.md,EXP.015,experiments/015/README.md,experiments/017-036/README.md,7
+three,0,19,discoveries/DL-001.md,EXP.016,experiments/016/README.md,experiments/017-036/README.md,6
+three,0,20,discoveries/DL-001.md,EXP.017–022,experiments/017-036/README.md,experiments/017-036/README.md,1
+three,0,21,discoveries/DL-001.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,0,22,discoveries/DL-001.md,038,experiments/038/README.md,experiments/017-036/README.md,7
+three,0,23,discoveries/DL-001.md,039,experiments/039/README.md,experiments/017-036/README.md,7
+three,0,24,discoveries/DL-001.md,040,experiments/040/README.md,experiments/017-036/README.md,4
+three,0,25,experiments/013/README.md,012,experiments/012/README.md,experiments/017-036/README.md,7
+three,0,26,experiments/013/README.md,기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+three,0,27,experiments/037/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,0,28,experiments/037/README.md,011,experiments/011/README.md,discoveries/DL-002.md,8
+three,0,29,experiments/041/README.md,037,experiments/037/README.md,daily/2026-12-27.md,5
+three,0,30,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+three,0,31,experiments/041/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+three,0,32,experiments/041/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,0,33,experiments/041/README.md,042,experiments/042/README.md,daily/2026-12-27.md,4
+three,0,34,library/README.md,시제품,prototypes/README.md,PROCESS.md,3
+three,0,35,library/README.md,검사 방법,benchmarks/README.md,PROCESS.md,4
+three,0,36,library/README.md,적용 한계,discoveries/DL-001.md,daily/2026-12-27.md,8
+three,1,1,README.md,12월 27일 연구 일지 · 001–041과 공동연구 두 건,daily/2026-12-27.md,daily/2026-12-27.md,1
+three,1,2,README.md,첫 실험 001–010,experiments/README.md,experiments/017-036/PLAN.md,2
+three,1,3,README.md,실험 011,experiments/011/README.md,daily/2026-12-27.md,2
+three,1,4,README.md,첫 기술 카드 DL-001,discoveries/DL-001.md,library/README.md,4
+three,1,5,README.md,experiments,experiments/README.md,experiments/017-036/PLAN.md,17
+three,1,6,README.md,discoveries,discoveries/README.md,discoveries/DL-001.md,3
+three,1,7,README.md,applications,applications/README.md,applications/README.md,1
+three,1,8,README.md,prototypes,prototypes/README.md,prototypes/README.md,1
+three,1,9,README.md,benchmarks,benchmarks/README.md,benchmarks/README.md,1
+three,1,10,README.md,library,library/README.md,library/README.md,1
+three,1,11,README.md,graveyard,graveyard/README.md,graveyard/README.md,1
+three,1,12,README.md,연구와 기술 이전 절차,PROCESS.md,PROCESS.md,1
+three,1,13,README.md,012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다,experiments/012/README.md,experiments/012/README.md,1
+three,1,14,README.md,013 · 기억을 여러 개 지우면 지연도 더해질까?,experiments/013/README.md,experiments/013/README.md,1
+three,1,15,README.md,014 · 같은 칸을 지우거나 잘못 기록하면,experiments/014/README.md,experiments/014/README.md,1
+three,1,16,README.md,015 · 여러 칸에 잘못된 기억을 심으면,experiments/015/README.md,experiments/015/README.md,1
+three,1,17,README.md,016 · 표시 세 개가 서로 살려 낸 경로,experiments/016/README.md,experiments/016/README.md,1
+three,1,18,README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+three,1,19,README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,1,20,README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+three,1,21,README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+three,1,22,README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+three,1,23,README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+three,1,24,README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+three,1,25,README.md,042 · 세 칸으로 이기려면 왜 87번이어야 할까?,experiments/042/README.md,experiments/042/README.md,1
+three,1,26,discoveries/DL-002.md,EXP.018,experiments/017-036/README.md,discoveries/README.md,2
+three,1,27,discoveries/DL-002.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,1,28,discoveries/DL-002.md,EXP.037,experiments/037/README.md,experiments/017-036/README.md,5
+three,1,29,discoveries/DL-002.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+three,1,30,discoveries/DL-002.md,042,experiments/042/README.md,experiments/017-036/README.md,5
+three,1,31,experiments/014/README.md,013,experiments/013/README.md,experiments/017-036/README.md,4
+three,1,32,experiments/014/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,1,33,experiments/038/PLAN.md,015,experiments/015/README.md,experiments/017-036/README.md,9
+three,1,34,experiments/038/PLAN.md,016,experiments/016/README.md,benchmarks/README.md,9
+three,1,35,experiments/042/PLAN.md,041,experiments/041/README.md,experiments/017-036/README.md,5
+three,1,36,prototypes/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,8
+three,2,1,applications/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,2,2,applications/README.md,기준 출력,prototypes/README.md,discoveries/DL-001.md,14
+three,2,3,applications/README.md,현재 비교,benchmarks/README.md,experiments/README.md,6
+three,2,4,discoveries/README.md,DL-001 · 흔적 기반 격자 탐색,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,2,5,discoveries/README.md,DL-002 · 작은 격자에서 고른 배치의 이식,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,2,6,discoveries/README.md,연구 절차,PROCESS.md,discoveries/DL-001.md,11
+three,2,7,experiments/015/README.md,014,experiments/014/README.md,discoveries/DL-002.md,8
+three,2,8,experiments/015/README.md,기술 카드 DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,2,9,experiments/038/README.md,016,experiments/016/README.md,discoveries/DL-001.md,8
+three,2,10,experiments/038/README.md,모형,experiments/038/PLAN.md,applications/README.md,3
+three,2,11,experiments/038/README.md,015,experiments/015/README.md,discoveries/DL-001.md,8
+three,2,12,experiments/038/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+three,2,13,experiments/038/README.md,가정,experiments/038/PLAN.md,daily/2026-12-27.md,20
+three,2,14,experiments/038/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,2,15,experiments/042/README.md,041,experiments/041/README.md,daily/2026-12-27.md,5
+three,2,16,experiments/042/README.md,038의 구간 계산,experiments/038/README.md,daily/2026-12-27.md,3
+three,2,17,experiments/042/README.md,041의 경로 합산,experiments/041/README.md,daily/2026-12-27.md,3
+three,2,18,experiments/042/README.md,040,experiments/040/README.md,daily/2026-12-27.md,4
+three,2,19,experiments/042/README.md,계획,experiments/042/PLAN.md,experiments/017-036/PLAN.md,23
+three,2,20,experiments/042/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,2,21,experiments/042/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,2,22,experiments/042/README.md,연구소,README.md,discoveries/DL-002.md,12
+three,3,1,benchmarks/README.md,실험 011,experiments/011/README.md,README.md,4
+three,3,2,benchmarks/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,3,3,experiments/011/README.md,DL-001 기술 카드,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,3,4,experiments/011/README.md,비교 실험,benchmarks/README.md,README.md,13
+three,3,5,experiments/016/README.md,015,experiments/015/README.md,README.md,8
+three,3,6,experiments/016/README.md,DL-001,discoveries/DL-001.md,discoveries/DL-001.md,1
+three,3,7,experiments/016/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+three,3,8,experiments/016/README.md,039,experiments/039/README.md,daily/2026-12-27.md,6
+three,3,9,experiments/039/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+three,3,10,experiments/039/README.md,016,experiments/016/README.md,daily/2026-12-27.md,8
+three,3,11,experiments/039/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,3,12,experiments/README.md,연구소의 출발점,README.md,daily/2026-12-27.md,4
+three,3,13,experiments/README.md,011,experiments/011/README.md,benchmarks/README.md,6
+three,3,14,experiments/README.md,기술 카드,discoveries/DL-001.md,PROCESS.md,7
+three,3,15,experiments/README.md,011 · 네 번째 명령은 쓰이지 않았다,experiments/011/README.md,experiments/011/README.md,1
+three,3,16,experiments/README.md,012 · 지운 표시와 완주 지연,experiments/012/README.md,experiments/013/README.md,5
+three,3,17,experiments/README.md,013 · 여러 표시를 동시에 지웠을 때의 지연,experiments/013/README.md,experiments/012/README.md,2
+three,3,18,experiments/README.md,014 · 같은 칸의 삭제와 왜곡 비교,experiments/014/README.md,experiments/014/README.md,1
+three,3,19,experiments/README.md,015 · 잘못된 기억으로 완주 단축하기,experiments/015/README.md,experiments/015/README.md,1
+three,3,20,experiments/README.md,016 · 거짓 기억 두세 개로 최단 경로가 가능할까?,experiments/016/README.md,experiments/017-036/README.md,2
+three,3,21,experiments/README.md,017–036 · 스무 가지 조합 실험,experiments/017-036/README.md,experiments/017-036/README.md,1
+three,3,22,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,3,23,experiments/README.md,037 · 같은 111개가 이기는 이유,experiments/037/README.md,experiments/037/README.md,1
+three,3,24,experiments/README.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,3,25,experiments/README.md,038 · 최단 완주에 필요한 표시 수,experiments/038/README.md,experiments/038/README.md,1
+three,3,26,experiments/README.md,039 · 0~159개 예산별 최적 기록,experiments/039/README.md,daily/2026-12-27.md,4
+three,3,27,experiments/README.md,040 · 출발 방향을 누가 고를 수 있나,experiments/040/README.md,daily/2026-12-27.md,4
+three,3,28,experiments/README.md,041 · 끝까지 남은 87번,experiments/041/README.md,experiments/042/README.md,3
+three,3,29,experiments/README.md,042 · 세 좌표가 결정되는 과정,experiments/042/README.md,experiments/042/README.md,1
+three,4,1,daily/2026-12-27.md,실험 목록,experiments/README.md,PROCESS.md,15
+three,4,2,daily/2026-12-27.md,연구 철학,README.md,discoveries/DL-001.md,12
+three,4,3,daily/2026-12-27.md,001–010,experiments/README.md,discoveries/DL-002.md,10
+three,4,4,daily/2026-12-27.md,011,experiments/011/README.md,discoveries/DL-002.md,5
+three,4,5,daily/2026-12-27.md,012,experiments/012/README.md,discoveries/DL-001.md,5
+three,4,6,daily/2026-12-27.md,013,experiments/013/README.md,discoveries/DL-002.md,2
+three,4,7,daily/2026-12-27.md,014,experiments/014/README.md,discoveries/DL-002.md,7
+three,4,8,daily/2026-12-27.md,015,experiments/015/README.md,discoveries/DL-001.md,7
+three,4,9,daily/2026-12-27.md,016,experiments/016/README.md,discoveries/DL-001.md,7
+three,4,10,daily/2026-12-27.md,017–036 전체 결과표,experiments/017-036/README.md,experiments/017-036/README.md,1
+three,4,11,daily/2026-12-27.md,037,experiments/037/README.md,experiments/017-036/README.md,4
+three,4,12,daily/2026-12-27.md,038,experiments/038/README.md,experiments/017-036/README.md,6
+three,4,13,daily/2026-12-27.md,039,experiments/039/README.md,experiments/017-036/README.md,6
+three,4,14,daily/2026-12-27.md,040,experiments/040/README.md,experiments/017-036/README.md,3
+three,4,15,daily/2026-12-27.md,041,experiments/041/README.md,experiments/017-036/README.md,4
+three,4,16,daily/2026-12-27.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,4,17,daily/2026-12-27.md,DL-002,discoveries/DL-002.md,discoveries/DL-002.md,1
+three,4,18,experiments/012/README.md,011,experiments/011/README.md,benchmarks/README.md,7
+three,4,19,experiments/012/README.md,DL-001 기술 카드,discoveries/DL-001.md,benchmarks/README.md,4
+three,4,20,experiments/017-036/README.md,실행 전 질문과 기준,experiments/017-036/PLAN.md,daily/2026-12-27.md,3
+three,4,21,experiments/017-036/README.md,연구소,README.md,daily/2026-12-27.md,13
+three,4,22,experiments/017-036/README.md,기존 기술 카드,discoveries/DL-001.md,PROCESS.md,4
+three,4,23,experiments/017-036/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,4,24,experiments/017-036/README.md,DL-002 기술 카드,discoveries/DL-002.md,PROCESS.md,3
+three,4,25,experiments/017-036/README.md,016의 세 칸,experiments/016/README.md,experiments/017-036/PLAN.md,5
+three,4,26,experiments/040/README.md,039,experiments/039/README.md,daily/2026-12-27.md,7
+three,4,27,experiments/040/README.md,011,experiments/011/README.md,daily/2026-12-27.md,7
+three,4,28,experiments/040/README.md,038,experiments/038/README.md,daily/2026-12-27.md,7
+three,4,29,experiments/040/README.md,041의 세 표시,experiments/041/README.md,daily/2026-12-27.md,12
+three,4,30,graveyard/README.md,실험 노트,experiments/README.md,experiments/README.md,1
+three,4,31,graveyard/README.md,DL-001,discoveries/DL-001.md,benchmarks/README.md,2
+three,4,32,graveyard/README.md,16회 비교,experiments/017-036/README.md,daily/2026-12-27.md,4
