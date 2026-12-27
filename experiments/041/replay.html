@@ -1,0 +1,64 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>87번의 세 칸 · DECALCO-LOGICAL</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1e24;color:#e6f3ef;font:16px/1.6 system-ui,sans-serif}main{max-width:950px;padding:4vw;margin:auto}small,b{color:#87e5c7;letter-spacing:.08em}h1{font-size:clamp(24px,4vw,40px);margin:.3em 0}p{color:#bdcece;margin:.6em 0}section{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;margin:22px 0}canvas{width:100%;display:block;background:#112d34;border-radius:12px}input{accent-color:#75e2c0;width:100%;cursor:pointer}button,select{font:inherit;background:#21454a;color:white;border:1px solid #57747c;border-radius:8px;padding:6px 12px;margin:5px 4px 5px 0}button{cursor:pointer}strong{font-size:26px;display:block;color:#ffd183}hr{border:0;border-top:1px solid #385057;margin:18px 0}footer{font-size:14px;color:#b2c6ca}@media(max-width:650px){section{grid-template-columns:1fr;gap:12px}canvas{max-height:44vh;object-fit:contain}}
+</style><main><small>DECALCO-LOGICAL　 /　 EXP. 041</small>
+<h1>87번의 세 칸</h1>
+<p>첫 열을 돈 뒤 모서리에 좌회전 표시 세 개를 심는다. 맨 아래 줄을 지날 때 남긴 흔적이 다음 열로 길을 낸다.</p>
+<section><div><canvas width="810" height="810" aria-label="87번 이동 경로"></canvas>
+<p>🟩 방문　🟧 좌회전 표시　⚪ 현재 위치</p>
+<button id="play">재생</button><button id="next">한 걸음</button><button id="end">끝까지</button>
+<label id="step"></label><input aria-label="방문 시점" type="range" id="time" min="1"></div>
+<div><label>격자 <select id="size"><option>13×17</option><option>17×13</option><option>13×13</option><option>41×81</option><option>81×81</option></select></label>
+<p>87번은 긴 변을 따라, 빈 판은 짧은 변을 따라 출발한다. 두 방향의 선택은 무료다.</p>
+<b id="heading"></b><hr>
+<label>표시 하나의 비용　<output id="unit"></output> 걸음<input type="range" id="cost" min="0" max="2" step=".05" value="1"></label>
+<p id="base"></p><p id="paid"></p><strong id="gain"></strong><p>총비용은 완주 기준이다. 첫 칸을 포함해 세고, 한 걸음마다 한 칸씩 움직인다.</p>
+</div></section><footer>피터 빅셀 · 2026.12.27　/　경계가 이어지는 빈 격자에서 네 상태 규칙으로 계산한다. 표시 위치는 읽은 뒤에도 주황색으로 남겨 두었다.</footer></main>
+<script>
+const $=id=>document.getElementById(id),ctx=document.querySelector('canvas').getContext('2d')
+let w,h,marks,route,timer
+function build(){
+ stop()
+ ;[w,h]=$('size').value.split('×').map(Number)
+ const east=w>h,a=Math.min(w,h),b=Math.max(w,h)
+ marks=[[a-1,0],[a-1,b-1],[a-2,b-1]].map(([x,y])=>east?[y,(h-x)%h]:[x,y])
+ route=[]
+ const state=new Uint8Array(w*h),seen=new Set()
+ let d=+east,x=0,y=0
+ while(seen.size<w*h){
+ if(route.length===b)for(const [i,j] of marks)state[i+w*j]=2
+ let p=x+y*w
+ route.push([x,y]);seen.add(p)
+ d=(d+[0,1,-1,0][state[p]])&3;state[p]=(state[p]+1)%4
+ x=(x+[0,1,0,-1][d]+w)%w;y=(y+[1,0,-1,0][d]+h)%h
+ if(route.length>w*h+2*a)throw Error('경로 확인 필요')
+ }
+ if(route.length!==w*h+2*a-5)throw Error('방문 수 불일치')
+ $('heading').textContent=east?'87번 →　빈 판 ↑':'87번 ↑　빈 판 →'
+ $('time').max=route.length;$('time').value=b+a
+ draw();price()
+}
+function price(){
+ const c=+$('cost').value,base=w*h+2*Math.min(w,h)-1,total=route.length+3*c
+ $('unit').textContent=c.toFixed(2);$('base').textContent='빈 판　'+base+'회'
+ $('paid').textContent='87번　'+route.length+' + '+(3*c).toFixed(2)+' = '+total.toFixed(2)
+ $('gain').textContent=Math.abs(base-total).toFixed(2)+'걸음 '+(total<base?'절약':total>base?'손해':'동률')
+}
+function draw(){
+ let t=+$('time').value,s=760/Math.max(w,h),ox=(810-w*s)/2,oy=(810-h*s)/2
+ ctx.clearRect(0,0,810,810)
+ function cell([x,y],color){ctx.fillStyle=color;ctx.fillRect(ox+x*s+1,oy+(h-y-1)*s+1,s-2,s-2)}
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++)cell([x,y],'#203f46')
+ for(let i=0;i<t;i++)cell(route[i],'#51bca4')
+ if(t>Math.max(w,h))marks.forEach(m=>cell(m,'#ffa645'))
+ const [x,y]=route[t-1]
+ ctx.beginPath();ctx.arc(ox+(x+.5)*s,oy+(h-y-.5)*s,Math.max(5,s*.29),0,2*Math.PI);ctx.fillStyle='white';ctx.fill();ctx.strokeStyle='#102930';ctx.lineWidth=2;ctx.stroke()
+ $('step').textContent=t+' / '+route.length
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='재생'}
+function advance(n){$('time').value=+$('time').value+n;draw();if(+$('time').value===route.length)stop()}
+$('play').onclick=()=>{if(timer)return stop();if(+$('time').value===route.length)$('time').value=1;$('play').textContent='멈춤';timer=setInterval(()=>advance(Math.ceil(route.length/320)),50)}
+$('next').onclick=()=>{stop();advance(1)};$('end').onclick=()=>{stop();advance(route.length)}
+$('time').oninput=()=>{stop();draw()};$('cost').oninput=price;$('size').onchange=build;build()
+</script></html>
