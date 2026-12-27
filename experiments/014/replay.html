@@ -1,0 +1,47 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>014 · 한 칸의 기억</title>
+<style>body{max-width:1100px;margin:5vh auto;padding:0 4%;background:#10191d;color:#f6f3e7;font:16px/1.55 system-ui}small{letter-spacing:2px;color:#93e8cb}h1{font-size:clamp(26px,4vw,46px);margin:.3em 0}main{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}canvas{width:100%;display:block;margin:8px 0}button{font:inherit;background:#24373e;border:0;color:white;padding:7px 12px;border-radius:6px;cursor:pointer;margin:4px}input{width:100%;accent-color:#8ceaca}p{color:#bfced2}output{font-weight:bold;font-variant-numeric:tabular-nums}section{background:#18272c;padding:12px;border-radius:10px}b{font-size:19px}nav{margin:12px 0}@media(max-width:690px){main{grid-template-columns:1fr}canvas{width:65%;margin:auto}}</style>
+<small>DECALCO-LOGICAL / 014</small>
+<h1>한 칸의 기억이 바꾼 경로</h1>
+<p>81×81 순환 격자에서 첫 열을 지난 직후 표시 하나를 바꿉니다. 색이 칠해진 곳은 방문한 칸, 어두운 곳은 남은 칸입니다. 흰 점은 현재 위치입니다.</p>
+<label>표시 위치 <output id=pos></output> / 81<input type=range min=1 max=81 value=41 id=j></label>
+<nav><button onclick="pick(1)">첫 칸</button><button onclick="pick(2)">최장 지연 2번</button><button onclick="pick(41)">가운데 41번</button><button onclick="pick(81)">끝 칸</button></nav>
+<main id=panels></main>
+<p>방문 순번 <output id=now></output> · 출발 칸을 1로 셉니다. 완주한 화면은 마지막 위치에서 멈춥니다.</p>
+<input aria-label="방문 순번" type=range min=1 id=t>
+<button id=play>재생</button><button onclick="seek(82)">표시 변경 직후</button><button onclick="seek(6722)">정상 완주 시점</button><button onclick="seek(t.max)">모두 완주</button>
+<p>정상 상태 1에서는 우회전합니다. 삭제한 0과 잘못 쓴 3은 모두 직진하지만, 다음에 읽힐 상태가 달라집니다. 2에서는 좌회전합니다.</p>
+<script>
+const $=id=>document.getElementById(id), t=$('t'),j=$('j'),colors=['#8bead2','#ffa06e','#b5a2ff'],fmt=n=>Number(n).toLocaleString('ko-KR')
+let paths,timer
+function route(j,v){
+ let grid=new Uint8Array(6561),seen=new Set(),path=[],x=0,y=0,d=0
+ while(seen.size<6561&&path.length<656100){
+  if(path.length===81)grid[((82-j)%81)*81]=v
+  let i=y*81+x;path.push(i);seen.add(i)
+  d=(d+[0,1,-1,0][grid[i]]+4)%4;grid[i]=(grid[i]+1)%4
+  x=(x+[0,1,0,-1][d]+81)%81;y=(y+[-1,0,1,0][d]+81)%81
+ }
+ return path
+}
+function draw(){
+ let n=+t.value;$('now').textContent=fmt(n)
+ paths.forEach((path,k)=>{
+ let i=Math.min(n,path.length),cells=new Set(path.slice(0,i)),c=$('c'+k).getContext('2d')
+ c.fillStyle='#0b1419';c.fillRect(0,0,486,486)
+ c.fillStyle=colors[k];for(let p of cells)c.fillRect(p%81*6,Math.floor(p/81)*6,5,5)
+ let p=path[i-1];c.fillStyle='white';c.fillRect(p%81*6-2,Math.floor(p/81)*6-2,10,10)
+ $('m'+k).textContent=cells.size===6561?'완주':'남은 칸 '+fmt(6561-cells.size)
+ })
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='재생'}
+function seek(n){stop();t.value=n;draw()}
+function pick(n){
+ j.value=n;$('pos').textContent=n
+ paths=[0,2,3].map(v=>route(n,v))
+ $('panels').innerHTML=paths.map((p,k)=>'<section><b style="color:'+colors[k]+'">'+['삭제 · 0회','왜곡 · 2회','왜곡 · 3회'][k]+'</b><canvas id=c'+k+' width=486 height=486></canvas><output id=m'+k+'></output><br>완주 '+fmt(p.length)+'회 · 지연 '+fmt(p.length-6722)+'</section>').join('')
+ t.max=Math.max(...paths.map(p=>p.length));seek(6722)
+}
+j.oninput=()=>pick(+j.value);t.oninput=()=>seek(t.value)
+$('play').onclick=()=>{if(timer)return stop();if(+t.value===+t.max)t.value=1;$('play').textContent='정지';timer=setInterval(()=>{t.value=Math.min(+t.max,+t.value+(+t.value<7000?70:Math.ceil(+t.max/210)));draw();if(+t.value===+t.max)stop()},45)}
+pick(41)
+</script></html>
