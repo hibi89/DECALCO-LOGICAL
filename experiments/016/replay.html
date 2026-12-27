@@ -1,0 +1,48 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>016 · 세 칸의 연쇄작용</title>
+<style>body{max-width:900px;margin:4vh auto;background:#101922;color:#eaf1ee;font:16px/1.6 system-ui;padding:0 4%}small{color:#6be4bf;letter-spacing:2px}h1{margin:.3em 0}main{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}canvas{width:100%;background:#1e2a39}button,select{font:inherit;background:#25374b;color:white;border:0;padding:6px 12px;border-radius:6px;margin:3px;cursor:pointer}button.on{background:#ffc17d;color:#122536}input{width:100%;accent-color:#76e4be}p{color:#bfced8}strong{font-size:1.5em;color:#76e4be}@media(max-width:630px){main{grid-template-columns:1fr}canvas{max-width:45vh;margin:auto}}</style>
+<small>DECALCO-LOGICAL / EXP.016</small><h1>세 칸이 함께 있어야 빨라진다</h1>
+<p>첫 열을 돌고 난 뒤 선택한 칸에 ‘2회 방문’을 씁니다. 주황색은 아직 읽지 않은 표시, 민트색은 방문한 칸, 흰색은 현재 위치입니다.</p>
+<main><canvas id=board width=648 height=648></canvas><section>
+<select id=size aria-label="격자 크기"><option>81</option><option>5</option><option>3</option></select> × <span id=n></span> 격자
+<p>표시를 켜거나 꺼 보세요. 특히 B만 끄면 어떤 일이 생길까요?</p>
+<button id=A>A</button><button id=B>B</button><button id=C>C</button>
+<p id=info></p><strong id=delta></strong><p id=count></p>
+<input id=step type=range min=1 aria-label="방문 순번"><button id=play>재생</button><button id=start>개입 직후</button><button id=end>완주</button>
+<p>출발 칸은 1회로 셉니다. 재생 속도는 긴 경로에 맞춰 자동으로 바뀝니다.</p></section></main>
+<script>
+const $=id=>document.getElementById(id), t=$('step'),ids=['A','B','C'],ctx=$('board').getContext('2d'),fmt=n=>Number(n).toLocaleString('ko-KR')
+let mask=7,n,path,points,clock
+function reset(){
+ stop();n=+$('size').value;$('n').textContent=n
+ let g=new Uint8Array(n*n),seen=new Set(),d=0,x=0,y=0
+ points=[n-1,n*n-2,n*n-1];path=[]
+ ids.forEach((id,i)=>$(id).className=mask&(1<<i)?'on':'')
+ while(seen.size<n*n && path.length<100*n*n){
+ if(path.length===n)points.forEach((p,i)=>{if(mask&(1<<i))g[p]=2})
+ let p=x+y*n;seen.add(p);path.push(p)
+ d=(d+[0,1,-1,0][g[p]]+4)%4;g[p]=(g[p]+1)%4
+ x=(x+[0,1,0,-1][d]+n)%n;y=(y+[1,0,-1,0][d]+n)%n
+ }
+ const base=n*n+2*n-1,diff=base-path.length
+ t.max=path.length
+ $('info').textContent='정상 '+fmt(base)+'회 · 최단 '+fmt(n*n+1)+'회'
+ $('delta').textContent=seen.size<n*n?'관찰 시간 내 미완주':fmt(path.length)+'회 · '+(diff===0?'동률':fmt(Math.abs(diff))+(diff>0?'회 단축':'회 지연'))
+ seek(n+1)
+}
+function draw(){
+ const k=+t.value,seen=new Set(path.slice(0,k)),w=648/n
+ ctx.clearRect(0,0,648,648)
+ function dot(p,color){ctx.fillStyle=color;ctx.fillRect(p%n*w,648-(Math.floor(p/n)+1)*w,w-1,w-1)}
+ seen.forEach(p=>dot(p,'#68c9b3'))
+ points.forEach((p,i)=>{if(k>n&&(mask&(1<<i))&&!seen.has(p))dot(p,'#ffc17d')})
+ dot(path[k-1],'white')
+ $('count').textContent=fmt(k)+' / '+fmt(path.length)+'회 · 남은 칸 '+fmt(n*n-seen.size)
+}
+function stop(){clearInterval(clock);clock=null;$('play').textContent='재생'}
+function seek(v){stop();t.value=v;draw()}
+ids.forEach((id,i)=>$(id).onclick=()=>{mask^=1<<i;reset()})
+$('size').onchange=reset;t.oninput=()=>seek(t.value)
+$('start').onclick=()=>seek(n+1);$('end').onclick=()=>seek(path.length)
+$('play').onclick=()=>{if(clock)return stop();if(+t.value===path.length)seek(n+1);$('play').textContent='정지';clock=setInterval(()=>{t.value=Math.min(path.length,+t.value+(+t.value<4*n?Math.ceil(n/15):Math.ceil(path.length/220)));draw();if(+t.value===path.length)stop()},n<10?170:35)}
+reset()
+</script></html>
