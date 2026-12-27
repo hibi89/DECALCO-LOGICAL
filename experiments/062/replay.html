@@ -1,0 +1,121 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>끝 칸 하나의 차이 · DECALCO-LOGICAL</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101d24;color:#f3f6ef;font:16px/1.55 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px clamp(14px,4vw,42px)}header,.line,.controls,.group{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,.line{justify-content:space-between}header{font-size:13px;font-weight:700;letter-spacing:.08em;color:#9fd7cf;border-bottom:1px solid #35515b;padding-bottom:14px}h1{font-size:clamp(29px,4.4vw,49px);letter-spacing:-.05em;line-height:1.2;margin:23px 0 12px}p{color:#c4d1d6;margin:8px 0 15px}b,a{color:#93e6cf}button,input,select{font:inherit;color:inherit}button,select{font-size:14px;background:#20343f;border:1px solid #485f68;padding:8px 12px;border-radius:8px;cursor:pointer}button:not(.selected):not(#play):hover{background:#33505a}.selected,#play{background:#92e7cb;color:#0a2629;border-color:#92e7cb;font-weight:700}button:disabled{opacity:.5}label{font-size:14px;color:#d0dee1}input[type=text]{border-radius:7px;background:#101d24;border:1px solid #52707a;padding:8px;min-width:85px;flex:1}.bar{margin:13px 0;background:#1b2e38;border-radius:13px;padding:14px}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tile{background:#192d37;border-radius:13px;overflow:hidden;padding:14px}h2{font-size:17px;margin:0;font-weight:630}.tile strong{font-size:clamp(18px,3vw,30px);letter-spacing:-.03em}.tile canvas{width:100%;display:block;aspect-ratio:1;margin:8px auto}.tint{color:#ffb478}small,footer{font-size:13px;color:#a7bfc7}input[type=range]{accent-color:#8ae7c8;width:100%;margin:14px 0}#numbers{color:#ffca8e;font-weight:700}.meter{height:6px;background:#0a171c;border-radius:7px;margin-top:8px;overflow:hidden}.meter div{height:100%}#error{color:#ffba90}#gain{font-weight:700;font-size:19px}.tag{font-size:12px;color:#c4d6dc}.line span{white-space:nowrap}footer{border-top:1px solid #35515b;margin-top:18px;padding-top:12px}#entry{margin-top:12px}#entry input{flex:1}#snapshot{color:#ffc397}
+@media(max-width:600px){.tiles{gap:6px}.tile{padding:7px}.tile .line{gap:1px;display:block}.tile h2{font-size:14px}.tag,small{font-size:12px}.tile strong{font-size:18px}.bar{padding:10px}button,select{padding:7px 9px}header{font-size:11px}#gain{font-size:16px}main{padding-top:15px}#entry label{width:100%}}
+</style>
+<main>
+<header><span>DECALCO-LOGICAL　 /　 EXP. 059–064</span><span>피터 빅셀</span></header>
+<h1>끝 칸 하나의 차이</h1>
+<p>81×81 바닥에 일부 표시만 남았다. 첫 열을 한 바퀴 돈 뒤 오른쪽 끝에 <b>좌회전 표시 2</b>를 한 번 쓰면 어떤 일이 생길까?</p>
+<div class="controls" id="presets"></div>
+<form id="entry" class="group"><label for="keep">남아 있는 1의 위치</label><input id="keep" type="text" value="53, 55, 70" autocomplete="off" spellcheck="false" aria-describedby="hint"><button type="submit">다시 계산</button></form>
+<small id="hint">1~79의 정수를 쉼표나 공백으로 구분한다. 비우면 추가 표시가 전혀 없다.</small>
+<div id="error" role="alert"></div>
+<div class="bar">
+<div class="line"><span id="gain"></span><span id="numbers"></span></div>
+<small id="formula"></small>
+</div>
+<div class="tiles">
+<article class="tile"><div class="line"><h2 class="tint">끝 칸 비우기</h2><strong id="total0"></strong></div>
+<canvas id="c0" width="810" height="810" aria-label="끝 칸을 비운 순회"></canvas>
+<div class="line"><span id="seen0"></span><span class="tag" id="status0"></span></div><div class="meter"><div style="background:#ffb478" id="m0"></div></div></article>
+<article class="tile"><div class="line"><h2><b>끝 칸에 2 쓰기</b></h2><strong id="total1"></strong></div>
+<canvas id="c1" width="810" height="810" aria-label="끝 칸에 2를 쓴 순회"></canvas>
+<div class="line"><span id="seen1"></span><span class="tag" id="status1"></span></div><div class="meter"><div style="background:#93e6cf" id="m1"></div></div></article>
+</div>
+<div class="bar">
+<div class="line"><label for="time" id="snapshot"></label><small>흰 점은 현재 위치 · 노란색은 처음 남은 표시</small></div>
+<input type="range" id="time" min="1" max="302099" value="6723" aria-label="같은 방문 시점 비교">
+<div class="controls">
+<button id="play">재생</button><button id="begin">처음</button><button id="back">−1</button><button id="next">+1</button><button id="goal">오른쪽 완주 때</button><button id="end">끝까지</button>
+<select id="speed" aria-label="초당 방문 수"><option value="40">초당 40회</option><option value="800" selected>초당 800회</option><option value="5000">초당 5천 회</option><option value="40000">초당 4만 회</option></select></div>
+</div>
+<p id="cost"></p>
+<footer>왼쪽 아래는 (0,0)이며 반대편으로 이어진다. 매번 현재 칸의 상태 0·1·2·3에 따라 직진·우회전·좌회전·직진한 뒤 상태를 한 단계 올린다. 시작 칸도 1회로 센다. 두 경로는 같은 시점으로 비교하며 먼저 끝나면 멈춘다. 왼쪽은 2,000,000회에서 검사를 중단한다. <a href="https://github.com/hibi89/DECALCO-LOGICAL/tree/main/experiments/062">연구 기록</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('ko-KR'),N=6561,W=81,cap=2000000
+let result,keep=[],t=1,timer=0,limit=1
+const samples=[['세 칸 잔여',[53,55,70]],['두 칸 잔여',[68,73]],['한 칸 잔여',[51]],['추가 표시 없음',[]],['10번만 누락',Array.from({length:79},(_,i)=>i+1).filter(i=>i!==10)],['전부 유지',Array.from({length:79},(_,i)=>i+1)]]
+function simulate(correct){
+ const s=new Uint8Array(N),first=new Uint32Array(N),path=new Uint16Array(cap)
+ let p=0,d=0,left=N
+ for(let j=1;j<=cap;j++){
+  if(j===82){for(let i of keep)s[i]=1;if(correct)s[80]=2}
+  path[j-1]=p
+  if(!first[p]){first[p]=j;if(!--left)return {first,path,total:j,done:true}}
+  const v=s[p];s[p]=(v+1)&3;d=(d+(v===1?1:v===2?3:0))&3
+  if(d===0)p=(p+81)%N
+  else if(d===1)p=p%81===80?p-80:p+1
+  else if(d===2)p=(p+6480)%N
+  else p=p%81===0?p+80:p-1
+ }
+ return {first,path,total:cap,done:false}
+}
+function stop(){cancelAnimationFrame(timer);timer=0;$('play').textContent='재생'}
+function paint(n){
+ t=Math.min(limit,Math.max(1,n));$('time').value=t
+ $('snapshot').textContent=fmt(t)+' / '+fmt(limit)+'번째 방문'
+ result.forEach(({first,path,total,done},i)=>{
+  const j=Math.min(t,total),ctx=$('c'+i).getContext('2d')
+  ctx.fillStyle='#08171e';ctx.fillRect(0,0,810,810)
+  let seen=0
+  ctx.fillStyle=i?'#55bea7':'#df9463'
+  for(let p=0;p<N;p++)if(first[p]&&first[p]<=j){
+   ctx.fillRect(p%81*10+1,(80-Math.floor(p/81))*10+1,8,8);seen++
+  }
+  if(j>=82){
+   ctx.fillStyle='#ffda65'
+   for(let x of keep)ctx.fillRect(x*10+1,800,8,10)
+   if(i){ctx.fillStyle='#fd6b98';ctx.fillRect(800,800,10,10)}
+  }
+  let p=path[j-1]
+  ctx.beginPath();ctx.arc(p%81*10+5,(80-Math.floor(p/81))*10+5,9,0,2*Math.PI)
+  ctx.fillStyle='white';ctx.fill();ctx.strokeStyle='#061821';ctx.lineWidth=2;ctx.stroke()
+  $('seen'+i).textContent=fmt(seen)+' / 6,561칸'
+  $('m'+i).style.width=(100*seen/N)+'%'
+  $('status'+i).textContent=done&&j===total?'완주':fmt(N-seen)+'칸 남음'
+ })
+ if(t>=limit)stop()
+}
+function calculate(values){
+ stop();keep=[...new Set(values)].sort((a,b)=>a-b);$('error').textContent=''
+ $('keep').value=keep.join(', ')
+ Array.from($('presets').children).forEach((b,i)=>b.classList.toggle('selected',samples[i][1].join()===keep.join()))
+ result=[simulate(false),simulate(true)]
+ let [left,right]=result
+ let m=79;while(m&&keep.includes(m))m--
+ if(right.total!==6641+(m?m+3:0))throw Error('공식 불일치')
+ result.forEach((r,i)=>$('total'+i).textContent=fmt(r.total)+(r.done?'회':'회 초과'))
+ let d=left.total-right.total
+ $('gain').textContent=(left.done?'':'최소 ')+fmt(Math.abs(d))+'회 '+(d>0?'방문 절약':d<0?'방문 증가':'차이')
+ $('numbers').textContent=keep.length+'개 잔여'
+ $('formula').textContent=m?'가장 오른쪽 누락은 '+m+'번이다. 오른쪽 완주는 6,641 + '+m+' + 3 = '+fmt(right.total)+'회다.':'내부 누락이 없어 오른쪽은 6,641회에 끝난다.'
+ $('cost').textContent='끝 칸에 한 번 쓰는 비용을 더하면 오른쪽은 '+fmt(right.total+1)+'회다. '+(left.done?'왼쪽과 비교한 순이득은 '+fmt(d-1)+'회다.':'왼쪽의 정확한 완주 시각은 확인되지 않았다.')
+ limit=Math.max(left.total,right.total);$('time').max=limit;paint(right.total)
+}
+samples.forEach(([name,values])=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>calculate(values);$('presets').append(b)})
+$('entry').onsubmit=e=>{
+ e.preventDefault()
+ let tokens=$('keep').value.trim().split(/[\s,]+/).filter(Boolean)
+ if(tokens.some(s=>!/^\d+$/.test(s)||+s<1||+s>79)){$('error').textContent='1부터 79까지의 정수만 입력해 줘.';return}
+ calculate(tokens.map(Number))
+}
+for(const [id,fn] of Object.entries({begin:()=>1,back:()=>t-1,next:()=>t+1,goal:()=>result[1].total,end:()=>limit}))$(id).onclick=()=>{stop();paint(fn())}
+$('time').oninput=e=>{stop();paint(+e.target.value)}
+$('play').onclick=()=>{
+ if(timer)return stop()
+ if(t>=limit)paint(1)
+ $('play').textContent='멈춤'
+ let before=performance.now(),pos=t
+ function frame(now){
+  pos+=(now-before)*Number($('speed').value)/1000;before=now
+  if(Math.floor(pos)!==t)paint(Math.floor(pos))
+  if(t<limit)timer=requestAnimationFrame(frame)
+ }
+ timer=requestAnimationFrame(frame)
+}
+calculate(samples[0][1])
+</script></html>
