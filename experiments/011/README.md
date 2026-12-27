@@ -22,3 +22,5 @@ Python 3.11에서 이 폴더의 `python test.py`로 재현한다. 다음 질문�
 ## 선행 사례와 독창성
 
 [Cracklefield 사용자 설명서 12쪽](https://www.lootaudio.com/_media/images/kontakthub/images/SzcZ/Cracklefield/cracklefield.pdf#page=12)에 이미 직진·우회전·좌회전 순서의 3상태 FRL Ant가 나온다. 010의 15번은 4상태지만 011의 첫 완주까지는 네 번째 명령을 읽지 않으므로 같은 초기 조건에서 FRL과 경로가 같다. 첫 완주 방문 수 식은 이 실험에서 독립적으로 유도했다. 같은 식의 선행 발표 여부는 미확인이다. 출발점을 빼고 실제 이동 횟수로 세면 WH + 2H − 2다.
+
+[DL-001 기술 카드](../../discoveries/DL-001.md) · [비교 실험](../../benchmarks/)
