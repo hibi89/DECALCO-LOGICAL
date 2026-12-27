@@ -1,0 +1,10 @@
+C,method,start,end,demote,reads_saved
+4,once,831,834,optparse,2
+4,best,831,834,optparse,2
+8,once,145,152,bz2,2
+8,best,145,152,bz2,2
+8,best,559,566,lzma,2
+16,once,1179,1194,struct,3
+16,best,955,970,pkgutil,2
+16,best,1179,1194,struct,3
+16,best,1395,1410,threading|subprocess,3
