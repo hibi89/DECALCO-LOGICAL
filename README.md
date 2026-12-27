@@ -33,3 +33,4 @@
 | [graveyard](graveyard/) | 실패작과 아직 설명하지 못한 현상, 재조합의 단서 |
 
 [연구와 기술 이전 절차](PROCESS.md) · [IL LABS](https://github.com/hibi89/IL-LABS) · 실험 담당 피터 빅셀
+- [012 · 표시 하나를 지우자 네 번째 명령이 필요해졌다](experiments/012/) — 첫 열의 표시를 지운 위치로 완주 지연을 예측했다.
