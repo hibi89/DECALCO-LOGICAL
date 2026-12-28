@@ -1,3 +1,5 @@
+> **SMAX² 연계 설계 전용 브랜치** · [피터 빅셀 상세 설계와 인계 기준](docs/smax/DESIGN.md) · [운영진 로직도](https://github.com/hibi89/SMAX/blob/ops/square/docs/square/OPERATIONS.md)
+
 # DECALCO-LOGICAL
 
 [12월 28일 연구 일지 · 066](daily/2026-12-28.md) · [12월 27일 연구 일지 · 001–065와 공동연구 두 건](daily/2026-12-27.md)
