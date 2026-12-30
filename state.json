@@ -66881,3590 +66881,6 @@
   "history": [
    {
     "task": {
-     "number": 5,
-     "source": "G4-guided",
-     "parent": [
-      14,
-      0,
-      1,
-      3,
-      2,
-      3
-     ],
-     "target": "switch",
-     "margin": -7.56,
-     "worst": -16,
-     "seed": 15000,
-     "environments": [
-      [
-       6,
-       4
-      ],
-      [
-       5,
-       8
-      ]
-     ],
-     "arms": {
-      "guided": [
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        3,
-        5
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        5
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        3,
-        3
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        2,
-        5
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        2,
-        4
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        3,
-        4
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        2,
-        1
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        2,
-        3
-       ],
-       [
-        14,
-        0,
-        4,
-        3,
-        3,
-        1
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        1,
-        1
-       ]
-      ],
-      "random": [
-       [
-        16,
-        0,
-        2,
-        5,
-        2,
-        4
-       ],
-       [
-        16,
-        0,
-        1,
-        5,
-        2,
-        3
-       ],
-       [
-        7,
-        4,
-        1,
-        0,
-        1,
-        2
-       ],
-       [
-        14,
-        0,
-        4,
-        2,
-        3,
-        5
-       ],
-       [
-        5,
-        4,
-        3,
-        0,
-        2,
-        3
-       ],
-       [
-        10,
-        2,
-        4,
-        4,
-        2,
-        3
-       ],
-       [
-        14,
-        1,
-        3,
-        2,
-        1,
-        1
-       ],
-       [
-        6,
-        0,
-        1,
-        1,
-        4,
-        4
-       ],
-       [
-        7,
-        0,
-        2,
-        6,
-        1,
-        2
-       ],
-       [
-        8,
-        3,
-        6,
-        2,
-        2,
-        1
-       ],
-       [
-        10,
-        2,
-        5,
-        6,
-        3,
-        2
-       ],
-       [
-        16,
-        4,
-        6,
-        2,
-        0,
-        1
-       ]
-      ]
-     }
-    },
-    "training": {
-     "guided": [
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -11.44,
-       -18,
-       16.3
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -7.76,
-       -17,
-       33.809999999999995
-      ],
-      [
-       -15.01,
-       -18,
-       22.740000000000002
-      ],
-      [
-       -12.3,
-       -17,
-       21.66
-      ],
-      [
-       -9.77,
-       -18,
-       20.9
-      ],
-      [
-       -7.09,
-       -30,
-       52.49
-      ],
-      [
-       -9.21,
-       -14,
-       36.519999999999996
-      ],
-      [
-       -3.73,
-       -21,
-       58.410000000000004
-      ],
-      [
-       -9.87,
-       -30,
-       47.53
-      ]
-     ],
-     "random": [
-      [
-       -12.3,
-       -17,
-       21.66
-      ],
-      [
-       -9.21,
-       -14,
-       36.18
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -11.44,
-       -18,
-       16.3
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -13,
-       19.82
-      ],
-      [
-       -6.9,
-       -27,
-       53.51
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -12,
-       0.27
-      ],
-      [
-       -8.0,
-       -6,
-       35.31
-      ],
-      [
-       -8.0,
-       -17,
-       26.07
-      ],
-      [
-       -5.7,
-       -33,
-       52.56000000000001
-      ]
-     ]
-    },
-    "checks": {
-     "parent": [
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 15500,
-       "scores": {
-        "stable": {
-         "avg": 27.4,
-         "worst": 20,
-         "worst_seed": 15528,
-         "active": 793,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.1,
-         "worst": -9,
-         "worst_seed": 15544,
-         "active": 4,
-         "switches": 3,
-         "losses": 2
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -7.51,
-         "worst": -16,
-         "worst_seed": 15528,
-         "active": 293,
-         "switches": 200,
-         "losses": 100
-        }
-       }
-      },
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 15600,
-       "scores": {
-        "stable": {
-         "avg": 25.75,
-         "worst": 4,
-         "worst_seed": 15675,
-         "active": 770,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.12,
-         "worst": -6,
-         "worst_seed": 15692,
-         "active": 9,
-         "switches": 4,
-         "losses": 3
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -8.93,
-         "worst": -14,
-         "worst_seed": 15671,
-         "active": 177,
-         "switches": 178,
-         "losses": 89
-        }
-       }
-      }
-     ],
-     "guided": [
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 15500,
-       "scores": {
-        "stable": {
-         "avg": 35.21,
-         "worst": 28,
-         "worst_seed": 15528,
-         "active": 990,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.5,
-         "worst": -25,
-         "worst_seed": 15582,
-         "active": 271,
-         "switches": 84,
-         "losses": 46
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.3,
-         "worst": -8,
-         "worst_seed": 15528,
-         "active": 490,
-         "switches": 200,
-         "losses": 22
-        }
-       }
-      },
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 15600,
-       "scores": {
-        "stable": {
-         "avg": 32.75,
-         "worst": 12,
-         "worst_seed": 15675,
-         "active": 951,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.85,
-         "worst": -16,
-         "worst_seed": 15695,
-         "active": 306,
-         "switches": 67,
-         "losses": 36
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.81,
-         "worst": -15,
-         "worst_seed": 15685,
-         "active": 355,
-         "switches": 196,
-         "losses": 94
-        }
-       }
-      }
-     ],
-     "random": [
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 15500,
-       "scores": {
-        "stable": {
-         "avg": 35.17,
-         "worst": 27,
-         "worst_seed": 15551,
-         "active": 989,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -4.13,
-         "worst": -23,
-         "worst_seed": 15527,
-         "active": 846,
-         "switches": 116,
-         "losses": 67
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -0.23,
-         "worst": -8,
-         "worst_seed": 15551,
-         "active": 496,
-         "switches": 200,
-         "losses": 29
-        }
-       }
-      },
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 15600,
-       "scores": {
-        "stable": {
-         "avg": 32.46,
-         "worst": 18,
-         "worst_seed": 15685,
-         "active": 946,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.59,
-         "worst": -20,
-         "worst_seed": 15684,
-         "active": 840,
-         "switches": 115,
-         "losses": 65
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -6.99,
-         "worst": -24,
-         "worst_seed": 15610,
-         "active": 398,
-         "switches": 194,
-         "losses": 97
-        }
-       }
-      }
-     ]
-    },
-    "winner": "guided",
-    "child": {
-     "source": "G5-guided",
-     "params": [
-      14,
-      0,
-      4,
-      3,
-      3,
-      1
-     ],
-     "rows": [
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 15500,
-       "scores": {
-        "stable": {
-         "avg": 35.21,
-         "worst": 28,
-         "worst_seed": 15528,
-         "active": 990,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.5,
-         "worst": -25,
-         "worst_seed": 15582,
-         "active": 271,
-         "switches": 84,
-         "losses": 46
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.3,
-         "worst": -8,
-         "worst_seed": 15528,
-         "active": 490,
-         "switches": 200,
-         "losses": 22
-        }
-       }
-      },
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 15600,
-       "scores": {
-        "stable": {
-         "avg": 32.75,
-         "worst": 12,
-         "worst_seed": 15675,
-         "active": 951,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.85,
-         "worst": -16,
-         "worst_seed": 15695,
-         "active": 306,
-         "switches": 67,
-         "losses": 36
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 15600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.81,
-         "worst": -15,
-         "worst_seed": 15685,
-         "active": 355,
-         "switches": 196,
-         "losses": 94
-        }
-       }
-      }
-     ]
-    },
-    "run": "52716132106",
-    "sha": "fe77dab57f13fb9a1be870e172a34484a118187c"
-   },
-   {
-    "task": {
-     "number": 6,
-     "source": "G5-guided",
-     "parent": [
-      14,
-      0,
-      4,
-      3,
-      3,
-      1
-     ],
-     "target": "switch",
-     "margin": -3.81,
-     "worst": -15,
-     "seed": 16000,
-     "environments": [
-      [
-       5,
-       8
-      ],
-      [
-       6,
-       4
-      ],
-      [
-       11,
-       4
-      ]
-     ],
-     "arms": {
-      "guided": [
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        2
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        3,
-        3
-       ],
-       [
-        14,
-        0,
-        2,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        1
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        1
-       ],
-       [
-        14,
-        0,
-        4,
-        3,
-        4,
-        1
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        3,
-        1
-       ],
-       [
-        14,
-        0,
-        2,
-        3,
-        4,
-        1
-       ],
-       [
-        14,
-        0,
-        4,
-        3,
-        4,
-        2
-       ]
-      ],
-      "random": [
-       [
-        6,
-        0,
-        2,
-        4,
-        1,
-        5
-       ],
-       [
-        10,
-        4,
-        6,
-        6,
-        1,
-        5
-       ],
-       [
-        10,
-        5,
-        6,
-        2,
-        1,
-        4
-       ],
-       [
-        8,
-        1,
-        5,
-        3,
-        2,
-        5
-       ],
-       [
-        10,
-        0,
-        6,
-        6,
-        3,
-        5
-       ],
-       [
-        5,
-        4,
-        1,
-        3,
-        4,
-        2
-       ],
-       [
-        7,
-        5,
-        5,
-        5,
-        3,
-        5
-       ],
-       [
-        7,
-        3,
-        1,
-        3,
-        1,
-        1
-       ],
-       [
-        16,
-        1,
-        4,
-        4,
-        2,
-        2
-       ],
-       [
-        14,
-        1,
-        6,
-        3,
-        1,
-        5
-       ],
-       [
-        12,
-        3,
-        2,
-        3,
-        0,
-        2
-       ],
-       [
-        10,
-        1,
-        1,
-        3,
-        0,
-        1
-       ]
-      ]
-     }
-    },
-    "training": {
-     "guided": [
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -15,
-       -0.21
-      ],
-      [
-       -8.21,
-       -18,
-       74.31
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -15,
-       -4.13
-      ],
-      [
-       -8.0,
-       -14,
-       -4.58
-      ],
-      [
-       -8.0,
-       -20,
-       -3.91
-      ],
-      [
-       -3.88,
-       -16,
-       114.10000000000001
-      ],
-      [
-       -8.0,
-       -14,
-       -4.5600000000000005
-      ],
-      [
-       -8.0,
-       -15,
-       -0.21
-      ]
-     ],
-     "random": [
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -11.44,
-       -20,
-       27.98
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -15.08,
-       -19,
-       31.89
-      ],
-      [
-       -11.44,
-       -20,
-       29.180000000000003
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -17,
-       14.879999999999999
-      ],
-      [
-       -6.53,
-       -17,
-       99.13
-      ],
-      [
-       -15.28,
-       -20,
-       49.75
-      ],
-      [
-       -6.51,
-       -16,
-       100.47
-      ],
-      [
-       -7.68,
-       -13,
-       94.47
-      ]
-     ]
-    },
-    "checks": {
-     "parent": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 16500,
-       "scores": {
-        "stable": {
-         "avg": 33.28,
-         "worst": 16,
-         "worst_seed": 16521,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.45,
-         "worst": -16,
-         "worst_seed": 16502,
-         "active": 170,
-         "switches": 57,
-         "losses": 34
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.69,
-         "worst": -15,
-         "worst_seed": 16560,
-         "active": 362,
-         "switches": 198,
-         "losses": 95
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 16600,
-       "scores": {
-        "stable": {
-         "avg": 35.07,
-         "worst": 12,
-         "worst_seed": 16611,
-         "active": 988,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.1,
-         "worst": -16,
-         "worst_seed": 16677,
-         "active": 243,
-         "switches": 60,
-         "losses": 31
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.16,
-         "worst": -16,
-         "worst_seed": 16655,
-         "active": 489,
-         "switches": 198,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 4,
-       "seed": 16700,
-       "scores": {
-        "stable": {
-         "avg": 35.25,
-         "worst": 18,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.6,
-         "worst": -17,
-         "worst_seed": 16792,
-         "active": 259,
-         "switches": 66,
-         "losses": 36
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 23.87,
-         "worst": 9,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ],
-     "guided": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 16500,
-       "scores": {
-        "stable": {
-         "avg": 33.28,
-         "worst": 16,
-         "worst_seed": 16521,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.77,
-         "worst": -16,
-         "worst_seed": 16502,
-         "active": 135,
-         "switches": 63,
-         "losses": 35
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.65,
-         "worst": -15,
-         "worst_seed": 16560,
-         "active": 361,
-         "switches": 198,
-         "losses": 95
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 16600,
-       "scores": {
-        "stable": {
-         "avg": 35.07,
-         "worst": 12,
-         "worst_seed": 16611,
-         "active": 988,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.65,
-         "worst": -16,
-         "worst_seed": 16677,
-         "active": 194,
-         "switches": 69,
-         "losses": 34
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.16,
-         "worst": -16,
-         "worst_seed": 16655,
-         "active": 489,
-         "switches": 198,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 4,
-       "seed": 16700,
-       "scores": {
-        "stable": {
-         "avg": 35.25,
-         "worst": 18,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.2,
-         "worst": -16,
-         "worst_seed": 16796,
-         "active": 210,
-         "switches": 78,
-         "losses": 39
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 23.87,
-         "worst": 9,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ],
-     "random": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 16500,
-       "scores": {
-        "stable": {
-         "avg": 30.44,
-         "worst": 18,
-         "worst_seed": 16502,
-         "active": 889,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.97,
-         "worst": -12,
-         "worst_seed": 16599,
-         "active": 33,
-         "switches": 21,
-         "losses": 11
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -6.34,
-         "worst": -16,
-         "worst_seed": 16530,
-         "active": 289,
-         "switches": 196,
-         "losses": 98
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 16600,
-       "scores": {
-        "stable": {
-         "avg": 31.45,
-         "worst": 22,
-         "worst_seed": 16611,
-         "active": 900,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.3,
-         "worst": -9,
-         "worst_seed": 16607,
-         "active": 16,
-         "switches": 9,
-         "losses": 7
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.66,
-         "worst": -10,
-         "worst_seed": 16611,
-         "active": 400,
-         "switches": 200,
-         "losses": 100
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 4,
-       "seed": 16700,
-       "scores": {
-        "stable": {
-         "avg": 31.61,
-         "worst": 25,
-         "worst_seed": 16785,
-         "active": 900,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.07,
-         "worst": -13,
-         "worst_seed": 16742,
-         "active": 37,
-         "switches": 23,
-         "losses": 13
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 20.23,
-         "worst": 16,
-         "worst_seed": 16785,
-         "active": 900,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ]
-    },
-    "winner": "guided",
-    "child": {
-     "source": "G6-guided",
-     "params": [
-      14,
-      0,
-      3,
-      3,
-      3,
-      1
-     ],
-     "rows": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 16500,
-       "scores": {
-        "stable": {
-         "avg": 33.28,
-         "worst": 16,
-         "worst_seed": 16521,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.77,
-         "worst": -16,
-         "worst_seed": 16502,
-         "active": 135,
-         "switches": 63,
-         "losses": 35
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.65,
-         "worst": -15,
-         "worst_seed": 16560,
-         "active": 361,
-         "switches": 198,
-         "losses": 95
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 16600,
-       "scores": {
-        "stable": {
-         "avg": 35.07,
-         "worst": 12,
-         "worst_seed": 16611,
-         "active": 988,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.65,
-         "worst": -16,
-         "worst_seed": 16677,
-         "active": 194,
-         "switches": 69,
-         "losses": 34
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.16,
-         "worst": -16,
-         "worst_seed": 16655,
-         "active": 489,
-         "switches": 198,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 4,
-       "seed": 16700,
-       "scores": {
-        "stable": {
-         "avg": 35.25,
-         "worst": 18,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.2,
-         "worst": -16,
-         "worst_seed": 16796,
-         "active": 210,
-         "switches": 78,
-         "losses": 39
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 16700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 23.87,
-         "worst": 9,
-         "worst_seed": 16785,
-         "active": 991,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ]
-    },
-    "run": "52716132106",
-    "sha": "fe77dab57f13fb9a1be870e172a34484a118187c"
-   },
-   {
-    "task": {
-     "number": 7,
-     "source": "G6-guided",
-     "parent": [
-      14,
-      0,
-      3,
-      3,
-      3,
-      1
-     ],
-     "target": "switch",
-     "margin": -3.65,
-     "worst": -15,
-     "seed": 17000,
-     "environments": [
-      [
-       5,
-       8
-      ],
-      [
-       6,
-       4
-      ],
-      [
-       8,
-       6
-      ]
-     ],
-     "arms": {
-      "guided": [
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        1
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        3,
-        4
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        3,
-        1
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        2,
-        3,
-        3,
-        3
-       ],
-       [
-        14,
-        0,
-        2,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        2
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        2,
-        3,
-        3,
-        2
-       ],
-       [
-        14,
-        0,
-        3,
-        3,
-        4,
-        3
-       ],
-       [
-        14,
-        0,
-        1,
-        3,
-        4,
-        1
-       ]
-      ],
-      "random": [
-       [
-        13,
-        0,
-        6,
-        2,
-        3,
-        1
-       ],
-       [
-        6,
-        4,
-        4,
-        5,
-        0,
-        2
-       ],
-       [
-        16,
-        0,
-        2,
-        6,
-        1,
-        2
-       ],
-       [
-        13,
-        1,
-        5,
-        1,
-        4,
-        2
-       ],
-       [
-        9,
-        5,
-        1,
-        3,
-        0,
-        3
-       ],
-       [
-        12,
-        0,
-        3,
-        4,
-        3,
-        1
-       ],
-       [
-        15,
-        1,
-        6,
-        1,
-        3,
-        1
-       ],
-       [
-        6,
-        4,
-        5,
-        2,
-        3,
-        3
-       ],
-       [
-        6,
-        3,
-        6,
-        5,
-        2,
-        4
-       ],
-       [
-        10,
-        2,
-        3,
-        2,
-        3,
-        3
-       ],
-       [
-        16,
-        2,
-        5,
-        5,
-        3,
-        4
-       ],
-       [
-        5,
-        0,
-        5,
-        5,
-        1,
-        5
-       ]
-      ]
-     }
-    },
-    "training": {
-     "guided": [
-      [
-       -8.0,
-       -25,
-       -6.56
-      ],
-      [
-       -9.5,
-       -18,
-       36.830000000000005
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -4.23,
-       -23,
-       95.94
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -7.77,
-       -18,
-       58.05
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -11,
-       -0.21
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -7.01,
-       -15,
-       81.72
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -23,
-       -6.45
-      ]
-     ],
-     "random": [
-      [
-       -5.74,
-       -21,
-       99.10000000000001
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -6.57,
-       -17,
-       77.18
-      ],
-      [
-       -8.0,
-       -14,
-       -0.19
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -3.2,
-       -16,
-       104.17
-      ],
-      [
-       -5.74,
-       -23,
-       95.97
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -18,
-       42.89
-      ],
-      [
-       -9.5,
-       -18,
-       36.660000000000004
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ]
-     ]
-    },
-    "checks": {
-     "parent": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 17500,
-       "scores": {
-        "stable": {
-         "avg": 33.17,
-         "worst": 4,
-         "worst_seed": 17558,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.52,
-         "worst": -16,
-         "worst_seed": 17521,
-         "active": 197,
-         "switches": 75,
-         "losses": 39
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.43,
-         "worst": -15,
-         "worst_seed": 17555,
-         "active": 364,
-         "switches": 198,
-         "losses": 98
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 17600,
-       "scores": {
-        "stable": {
-         "avg": 34.83,
-         "worst": 24,
-         "worst_seed": 17652,
-         "active": 980,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.41,
-         "worst": -14,
-         "worst_seed": 17636,
-         "active": 183,
-         "switches": 66,
-         "losses": 32
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -0.28,
-         "worst": -11,
-         "worst_seed": 17652,
-         "active": 480,
-         "switches": 200,
-         "losses": 27
-        }
-       }
-      },
-      {
-       "shift": 8,
-       "scan": 6,
-       "seed": 17700,
-       "scores": {
-        "stable": {
-         "avg": 34.24,
-         "worst": 0,
-         "worst_seed": 17797,
-         "active": 972,
-         "switches": 99,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -2.9,
-         "worst": -16,
-         "worst_seed": 17707,
-         "active": 211,
-         "switches": 75,
-         "losses": 39
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 8.23,
-         "worst": -13,
-         "worst_seed": 17764,
-         "active": 675,
-         "switches": 198,
-         "losses": 1
-        }
-       }
-      }
-     ],
-     "guided": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 17500,
-       "scores": {
-        "stable": {
-         "avg": 33.17,
-         "worst": 4,
-         "worst_seed": 17558,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.74,
-         "worst": -15,
-         "worst_seed": 17552,
-         "active": 99,
-         "switches": 90,
-         "losses": 45
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.43,
-         "worst": -15,
-         "worst_seed": 17555,
-         "active": 364,
-         "switches": 198,
-         "losses": 98
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 17600,
-       "scores": {
-        "stable": {
-         "avg": 34.83,
-         "worst": 24,
-         "worst_seed": 17652,
-         "active": 980,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -3.54,
-         "worst": -21,
-         "worst_seed": 17635,
-         "active": 87,
-         "switches": 89,
-         "losses": 38
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -0.28,
-         "worst": -11,
-         "worst_seed": 17652,
-         "active": 480,
-         "switches": 200,
-         "losses": 27
-        }
-       }
-      },
-      {
-       "shift": 8,
-       "scan": 6,
-       "seed": 17700,
-       "scores": {
-        "stable": {
-         "avg": 34.24,
-         "worst": 0,
-         "worst_seed": 17797,
-         "active": 972,
-         "switches": 99,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -4.0,
-         "worst": -16,
-         "worst_seed": 17707,
-         "active": 106,
-         "switches": 97,
-         "losses": 47
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 8.23,
-         "worst": -13,
-         "worst_seed": 17764,
-         "active": 675,
-         "switches": 198,
-         "losses": 1
-        }
-       }
-      }
-     ],
-     "random": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 17500,
-       "scores": {
-        "stable": {
-         "avg": 33.17,
-         "worst": 4,
-         "worst_seed": 17558,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.16,
-         "worst": -16,
-         "worst_seed": 17521,
-         "active": 69,
-         "switches": 25,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.43,
-         "worst": -15,
-         "worst_seed": 17555,
-         "active": 364,
-         "switches": 198,
-         "losses": 98
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 17600,
-       "scores": {
-        "stable": {
-         "avg": 34.83,
-         "worst": 24,
-         "worst_seed": 17652,
-         "active": 980,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.94,
-         "worst": -14,
-         "worst_seed": 17636,
-         "active": 70,
-         "switches": 26,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -0.28,
-         "worst": -11,
-         "worst_seed": 17652,
-         "active": 480,
-         "switches": 200,
-         "losses": 27
-        }
-       }
-      },
-      {
-       "shift": 8,
-       "scan": 6,
-       "seed": 17700,
-       "scores": {
-        "stable": {
-         "avg": 34.24,
-         "worst": 0,
-         "worst_seed": 17797,
-         "active": 972,
-         "switches": 99,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.49,
-         "worst": -14,
-         "worst_seed": 17761,
-         "active": 109,
-         "switches": 35,
-         "losses": 19
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 8.23,
-         "worst": -13,
-         "worst_seed": 17764,
-         "active": 675,
-         "switches": 198,
-         "losses": 1
-        }
-       }
-      }
-     ]
-    },
-    "winner": "random",
-    "child": {
-     "source": "G7-random",
-     "params": [
-      12,
-      0,
-      3,
-      4,
-      3,
-      1
-     ],
-     "rows": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 17500,
-       "scores": {
-        "stable": {
-         "avg": 33.17,
-         "worst": 4,
-         "worst_seed": 17558,
-         "active": 960,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.16,
-         "worst": -16,
-         "worst_seed": 17521,
-         "active": 69,
-         "switches": 25,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.43,
-         "worst": -15,
-         "worst_seed": 17555,
-         "active": 364,
-         "switches": 198,
-         "losses": 98
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 17600,
-       "scores": {
-        "stable": {
-         "avg": 34.83,
-         "worst": 24,
-         "worst_seed": 17652,
-         "active": 980,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.94,
-         "worst": -14,
-         "worst_seed": 17636,
-         "active": 70,
-         "switches": 26,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -0.28,
-         "worst": -11,
-         "worst_seed": 17652,
-         "active": 480,
-         "switches": 200,
-         "losses": 27
-        }
-       }
-      },
-      {
-       "shift": 8,
-       "scan": 6,
-       "seed": 17700,
-       "scores": {
-        "stable": {
-         "avg": 34.24,
-         "worst": 0,
-         "worst_seed": 17797,
-         "active": 972,
-         "switches": 99,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.49,
-         "worst": -14,
-         "worst_seed": 17761,
-         "active": 109,
-         "switches": 35,
-         "losses": 19
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 17700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 8.23,
-         "worst": -13,
-         "worst_seed": 17764,
-         "active": 675,
-         "switches": 198,
-         "losses": 1
-        }
-       }
-      }
-     ]
-    },
-    "run": "52716132106",
-    "sha": "fe77dab57f13fb9a1be870e172a34484a118187c"
-   },
-   {
-    "task": {
-     "number": 8,
-     "source": "G7-random",
-     "parent": [
-      12,
-      0,
-      3,
-      4,
-      3,
-      1
-     ],
-     "target": "switch",
-     "margin": -3.43,
-     "worst": -15,
-     "seed": 18000,
-     "environments": [
-      [
-       5,
-       8
-      ],
-      [
-       6,
-       4
-      ],
-      [
-       11,
-       3
-      ]
-     ],
-     "arms": {
-      "guided": [
-       [
-        12,
-        0,
-        1,
-        4,
-        3,
-        2
-       ],
-       [
-        12,
-        0,
-        1,
-        4,
-        4,
-        1
-       ],
-       [
-        12,
-        0,
-        2,
-        4,
-        4,
-        2
-       ],
-       [
-        12,
-        0,
-        1,
-        4,
-        4,
-        3
-       ],
-       [
-        12,
-        0,
-        1,
-        4,
-        3,
-        1
-       ],
-       [
-        12,
-        0,
-        1,
-        4,
-        4,
-        4
-       ],
-       [
-        12,
-        0,
-        3,
-        4,
-        4,
-        4
-       ],
-       [
-        12,
-        0,
-        3,
-        4,
-        4,
-        2
-       ],
-       [
-        12,
-        0,
-        3,
-        4,
-        4,
-        1
-       ],
-       [
-        12,
-        0,
-        2,
-        4,
-        3,
-        2
-       ],
-       [
-        12,
-        0,
-        1,
-        4,
-        4,
-        2
-       ],
-       [
-        12,
-        0,
-        3,
-        4,
-        3,
-        2
-       ]
-      ],
-      "random": [
-       [
-        12,
-        4,
-        2,
-        0,
-        0,
-        5
-       ],
-       [
-        15,
-        3,
-        2,
-        3,
-        3,
-        3
-       ],
-       [
-        9,
-        2,
-        5,
-        2,
-        1,
-        1
-       ],
-       [
-        11,
-        2,
-        1,
-        1,
-        4,
-        2
-       ],
-       [
-        15,
-        5,
-        4,
-        6,
-        2,
-        5
-       ],
-       [
-        13,
-        2,
-        6,
-        4,
-        4,
-        4
-       ],
-       [
-        14,
-        0,
-        2,
-        2,
-        1,
-        4
-       ],
-       [
-        6,
-        4,
-        4,
-        6,
-        3,
-        4
-       ],
-       [
-        5,
-        3,
-        3,
-        2,
-        4,
-        5
-       ],
-       [
-        13,
-        1,
-        5,
-        1,
-        1,
-        1
-       ],
-       [
-        14,
-        3,
-        2,
-        4,
-        2,
-        1
-       ],
-       [
-        7,
-        0,
-        4,
-        3,
-        3,
-        3
-       ]
-      ]
-     }
-    },
-    "training": {
-     "guided": [
-      [
-       -6.87,
-       -16,
-       81.92999999999999
-      ],
-      [
-       -8.0,
-       -12,
-       -1.06
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -3.05,
-       -15,
-       113.21000000000001
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       -15,
-       -0.96
-      ],
-      [
-       -6.87,
-       -16,
-       81.92999999999999
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -6.87,
-       -16,
-       81.92999999999999
-      ]
-     ],
-     "random": [
-      [
-       -11.83,
-       -19,
-       35.74
-      ],
-      [
-       -7.73,
-       -17,
-       51.85
-      ],
-      [
-       -8.0,
-       -14,
-       89.16
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -12.87,
-       -16,
-       53.84
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -8.0,
-       0,
-       0.0
-      ],
-      [
-       -5.97,
-       -27,
-       106.56
-      ],
-      [
-       -5.48,
-       -24,
-       104.84
-      ],
-      [
-       -8.0,
-       -13,
-       18.419999999999998
-      ]
-     ]
-    },
-    "checks": {
-     "parent": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 18500,
-       "scores": {
-        "stable": {
-         "avg": 33.0,
-         "worst": 8,
-         "worst_seed": 18564,
-         "active": 950,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.86,
-         "worst": -14,
-         "worst_seed": 18594,
-         "active": 56,
-         "switches": 22,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.25,
-         "worst": -14,
-         "worst_seed": 18561,
-         "active": 353,
-         "switches": 194,
-         "losses": 87
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 18600,
-       "scores": {
-        "stable": {
-         "avg": 35.34,
-         "worst": 31,
-         "worst_seed": 18601,
-         "active": 994,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.32,
-         "worst": -16,
-         "worst_seed": 18622,
-         "active": 64,
-         "switches": 29,
-         "losses": 14
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.3,
-         "worst": -5,
-         "worst_seed": 18613,
-         "active": 494,
-         "switches": 200,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 3,
-       "seed": 18700,
-       "scores": {
-        "stable": {
-         "avg": 30.63,
-         "worst": 17,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.76,
-         "worst": -13,
-         "worst_seed": 18734,
-         "active": 70,
-         "switches": 26,
-         "losses": 11
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 19.24,
-         "worst": 7,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ],
-     "guided": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 18500,
-       "scores": {
-        "stable": {
-         "avg": 33.0,
-         "worst": 8,
-         "worst_seed": 18564,
-         "active": 950,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.95,
-         "worst": -14,
-         "worst_seed": 18598,
-         "active": 35,
-         "switches": 27,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.25,
-         "worst": -14,
-         "worst_seed": 18561,
-         "active": 353,
-         "switches": 194,
-         "losses": 87
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 18600,
-       "scores": {
-        "stable": {
-         "avg": 35.34,
-         "worst": 31,
-         "worst_seed": 18601,
-         "active": 994,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.16,
-         "worst": -12,
-         "worst_seed": 18628,
-         "active": 39,
-         "switches": 33,
-         "losses": 15
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.3,
-         "worst": -5,
-         "worst_seed": 18613,
-         "active": 494,
-         "switches": 200,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 3,
-       "seed": 18700,
-       "scores": {
-        "stable": {
-         "avg": 30.63,
-         "worst": 17,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.04,
-         "worst": -13,
-         "worst_seed": 18734,
-         "active": 41,
-         "switches": 31,
-         "losses": 15
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 19.24,
-         "worst": 7,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ],
-     "random": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 18500,
-       "scores": {
-        "stable": {
-         "avg": 33.89,
-         "worst": 20,
-         "worst_seed": 18537,
-         "active": 981,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -5.77,
-         "worst": -26,
-         "worst_seed": 18524,
-         "active": 212,
-         "switches": 134,
-         "losses": 63
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -2.77,
-         "worst": -14,
-         "worst_seed": 18561,
-         "active": 381,
-         "switches": 198,
-         "losses": 88
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 18600,
-       "scores": {
-        "stable": {
-         "avg": 35.46,
-         "worst": 31,
-         "worst_seed": 18601,
-         "active": 997,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -5.69,
-         "worst": -20,
-         "worst_seed": 18614,
-         "active": 221,
-         "switches": 140,
-         "losses": 65
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.42,
-         "worst": -4,
-         "worst_seed": 18617,
-         "active": 497,
-         "switches": 200,
-         "losses": 24
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 3,
-       "seed": 18700,
-       "scores": {
-        "stable": {
-         "avg": 32.85,
-         "worst": 21,
-         "worst_seed": 18783,
-         "active": 992,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -5.04,
-         "worst": -21,
-         "worst_seed": 18795,
-         "active": 240,
-         "switches": 136,
-         "losses": 66
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 21.46,
-         "worst": 11,
-         "worst_seed": 18783,
-         "active": 992,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ]
-    },
-    "winner": "guided",
-    "child": {
-     "source": "G8-guided",
-     "params": [
-      12,
-      0,
-      1,
-      4,
-      3,
-      1
-     ],
-     "rows": [
-      {
-       "shift": 5,
-       "scan": 8,
-       "seed": 18500,
-       "scores": {
-        "stable": {
-         "avg": 33.0,
-         "worst": 8,
-         "worst_seed": 18564,
-         "active": 950,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -0.95,
-         "worst": -14,
-         "worst_seed": 18598,
-         "active": 35,
-         "switches": 27,
-         "losses": 12
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18500,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": -3.25,
-         "worst": -14,
-         "worst_seed": 18561,
-         "active": 353,
-         "switches": 194,
-         "losses": 87
-        }
-       }
-      },
-      {
-       "shift": 6,
-       "scan": 4,
-       "seed": 18600,
-       "scores": {
-        "stable": {
-         "avg": 35.34,
-         "worst": 31,
-         "worst_seed": 18601,
-         "active": 994,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.16,
-         "worst": -12,
-         "worst_seed": 18628,
-         "active": 39,
-         "switches": 33,
-         "losses": 15
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18600,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 0.3,
-         "worst": -5,
-         "worst_seed": 18613,
-         "active": 494,
-         "switches": 200,
-         "losses": 26
-        }
-       }
-      },
-      {
-       "shift": 11,
-       "scan": 3,
-       "seed": 18700,
-       "scores": {
-        "stable": {
-         "avg": 30.63,
-         "worst": 17,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        },
-        "moving": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "uniform": {
-         "avg": -1.04,
-         "worst": -13,
-         "worst_seed": 18734,
-         "active": 41,
-         "switches": 31,
-         "losses": 15
-        },
-        "pairs": {
-         "avg": 0.0,
-         "worst": 0,
-         "worst_seed": 18700,
-         "active": 0,
-         "switches": 0,
-         "losses": 0
-        },
-        "switch": {
-         "avg": 19.24,
-         "worst": 7,
-         "worst_seed": 18755,
-         "active": 929,
-         "switches": 100,
-         "losses": 0
-        }
-       }
-      }
-     ]
-    },
-    "run": "52716132106",
-    "sha": "fe77dab57f13fb9a1be870e172a34484a118187c"
-   },
-   {
-    "task": {
      "number": 9,
      "source": "G8-guided",
      "parent": [
@@ -81214,244 +77630,3640 @@
     },
     "run": "52718852262",
     "sha": "c902b4040a87e8d88c1be996cef3f0574e9af340"
+   },
+   {
+    "task": {
+     "number": 21,
+     "source": "G20-random",
+     "parent": [
+      16,
+      4,
+      5,
+      0,
+      2,
+      2
+     ],
+     "target": "switch",
+     "margin": -4.72,
+     "worst": -16,
+     "seed": 31000,
+     "environments": [
+      [
+       6,
+       4
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "arms": {
+      "guided": [
+       [
+        16,
+        4,
+        2,
+        0,
+        2,
+        2
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        3
+       ],
+       [
+        16,
+        4,
+        2,
+        0,
+        4,
+        3
+       ],
+       [
+        16,
+        4,
+        3,
+        0,
+        2,
+        2
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        2,
+        2
+       ],
+       [
+        16,
+        4,
+        2,
+        0,
+        2,
+        3
+       ],
+       [
+        16,
+        4,
+        3,
+        0,
+        4,
+        4
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        4
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        2,
+        5
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        3,
+        2
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        4,
+        3
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        2,
+        3
+       ]
+      ],
+      "random": [
+       [
+        12,
+        1,
+        3,
+        5,
+        3,
+        2
+       ],
+       [
+        14,
+        3,
+        3,
+        4,
+        1,
+        1
+       ],
+       [
+        12,
+        5,
+        1,
+        1,
+        1,
+        4
+       ],
+       [
+        15,
+        3,
+        4,
+        3,
+        4,
+        3
+       ],
+       [
+        5,
+        2,
+        6,
+        4,
+        0,
+        4
+       ],
+       [
+        16,
+        2,
+        4,
+        1,
+        3,
+        5
+       ],
+       [
+        6,
+        3,
+        6,
+        2,
+        2,
+        2
+       ],
+       [
+        12,
+        5,
+        2,
+        5,
+        2,
+        3
+       ],
+       [
+        16,
+        1,
+        5,
+        2,
+        2,
+        3
+       ],
+       [
+        15,
+        5,
+        2,
+        2,
+        2,
+        3
+       ],
+       [
+        10,
+        0,
+        1,
+        6,
+        0,
+        5
+       ],
+       [
+        10,
+        3,
+        6,
+        1,
+        1,
+        4
+       ]
+      ]
+     }
+    },
+    "training": {
+     "guided": [
+      [
+       -4.16,
+       -18,
+       53.160000000000004
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -4.16,
+       -18,
+       53.32
+      ],
+      [
+       -4.16,
+       -18,
+       53.64
+      ],
+      [
+       -6.84,
+       -16,
+       42.510000000000005
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -12.13,
+       -18,
+       16.369999999999997
+      ],
+      [
+       -4.16,
+       -16,
+       55.04
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -6.84,
+       -16,
+       42.53
+      ]
+     ],
+     "random": [
+      [
+       -3.88,
+       -12,
+       56.4
+      ],
+      [
+       -12.73,
+       -26,
+       44.23
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -12.13,
+       -18,
+       18.159999999999997
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -7.38,
+       -12,
+       46.28
+      ],
+      [
+       -8.0,
+       -7,
+       -0.07
+      ],
+      [
+       -15.08,
+       -18,
+       4.639999999999999
+      ],
+      [
+       -11.5,
+       -22,
+       11.82
+      ]
+     ]
+    },
+    "checks": {
+     "parent": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 31500,
+       "scores": {
+        "stable": {
+         "avg": 30.47,
+         "worst": 8,
+         "worst_seed": 31544,
+         "active": 870,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.67,
+         "worst": -13,
+         "worst_seed": 31510,
+         "active": 74,
+         "switches": 19,
+         "losses": 12
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -3.94,
+         "worst": -16,
+         "worst_seed": 31592,
+         "active": 373,
+         "switches": 192,
+         "losses": 96
+        }
+       }
+      },
+      {
+       "shift": 2,
+       "scan": 7,
+       "seed": 31600,
+       "scores": {
+        "stable": {
+         "avg": 28.05,
+         "worst": 4,
+         "worst_seed": 31618,
+         "active": 821,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.77,
+         "worst": -20,
+         "worst_seed": 31663,
+         "active": 89,
+         "switches": 24,
+         "losses": 17
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "guided": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 31500,
+       "scores": {
+        "stable": {
+         "avg": 30.47,
+         "worst": 8,
+         "worst_seed": 31544,
+         "active": 870,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.02,
+         "worst": -8,
+         "worst_seed": 31592,
+         "active": 10,
+         "switches": 3,
+         "losses": 1
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -3.94,
+         "worst": -16,
+         "worst_seed": 31592,
+         "active": 373,
+         "switches": 192,
+         "losses": 96
+        }
+       }
+      },
+      {
+       "shift": 2,
+       "scan": 7,
+       "seed": 31600,
+       "scores": {
+        "stable": {
+         "avg": 28.05,
+         "worst": 4,
+         "worst_seed": 31618,
+         "active": 821,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.32,
+         "worst": -20,
+         "worst_seed": 31663,
+         "active": 30,
+         "switches": 8,
+         "losses": 6
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "random": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 31500,
+       "scores": {
+        "stable": {
+         "avg": 30.78,
+         "worst": 16,
+         "worst_seed": 31554,
+         "active": 878,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -4.12,
+         "worst": -15,
+         "worst_seed": 31546,
+         "active": 378,
+         "switches": 196,
+         "losses": 98
+        }
+       }
+      },
+      {
+       "shift": 2,
+       "scan": 7,
+       "seed": 31600,
+       "scores": {
+        "stable": {
+         "avg": 29.24,
+         "worst": 8,
+         "worst_seed": 31618,
+         "active": 852,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "winner": "guided",
+    "child": {
+     "source": "G21-guided",
+     "params": [
+      16,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "rows": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 31500,
+       "scores": {
+        "stable": {
+         "avg": 30.47,
+         "worst": 8,
+         "worst_seed": 31544,
+         "active": 870,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.02,
+         "worst": -8,
+         "worst_seed": 31592,
+         "active": 10,
+         "switches": 3,
+         "losses": 1
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -3.94,
+         "worst": -16,
+         "worst_seed": 31592,
+         "active": 373,
+         "switches": 192,
+         "losses": 96
+        }
+       }
+      },
+      {
+       "shift": 2,
+       "scan": 7,
+       "seed": 31600,
+       "scores": {
+        "stable": {
+         "avg": 28.05,
+         "worst": 4,
+         "worst_seed": 31618,
+         "active": 821,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.32,
+         "worst": -20,
+         "worst_seed": 31663,
+         "active": 30,
+         "switches": 8,
+         "losses": 6
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 31600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860"
+   },
+   {
+    "task": {
+     "number": 22,
+     "source": "G21-guided",
+     "parent": [
+      16,
+      4,
+      5,
+      0,
+      3,
+      2
+     ],
+     "target": "switch",
+     "margin": -3.94,
+     "worst": -16,
+     "seed": 32000,
+     "environments": [
+      [
+       6,
+       4
+      ],
+      [
+       9,
+       8
+      ]
+     ],
+     "arms": {
+      "guided": [
+       [
+        16,
+        4,
+        4,
+        0,
+        3,
+        3
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        4,
+        2
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        4
+       ],
+       [
+        16,
+        4,
+        2,
+        0,
+        3,
+        5
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        3,
+        3
+       ],
+       [
+        16,
+        4,
+        2,
+        0,
+        4,
+        2
+       ],
+       [
+        16,
+        4,
+        2,
+        0,
+        4,
+        4
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        4,
+        5
+       ],
+       [
+        16,
+        4,
+        5,
+        0,
+        3,
+        5
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        2
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        5
+       ],
+       [
+        16,
+        4,
+        4,
+        0,
+        4,
+        3
+       ]
+      ],
+      "random": [
+       [
+        15,
+        0,
+        3,
+        6,
+        3,
+        3
+       ],
+       [
+        12,
+        1,
+        5,
+        3,
+        3,
+        4
+       ],
+       [
+        7,
+        5,
+        4,
+        1,
+        2,
+        5
+       ],
+       [
+        12,
+        4,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        5,
+        4,
+        1,
+        2,
+        3,
+        4
+       ],
+       [
+        7,
+        4,
+        5,
+        4,
+        0,
+        5
+       ],
+       [
+        8,
+        3,
+        1,
+        3,
+        4,
+        5
+       ],
+       [
+        8,
+        2,
+        2,
+        2,
+        0,
+        5
+       ],
+       [
+        15,
+        4,
+        3,
+        5,
+        3,
+        3
+       ],
+       [
+        14,
+        5,
+        3,
+        2,
+        4,
+        5
+       ],
+       [
+        12,
+        4,
+        6,
+        6,
+        3,
+        2
+       ],
+       [
+        16,
+        3,
+        5,
+        3,
+        2,
+        5
+       ]
+      ]
+     }
+    },
+    "training": {
+     "guided": [
+      [
+       -7.44,
+       -17,
+       41.239999999999995
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -11.59,
+       -18,
+       12.5
+      ],
+      [
+       -7.53,
+       -17,
+       40.849999999999994
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -11.68,
+       -21,
+       12.16
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ]
+     ],
+     "random": [
+      [
+       -7.53,
+       -16,
+       44.010000000000005
+      ],
+      [
+       -10.17,
+       -18,
+       25.680000000000003
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -4.18,
+       -21,
+       71.56
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -15.55,
+       -18,
+       4.210000000000001
+      ],
+      [
+       -7.44,
+       -17,
+       41.3
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -4.92,
+       -19,
+       56.65
+      ],
+      [
+       -15.14,
+       -21,
+       18.55
+      ]
+     ]
+    },
+    "checks": {
+     "parent": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 32500,
+       "scores": {
+        "stable": {
+         "avg": 29.88,
+         "worst": 12,
+         "worst_seed": 32535,
+         "active": 856,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.12,
+         "worst": -10,
+         "worst_seed": 32545,
+         "active": 19,
+         "switches": 3,
+         "losses": 2
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -4.89,
+         "worst": -17,
+         "worst_seed": 32559,
+         "active": 358,
+         "switches": 196,
+         "losses": 98
+        }
+       }
+      },
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 32600,
+       "scores": {
+        "stable": {
+         "avg": 27.18,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 804,
+         "switches": 99,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.3,
+         "worst": -15,
+         "worst_seed": 32676,
+         "active": 16,
+         "switches": 6,
+         "losses": 3
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 5.69,
+         "worst": -14,
+         "worst_seed": 32641,
+         "active": 617,
+         "switches": 194,
+         "losses": 14
+        }
+       }
+      }
+     ],
+     "guided": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 32500,
+       "scores": {
+        "stable": {
+         "avg": 25.47,
+         "worst": 0,
+         "worst_seed": 32515,
+         "active": 744,
+         "switches": 99,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -7.2,
+         "worst": -16,
+         "worst_seed": 32529,
+         "active": 253,
+         "switches": 178,
+         "losses": 89
+        }
+       }
+      },
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 32600,
+       "scores": {
+        "stable": {
+         "avg": 20.2,
+         "worst": -1,
+         "worst_seed": 32628,
+         "active": 619,
+         "switches": 95,
+         "losses": 1
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.16,
+         "worst": -16,
+         "worst_seed": 32646,
+         "active": 5,
+         "switches": 2,
+         "losses": 1
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 1.72,
+         "worst": -15,
+         "worst_seed": 32655,
+         "active": 437,
+         "switches": 170,
+         "losses": 22
+        }
+       }
+      }
+     ],
+     "random": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 32500,
+       "scores": {
+        "stable": {
+         "avg": 34.81,
+         "worst": 27,
+         "worst_seed": 32535,
+         "active": 982,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.25,
+         "worst": -19,
+         "worst_seed": 32551,
+         "active": 409,
+         "switches": 80,
+         "losses": 52
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.38,
+         "worst": -8,
+         "worst_seed": 32529,
+         "active": 483,
+         "switches": 200,
+         "losses": 33
+        }
+       }
+      },
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 32600,
+       "scores": {
+        "stable": {
+         "avg": 32.78,
+         "worst": 4,
+         "worst_seed": 32633,
+         "active": 953,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.58,
+         "worst": -21,
+         "worst_seed": 32614,
+         "active": 388,
+         "switches": 83,
+         "losses": 55
+        },
+        "pairs": {
+         "avg": -0.25,
+         "worst": -25,
+         "worst_seed": 32623,
+         "active": 3,
+         "switches": 2,
+         "losses": 1
+        },
+        "switch": {
+         "avg": 10.88,
+         "worst": -6,
+         "worst_seed": 32609,
+         "active": 763,
+         "switches": 198,
+         "losses": 3
+        }
+       }
+      }
+     ]
+    },
+    "winner": "random",
+    "child": {
+     "source": "G22-random",
+     "params": [
+      12,
+      4,
+      5,
+      1,
+      0,
+      1
+     ],
+     "rows": [
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 32500,
+       "scores": {
+        "stable": {
+         "avg": 34.81,
+         "worst": 27,
+         "worst_seed": 32535,
+         "active": 982,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.25,
+         "worst": -19,
+         "worst_seed": 32551,
+         "active": 409,
+         "switches": 80,
+         "losses": 52
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.38,
+         "worst": -8,
+         "worst_seed": 32529,
+         "active": 483,
+         "switches": 200,
+         "losses": 33
+        }
+       }
+      },
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 32600,
+       "scores": {
+        "stable": {
+         "avg": 32.78,
+         "worst": 4,
+         "worst_seed": 32633,
+         "active": 953,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 32600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.58,
+         "worst": -21,
+         "worst_seed": 32614,
+         "active": 388,
+         "switches": 83,
+         "losses": 55
+        },
+        "pairs": {
+         "avg": -0.25,
+         "worst": -25,
+         "worst_seed": 32623,
+         "active": 3,
+         "switches": 2,
+         "losses": 1
+        },
+        "switch": {
+         "avg": 10.88,
+         "worst": -6,
+         "worst_seed": 32609,
+         "active": 763,
+         "switches": 198,
+         "losses": 3
+        }
+       }
+      }
+     ]
+    },
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860"
+   },
+   {
+    "task": {
+     "number": 23,
+     "source": "G22-random",
+     "parent": [
+      12,
+      4,
+      5,
+      1,
+      0,
+      1
+     ],
+     "target": "uniform",
+     "margin": -3.58,
+     "worst": -21,
+     "seed": 33000,
+     "environments": [
+      [
+       9,
+       8
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "arms": {
+      "guided": [
+       [
+        12,
+        5,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        9,
+        4,
+        5,
+        2,
+        0,
+        1
+       ],
+       [
+        10,
+        5,
+        5,
+        2,
+        0,
+        1
+       ],
+       [
+        10,
+        5,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        11,
+        5,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        9,
+        5,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        9,
+        5,
+        5,
+        2,
+        0,
+        1
+       ],
+       [
+        11,
+        5,
+        5,
+        4,
+        0,
+        1
+       ],
+       [
+        11,
+        4,
+        5,
+        4,
+        0,
+        1
+       ],
+       [
+        11,
+        4,
+        5,
+        1,
+        0,
+        1
+       ],
+       [
+        12,
+        4,
+        5,
+        2,
+        0,
+        1
+       ],
+       [
+        9,
+        4,
+        5,
+        1,
+        0,
+        1
+       ]
+      ],
+      "random": [
+       [
+        11,
+        4,
+        4,
+        4,
+        3,
+        2
+       ],
+       [
+        5,
+        2,
+        1,
+        5,
+        1,
+        2
+       ],
+       [
+        12,
+        0,
+        6,
+        1,
+        1,
+        1
+       ],
+       [
+        13,
+        0,
+        5,
+        1,
+        2,
+        1
+       ],
+       [
+        14,
+        4,
+        6,
+        5,
+        1,
+        1
+       ],
+       [
+        11,
+        4,
+        4,
+        5,
+        2,
+        4
+       ],
+       [
+        8,
+        1,
+        3,
+        3,
+        3,
+        1
+       ],
+       [
+        14,
+        3,
+        1,
+        1,
+        3,
+        1
+       ],
+       [
+        6,
+        3,
+        3,
+        4,
+        4,
+        1
+       ],
+       [
+        9,
+        4,
+        5,
+        0,
+        0,
+        2
+       ],
+       [
+        9,
+        3,
+        1,
+        1,
+        3,
+        4
+       ],
+       [
+        13,
+        1,
+        1,
+        3,
+        4,
+        1
+       ]
+      ]
+     }
+    },
+    "training": {
+     "guided": [
+      [
+       -8.0,
+       -27,
+       -12.05
+      ],
+      [
+       -8.0,
+       -8,
+       35.0
+      ],
+      [
+       -8.0,
+       -15,
+       -0.87
+      ],
+      [
+       -8.0,
+       -15,
+       -0.87
+      ],
+      [
+       -8.0,
+       -17,
+       -5.199999999999999
+      ],
+      [
+       -8.0,
+       -7,
+       -0.15000000000000002
+      ],
+      [
+       -8.0,
+       -7,
+       -0.15000000000000002
+      ],
+      [
+       -8.0,
+       -17,
+       -5.23
+      ],
+      [
+       -8.0,
+       -17,
+       29.95
+      ],
+      [
+       -8.0,
+       -17,
+       29.979999999999997
+      ],
+      [
+       -4.43,
+       -27,
+       122.39
+      ],
+      [
+       -8.0,
+       -8,
+       35.0
+      ]
+     ],
+     "random": [
+      [
+       -8.0,
+       -16,
+       26.75
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -3.55,
+       -29,
+       129.46
+      ],
+      [
+       -3.22,
+       -26,
+       131.5
+      ],
+      [
+       -4.9,
+       -29,
+       118.39
+      ],
+      [
+       -9.88,
+       -16,
+       11.6
+      ],
+      [
+       -8.0,
+       -9,
+       35.43000000000001
+      ],
+      [
+       -3.37,
+       -20,
+       127.34
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       -16,
+       26.68
+      ],
+      [
+       -10.34,
+       -16,
+       11.66
+      ],
+      [
+       -8.0,
+       -13,
+       -3.1999999999999997
+      ]
+     ]
+    },
+    "checks": {
+     "parent": [
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 33500,
+       "scores": {
+        "stable": {
+         "avg": 32.06,
+         "worst": 19,
+         "worst_seed": 33566,
+         "active": 936,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.29,
+         "worst": -17,
+         "worst_seed": 33521,
+         "active": 487,
+         "switches": 88,
+         "losses": 55
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 10.25,
+         "worst": -3,
+         "worst_seed": 33566,
+         "active": 743,
+         "switches": 199,
+         "losses": 3
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 33600,
+       "scores": {
+        "stable": {
+         "avg": 35.03,
+         "worst": 24,
+         "worst_seed": 33613,
+         "active": 986,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.42,
+         "worst": -26,
+         "worst_seed": 33671,
+         "active": 395,
+         "switches": 76,
+         "losses": 42
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.04,
+         "worst": -12,
+         "worst_seed": 33613,
+         "active": 486,
+         "switches": 200,
+         "losses": 22
+        }
+       }
+      },
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 33700,
+       "scores": {
+        "stable": {
+         "avg": 33.05,
+         "worst": 20,
+         "worst_seed": 33755,
+         "active": 964,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.72,
+         "worst": -17,
+         "worst_seed": 33722,
+         "active": 442,
+         "switches": 92,
+         "losses": 54
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 23.22,
+         "worst": 10,
+         "worst_seed": 33755,
+         "active": 964,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "guided": [
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 33500,
+       "scores": {
+        "stable": {
+         "avg": 32.06,
+         "worst": 19,
+         "worst_seed": 33566,
+         "active": 936,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.29,
+         "worst": -17,
+         "worst_seed": 33521,
+         "active": 487,
+         "switches": 88,
+         "losses": 55
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 10.25,
+         "worst": -3,
+         "worst_seed": 33566,
+         "active": 743,
+         "switches": 199,
+         "losses": 3
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 33600,
+       "scores": {
+        "stable": {
+         "avg": 35.03,
+         "worst": 24,
+         "worst_seed": 33613,
+         "active": 986,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.27,
+         "worst": -18,
+         "worst_seed": 33671,
+         "active": 392,
+         "switches": 74,
+         "losses": 42
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.04,
+         "worst": -12,
+         "worst_seed": 33613,
+         "active": 486,
+         "switches": 200,
+         "losses": 22
+        }
+       }
+      },
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 33700,
+       "scores": {
+        "stable": {
+         "avg": 33.05,
+         "worst": 20,
+         "worst_seed": 33755,
+         "active": 964,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.65,
+         "worst": -17,
+         "worst_seed": 33722,
+         "active": 440,
+         "switches": 91,
+         "losses": 54
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 23.22,
+         "worst": 10,
+         "worst_seed": 33755,
+         "active": 964,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "random": [
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 33500,
+       "scores": {
+        "stable": {
+         "avg": 33.74,
+         "worst": 22,
+         "worst_seed": 33543,
+         "active": 983,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.81,
+         "worst": -17,
+         "worst_seed": 33555,
+         "active": 331,
+         "switches": 72,
+         "losses": 43
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 11.93,
+         "worst": 1,
+         "worst_seed": 33543,
+         "active": 790,
+         "switches": 199,
+         "losses": 0
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 33600,
+       "scores": {
+        "stable": {
+         "avg": 35.45,
+         "worst": 28,
+         "worst_seed": 33674,
+         "active": 997,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.63,
+         "worst": -26,
+         "worst_seed": 33648,
+         "active": 380,
+         "switches": 76,
+         "losses": 43
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.38,
+         "worst": -9,
+         "worst_seed": 33674,
+         "active": 497,
+         "switches": 200,
+         "losses": 20
+        }
+       }
+      },
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 33700,
+       "scores": {
+        "stable": {
+         "avg": 33.68,
+         "worst": 20,
+         "worst_seed": 33734,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.83,
+         "worst": -20,
+         "worst_seed": 33792,
+         "active": 469,
+         "switches": 86,
+         "losses": 52
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 23.85,
+         "worst": 9,
+         "worst_seed": 33734,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "winner": "random",
+    "child": {
+     "source": "G23-random",
+     "params": [
+      13,
+      0,
+      5,
+      1,
+      2,
+      1
+     ],
+     "rows": [
+      {
+       "shift": 9,
+       "scan": 8,
+       "seed": 33500,
+       "scores": {
+        "stable": {
+         "avg": 33.74,
+         "worst": 22,
+         "worst_seed": 33543,
+         "active": 983,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.81,
+         "worst": -17,
+         "worst_seed": 33555,
+         "active": 331,
+         "switches": 72,
+         "losses": 43
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 11.93,
+         "worst": 1,
+         "worst_seed": 33543,
+         "active": 790,
+         "switches": 199,
+         "losses": 0
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 33600,
+       "scores": {
+        "stable": {
+         "avg": 35.45,
+         "worst": 28,
+         "worst_seed": 33674,
+         "active": 997,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.63,
+         "worst": -26,
+         "worst_seed": 33648,
+         "active": 380,
+         "switches": 76,
+         "losses": 43
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.38,
+         "worst": -9,
+         "worst_seed": 33674,
+         "active": 497,
+         "switches": 200,
+         "losses": 20
+        }
+       }
+      },
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 33700,
+       "scores": {
+        "stable": {
+         "avg": 33.68,
+         "worst": 20,
+         "worst_seed": 33734,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.83,
+         "worst": -20,
+         "worst_seed": 33792,
+         "active": 469,
+         "switches": 86,
+         "losses": 52
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 33700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 23.85,
+         "worst": 9,
+         "worst_seed": 33734,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860"
+   },
+   {
+    "task": {
+     "number": 24,
+     "source": "G23-random",
+     "parent": [
+      13,
+      0,
+      5,
+      1,
+      2,
+      1
+     ],
+     "target": "uniform",
+     "margin": -2.83,
+     "worst": -20,
+     "seed": 34000,
+     "environments": [
+      [
+       11,
+       8
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "arms": {
+      "guided": [
+       [
+        10,
+        0,
+        5,
+        1,
+        2,
+        1
+       ],
+       [
+        12,
+        0,
+        5,
+        1,
+        2,
+        1
+       ],
+       [
+        13,
+        1,
+        5,
+        1,
+        2,
+        1
+       ],
+       [
+        11,
+        1,
+        5,
+        2,
+        2,
+        1
+       ],
+       [
+        13,
+        3,
+        5,
+        3,
+        2,
+        1
+       ],
+       [
+        10,
+        1,
+        5,
+        3,
+        2,
+        1
+       ],
+       [
+        10,
+        0,
+        5,
+        3,
+        2,
+        1
+       ],
+       [
+        11,
+        3,
+        5,
+        4,
+        2,
+        1
+       ],
+       [
+        13,
+        1,
+        5,
+        3,
+        2,
+        1
+       ],
+       [
+        13,
+        0,
+        5,
+        2,
+        2,
+        1
+       ],
+       [
+        11,
+        0,
+        5,
+        3,
+        2,
+        1
+       ],
+       [
+        13,
+        0,
+        5,
+        4,
+        2,
+        1
+       ]
+      ],
+      "random": [
+       [
+        11,
+        2,
+        3,
+        2,
+        4,
+        3
+       ],
+       [
+        15,
+        4,
+        3,
+        3,
+        3,
+        5
+       ],
+       [
+        14,
+        0,
+        5,
+        0,
+        1,
+        4
+       ],
+       [
+        11,
+        3,
+        1,
+        4,
+        4,
+        4
+       ],
+       [
+        12,
+        3,
+        1,
+        5,
+        0,
+        2
+       ],
+       [
+        5,
+        4,
+        1,
+        2,
+        1,
+        4
+       ],
+       [
+        11,
+        5,
+        6,
+        1,
+        2,
+        3
+       ],
+       [
+        8,
+        5,
+        5,
+        4,
+        0,
+        3
+       ],
+       [
+        7,
+        2,
+        5,
+        0,
+        3,
+        4
+       ],
+       [
+        10,
+        4,
+        2,
+        5,
+        1,
+        5
+       ],
+       [
+        12,
+        2,
+        4,
+        2,
+        0,
+        4
+       ],
+       [
+        10,
+        5,
+        3,
+        1,
+        3,
+        5
+       ]
+      ]
+     }
+    },
+    "training": {
+     "guided": [
+      [
+       -8.0,
+       -17,
+       44.78
+      ],
+      [
+       -2.08,
+       -20,
+       122.78
+      ],
+      [
+       -3.28,
+       -22,
+       119.26
+      ],
+      [
+       -0.49,
+       -13,
+       93.45
+      ],
+      [
+       -3.2,
+       -20,
+       119.3
+      ],
+      [
+       -8.0,
+       -13,
+       45.0
+      ],
+      [
+       -8.0,
+       -17,
+       44.78
+      ],
+      [
+       -0.49,
+       -13,
+       93.41
+      ],
+      [
+       -3.2,
+       -20,
+       119.34
+      ],
+      [
+       -3.46,
+       -22,
+       118.28
+      ],
+      [
+       -0.6,
+       -20,
+       92.92
+      ],
+      [
+       -3.4,
+       -22,
+       118.34
+      ]
+     ],
+     "random": [
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -11.15,
+       -18,
+       29.97
+      ],
+      [
+       -11.05,
+       -20,
+       68.64999999999999
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -3.76,
+       -13,
+       107.61
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ],
+      [
+       -11.15,
+       -18,
+       4.699999999999999
+      ],
+      [
+       -11.61,
+       -16,
+       71.05
+      ],
+      [
+       -8.0,
+       0,
+       0.0
+      ]
+     ]
+    },
+    "checks": {
+     "parent": [
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 34500,
+       "scores": {
+        "stable": {
+         "avg": 33.67,
+         "worst": 22,
+         "worst_seed": 34514,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.66,
+         "worst": -21,
+         "worst_seed": 34553,
+         "active": 332,
+         "switches": 76,
+         "losses": 46
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 24.08,
+         "worst": 12,
+         "worst_seed": 34514,
+         "active": 977,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 34600,
+       "scores": {
+        "stable": {
+         "avg": 35.18,
+         "worst": 28,
+         "worst_seed": 34616,
+         "active": 989,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -2.7,
+         "worst": -22,
+         "worst_seed": 34615,
+         "active": 352,
+         "switches": 69,
+         "losses": 42
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.14,
+         "worst": -9,
+         "worst_seed": 34616,
+         "active": 489,
+         "switches": 200,
+         "losses": 30
+        }
+       }
+      },
+      {
+       "shift": 1,
+       "scan": 7,
+       "seed": 34700,
+       "scores": {
+        "stable": {
+         "avg": 34.3,
+         "worst": 19,
+         "worst_seed": 34739,
+         "active": 982,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -3.57,
+         "worst": -17,
+         "worst_seed": 34711,
+         "active": 422,
+         "switches": 88,
+         "losses": 50
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "guided": [
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 34500,
+       "scores": {
+        "stable": {
+         "avg": 17.97,
+         "worst": -1,
+         "worst_seed": 34533,
+         "active": 545,
+         "switches": 78,
+         "losses": 1
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.24,
+         "worst": -17,
+         "worst_seed": 34557,
+         "active": 38,
+         "switches": 7,
+         "losses": 4
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 10.51,
+         "worst": -11,
+         "worst_seed": 34506,
+         "active": 545,
+         "switches": 78,
+         "losses": 10
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 34600,
+       "scores": {
+        "stable": {
+         "avg": 35.18,
+         "worst": 28,
+         "worst_seed": 34616,
+         "active": 989,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.06,
+         "worst": -5,
+         "worst_seed": 34650,
+         "active": 76,
+         "switches": 12,
+         "losses": 7
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.14,
+         "worst": -9,
+         "worst_seed": 34616,
+         "active": 489,
+         "switches": 200,
+         "losses": 30
+        }
+       }
+      },
+      {
+       "shift": 1,
+       "scan": 7,
+       "seed": 34700,
+       "scores": {
+        "stable": {
+         "avg": 34.3,
+         "worst": 19,
+         "worst_seed": 34739,
+         "active": 982,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.23,
+         "worst": -17,
+         "worst_seed": 34711,
+         "active": 64,
+         "switches": 11,
+         "losses": 5
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ],
+     "random": [
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 34500,
+       "scores": {
+        "stable": {
+         "avg": 30.17,
+         "worst": 19,
+         "worst_seed": 34557,
+         "active": 886,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.32,
+         "worst": -10,
+         "worst_seed": 34593,
+         "active": 11,
+         "switches": 8,
+         "losses": 5
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 20.58,
+         "worst": 10,
+         "worst_seed": 34557,
+         "active": 886,
+         "switches": 100,
+         "losses": 0
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 34600,
+       "scores": {
+        "stable": {
+         "avg": 31.47,
+         "worst": 26,
+         "worst_seed": 34644,
+         "active": 895,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -1.21,
+         "worst": -15,
+         "worst_seed": 34608,
+         "active": 19,
+         "switches": 26,
+         "losses": 14
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -3.85,
+         "worst": -10,
+         "worst_seed": 34644,
+         "active": 395,
+         "switches": 200,
+         "losses": 100
+        }
+       }
+      },
+      {
+       "shift": 1,
+       "scan": 7,
+       "seed": 34700,
+       "scores": {
+        "stable": {
+         "avg": 30.93,
+         "worst": 15,
+         "worst_seed": 34739,
+         "active": 895,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -1.3,
+         "worst": -12,
+         "worst_seed": 34711,
+         "active": 58,
+         "switches": 34,
+         "losses": 17
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "winner": "guided",
+    "child": {
+     "source": "G24-guided",
+     "params": [
+      11,
+      1,
+      5,
+      2,
+      2,
+      1
+     ],
+     "rows": [
+      {
+       "shift": 11,
+       "scan": 8,
+       "seed": 34500,
+       "scores": {
+        "stable": {
+         "avg": 17.97,
+         "worst": -1,
+         "worst_seed": 34533,
+         "active": 545,
+         "switches": 78,
+         "losses": 1
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.24,
+         "worst": -17,
+         "worst_seed": 34557,
+         "active": 38,
+         "switches": 7,
+         "losses": 4
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34500,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 10.51,
+         "worst": -11,
+         "worst_seed": 34506,
+         "active": 545,
+         "switches": 78,
+         "losses": 10
+        }
+       }
+      },
+      {
+       "shift": 6,
+       "scan": 4,
+       "seed": 34600,
+       "scores": {
+        "stable": {
+         "avg": 35.18,
+         "worst": 28,
+         "worst_seed": 34616,
+         "active": 989,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.06,
+         "worst": -5,
+         "worst_seed": 34650,
+         "active": 76,
+         "switches": 12,
+         "losses": 7
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34600,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": -0.14,
+         "worst": -9,
+         "worst_seed": 34616,
+         "active": 489,
+         "switches": 200,
+         "losses": 30
+        }
+       }
+      },
+      {
+       "shift": 1,
+       "scan": 7,
+       "seed": 34700,
+       "scores": {
+        "stable": {
+         "avg": 34.3,
+         "worst": 19,
+         "worst_seed": 34739,
+         "active": 982,
+         "switches": 100,
+         "losses": 0
+        },
+        "moving": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "uniform": {
+         "avg": -0.23,
+         "worst": -17,
+         "worst_seed": 34711,
+         "active": 64,
+         "switches": 11,
+         "losses": 5
+        },
+        "pairs": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        },
+        "switch": {
+         "avg": 0.0,
+         "worst": 0,
+         "worst_seed": 34700,
+         "active": 0,
+         "switches": 0,
+         "losses": 0
+        }
+       }
+      }
+     ]
+    },
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860"
    }
   ],
-  "total": 20,
+  "total": 24,
   "wins": {
    "parent": 3,
-   "guided": 8,
-   "random": 9
+   "guided": 10,
+   "random": 11
   },
   "next": {
-   "number": 21,
-   "source": "G20-random",
+   "number": 25,
+   "source": "G24-guided",
    "parent": [
-    16,
-    4,
+    11,
+    1,
     5,
-    0,
     2,
-    2
+    2,
+    1
    ],
-   "target": "switch",
-   "margin": -4.72,
-   "worst": -16,
-   "seed": 31000,
+   "target": "uniform",
+   "margin": -0.24,
+   "worst": -17,
+   "seed": 35000,
    "environments": [
+    [
+     11,
+     8
+    ],
     [
      6,
      4
     ],
     [
-     2,
-     7
+     6,
+     1
     ]
    ],
    "arms": {
     "guided": [
      [
-      16,
-      4,
+      8,
+      1,
+      5,
       2,
-      0,
       2,
-      2
+      1
      ],
      [
-      16,
-      4,
-      4,
-      0,
-      4,
-      3
-     ],
-     [
-      16,
-      4,
+      10,
+      1,
+      5,
       2,
-      0,
-      4,
-      3
+      2,
+      1
      ],
      [
-      16,
+      8,
       4,
+      5,
+      5,
+      2,
+      1
+     ],
+     [
+      8,
+      2,
+      5,
+      5,
+      2,
+      1
+     ],
+     [
+      11,
       3,
-      0,
+      5,
       2,
-      2
+      2,
+      1
      ],
      [
-      16,
-      4,
-      4,
-      0,
+      11,
       2,
-      2
+      5,
+      5,
+      2,
+      1
      ],
      [
-      16,
-      4,
-      2,
-      0,
-      2,
-      3
-     ],
-     [
-      16,
-      4,
+      8,
       3,
-      0,
-      4,
-      4
-     ],
-     [
-      16,
-      4,
-      4,
-      0,
-      4,
-      4
-     ],
-     [
-      16,
-      4,
       5,
-      0,
-      2,
-      5
-     ],
-     [
-      16,
-      4,
-      5,
-      0,
       3,
-      2
-     ],
-     [
-      16,
-      4,
-      5,
-      0,
-      4,
-      3
-     ],
-     [
-      16,
-      4,
-      5,
-      0,
       2,
-      3
+      1
+     ],
+     [
+      9,
+      2,
+      5,
+      5,
+      2,
+      1
+     ],
+     [
+      9,
+      1,
+      5,
+      4,
+      2,
+      1
+     ],
+     [
+      9,
+      1,
+      5,
+      2,
+      2,
+      1
+     ],
+     [
+      11,
+      2,
+      5,
+      2,
+      2,
+      1
+     ],
+     [
+      8,
+      2,
+      5,
+      4,
+      2,
+      1
      ]
     ],
     "random": [
      [
-      12,
+      10,
+      3,
       1,
       3,
-      5,
-      3,
-      2
+      1,
+      3
      ],
      [
-      14,
-      3,
-      3,
+      12,
+      0,
+      4,
+      1,
+      1,
+      4
+     ],
+     [
+      9,
+      0,
+      5,
       4,
       1,
       1
      ],
      [
       12,
-      5,
-      1,
-      1,
-      1,
-      4
-     ],
-     [
-      15,
-      3,
       4,
-      3,
-      4,
+      2,
+      6,
+      0,
       3
      ],
      [
-      5,
-      2,
-      6,
-      4,
+      11,
       0,
-      4
-     ],
-     [
-      16,
-      2,
+      3,
       4,
-      1,
-      3,
-      5
-     ],
-     [
-      6,
-      3,
-      6,
-      2,
-      2,
-      2
+      4,
+      3
      ],
      [
       12,
-      5,
       2,
       5,
-      2,
-      3
-     ],
-     [
-      16,
       1,
-      5,
-      2,
-      2,
-      3
-     ],
-     [
-      15,
-      5,
-      2,
-      2,
-      2,
-      3
-     ],
-     [
-      10,
-      0,
       1,
-      6,
-      0,
       5
      ],
      [
-      10,
+      5,
+      4,
       3,
+      2,
+      0,
+      1
+     ],
+     [
+      7,
+      3,
+      2,
+      1,
+      1,
+      5
+     ],
+     [
+      9,
+      2,
+      4,
+      0,
+      0,
+      3
+     ],
+     [
+      10,
+      4,
+      4,
+      0,
+      4,
+      5
+     ],
+     [
+      14,
+      2,
+      2,
       6,
       1,
+      1
+     ],
+     [
+      15,
+      0,
+      3,
+      0,
       1,
-      4
+      3
      ]
     ]
    }
   },
-  "sequence": 10,
-  "run": "52718852262",
-  "utc": "2026-12-30T09:13:20.745106+00:00"
+  "sequence": 11,
+  "run": "52719394143",
+  "utc": "2026-12-30T09:16:45.748131+00:00"
  },
  "transfer": {
-  "total": 3,
+  "total": 4,
   "history": [
    {
     "task": {
@@ -86124,72 +85936,1741 @@
     },
     "run": "52718852262",
     "sha": "c902b4040a87e8d88c1be996cef3f0574e9af340"
-   }
-  ],
-  "credit": {
-   "mutate": 0.72,
-   "cross": -1.6,
-   "random": 0.88
-  },
-  "next": {
-   "n": 4,
-   "seed": 4000400,
-   "env": [
-    6,
-    4
-   ],
-   "weakness": "switch",
-   "pools": {
-    "mutate": [
-     [
-      "or",
-      "crowd",
-      "return"
+   },
+   {
+    "task": {
+     "n": 4,
+     "seed": 4000400,
+     "env": [
+      6,
+      4
      ],
-     [
-      "xor",
-      "dense",
-      "recent"
-     ],
-     [
-      "and",
-      [
-       "xor",
-       "repeat",
+     "weakness": "switch",
+     "pools": {
+      "mutate": [
+       [
+        "or",
+        "crowd",
+        "return"
+       ],
+       [
+        "xor",
+        "dense",
+        "recent"
+       ],
+       [
+        "and",
+        [
+         "xor",
+         "repeat",
+         [
+          "and",
+          "repeat",
+          "crowd"
+         ]
+        ],
+        "near"
+       ],
+       [
+        "and",
+        [
+         "and",
+         [
+          "or",
+          "burst",
+          "near"
+         ],
+         "repeat"
+        ],
+        [
+         "or",
+         [
+          "or",
+          "burst",
+          "crowd"
+         ],
+         [
+          "xor",
+          [
+           "or",
+           "crowd",
+           "pair"
+          ],
+          "quiet"
+         ]
+        ]
+       ],
+       [
+        "unless",
+        "recent",
+        [
+         "xor",
+         [
+          "and",
+          "crowd",
+          "crowd"
+         ],
+         [
+          "unless",
+          "pair",
+          "return"
+         ]
+        ]
+       ],
+       [
+        "and",
+        "quiet",
+        [
+         "unless",
+         [
+          "or",
+          "pair",
+          "repeat"
+         ],
+         [
+          "or",
+          "pair",
+          "pair"
+         ]
+        ]
+       ],
+       [
+        "unless",
+        [
+         "xor",
+         "quiet",
+         "hot"
+        ],
+        [
+         "or",
+         [
+          "or",
+          "burst",
+          "crowd"
+         ],
+         [
+          "xor",
+          [
+           "or",
+           "crowd",
+           "pair"
+          ],
+          "quiet"
+         ]
+        ]
+       ],
+       [
+        "unless",
+        "crowd",
+        "hot"
+       ],
+       [
+        "unless",
+        [
+         "unless",
+         [
+          "xor",
+          "dense",
+          "quiet"
+         ],
+         "hot"
+        ],
+        "near"
+       ],
+       [
+        "or",
+        "hot",
+        "return"
+       ],
+       [
+        "or",
+        "dense",
+        "near"
+       ],
+       [
+        "xor",
+        "quiet",
+        [
+         "xor",
+         [
+          "and",
+          "return",
+          "recent"
+         ],
+         [
+          "or",
+          "quiet",
+          "crowd"
+         ]
+        ]
+       ]
+      ],
+      "cross": [
+       [
+        "or",
+        "repeat",
+        "near"
+       ],
+       [
+        "xor",
+        "repeat",
+        "quiet"
+       ],
+       [
+        "unless",
+        "repeat",
+        "hot"
+       ],
        [
         "and",
         "repeat",
-        "crowd"
-       ]
-      ],
-      "near"
-     ],
-     [
-      "and",
-      [
-       "and",
-       [
-        "or",
-        "burst",
         "near"
        ],
-       "repeat"
-      ],
-      [
-       "or",
+       [
+        "xor",
+        "near",
+        "recent"
+       ],
+       [
+        "and",
+        "dense",
+        [
+         "or",
+         [
+          "or",
+          "burst",
+          "crowd"
+         ],
+         [
+          "xor",
+          [
+           "or",
+           "crowd",
+           "pair"
+          ],
+          "quiet"
+         ]
+        ]
+       ],
+       [
+        "and",
+        "repeat",
+        "quiet"
+       ],
+       [
+        "unless",
+        "quiet",
+        "near"
+       ],
+       [
+        "unless",
+        [
+         "or",
+         "recent",
+         "quiet"
+        ],
+        "near"
+       ],
        [
         "or",
-        "burst",
+        "hot",
+        "repeat"
+       ],
+       [
+        "and",
+        "quiet",
+        "hot"
+       ],
+       [
+        "unless",
+        "repeat",
+        "near"
+       ]
+      ],
+      "random": [
+       [
+        "or",
+        [
+         "unless",
+         [
+          "unless",
+          "burst",
+          "burst"
+         ],
+         [
+          "xor",
+          "burst",
+          "hot"
+         ]
+        ],
+        [
+         "unless",
+         [
+          "or",
+          "burst",
+          "crowd"
+         ],
+         "return"
+        ]
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         [
+          "unless",
+          "return",
+          "return"
+         ],
+         [
+          "and",
+          "quiet",
+          "near"
+         ]
+        ],
+        [
+         "and",
+         [
+          "unless",
+          "dense",
+          "near"
+         ],
+         [
+          "and",
+          "hot",
+          "hot"
+         ]
+        ]
+       ],
+       [
+        "and",
+        "quiet",
+        [
+         "unless",
+         [
+          "xor",
+          "burst",
+          "near"
+         ],
+         [
+          "and",
+          "burst",
+          "repeat"
+         ]
+        ]
+       ],
+       [
+        "or",
+        [
+         "xor",
+         [
+          "or",
+          "recent",
+          "quiet"
+         ],
+         [
+          "or",
+          "recent",
+          "recent"
+         ]
+        ],
+        [
+         "unless",
+         [
+          "xor",
+          "burst",
+          "repeat"
+         ],
+         "dense"
+        ]
+       ],
+       [
+        "unless",
+        "pair",
+        [
+         "xor",
+         [
+          "xor",
+          "crowd",
+          "burst"
+         ],
+         "burst"
+        ]
+       ],
+       [
+        "unless",
+        [
+         "unless",
+         [
+          "and",
+          "quiet",
+          "burst"
+         ],
+         [
+          "unless",
+          "pair",
+          "hot"
+         ]
+        ],
+        "near"
+       ],
+       [
+        "xor",
+        [
+         "and",
+         [
+          "unless",
+          "quiet",
+          "hot"
+         ],
+         "recent"
+        ],
+        [
+         "or",
+         [
+          "or",
+          "hot",
+          "return"
+         ],
+         [
+          "and",
+          "pair",
+          "dense"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        [
+         "xor",
+         "recent",
+         [
+          "xor",
+          "near",
+          "near"
+         ]
+        ],
+        [
+         "or",
+         [
+          "or",
+          "dense",
+          "quiet"
+         ],
+         [
+          "xor",
+          "near",
+          "near"
+         ]
+        ]
+       ],
+       [
+        "and",
+        [
+         "or",
+         [
+          "or",
+          "return",
+          "dense"
+         ],
+         [
+          "and",
+          "pair",
+          "near"
+         ]
+        ],
+        "burst"
+       ],
+       [
+        "and",
+        [
+         "unless",
+         [
+          "or",
+          "near",
+          "pair"
+         ],
+         [
+          "xor",
+          "pair",
+          "burst"
+         ]
+        ],
+        "hot"
+       ],
+       [
+        "xor",
+        [
+         "xor",
+         [
+          "xor",
+          "dense",
+          "quiet"
+         ],
+         [
+          "and",
+          "pair",
+          "hot"
+         ]
+        ],
         "crowd"
+       ],
+       [
+        "and",
+        [
+         "unless",
+         [
+          "and",
+          "quiet",
+          "near"
+         ],
+         "return"
+        ],
+        [
+         "or",
+         "recent",
+         [
+          "and",
+          "recent",
+          "burst"
+         ]
+        ]
+       ]
+      ],
+      "bonus": [
+       [
+        "xor",
+        [
+         "xor",
+         [
+          "xor",
+          "hot",
+          "dense"
+         ],
+         "repeat"
+        ],
+        [
+         "unless",
+         [
+          "xor",
+          "quiet",
+          "crowd"
+         ],
+         [
+          "and",
+          "near",
+          "repeat"
+         ]
+        ]
+       ],
+       [
+        "and",
+        [
+         "and",
+         "hot",
+         "repeat"
+        ],
+        [
+         "or",
+         [
+          "or",
+          "burst",
+          "repeat"
+         ],
+         [
+          "or",
+          "quiet",
+          "hot"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        [
+         "and",
+         [
+          "unless",
+          "burst",
+          "recent"
+         ],
+         [
+          "or",
+          "quiet",
+          "repeat"
+         ]
+        ],
+        [
+         "xor",
+         [
+          "unless",
+          "recent",
+          "burst"
+         ],
+         [
+          "and",
+          "recent",
+          "repeat"
+         ]
+        ]
        ],
        [
         "xor",
         [
          "or",
-         "crowd",
-         "pair"
+         [
+          "or",
+          "burst",
+          "return"
+         ],
+         [
+          "unless",
+          "hot",
+          "near"
+         ]
         ],
-        "quiet"
+        [
+         "or",
+         [
+          "unless",
+          "near",
+          "recent"
+         ],
+         "burst"
+        ]
+       ],
+       "burst",
+       [
+        "or",
+        "repeat",
+        "pair"
+       ]
+      ]
+     },
+     "bonus_method": "random"
+    },
+    "training": {
+     "mutate": [
+      {
+       "net": -66,
+       "worst": -36,
+       "wins": 6,
+       "losses": 5,
+       "values": [
+        7,
+        3,
+        -2,
+        -34,
+        6,
+        5,
+        0,
+        -36,
+        6,
+        6,
+        0,
+        -26,
+        -1
+       ]
+      },
+      {
+       "net": 1,
+       "worst": -10,
+       "wins": 3,
+       "losses": 8,
+       "values": [
+        1,
+        -10,
+        -6,
+        -1,
+        4,
+        -1,
+        -1,
+        -1,
+        22,
+        0,
+        -5,
+        -1,
+        0
+       ]
+      },
+      {
+       "net": -28,
+       "worst": -35,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -1,
+        -2,
+        -35,
+        23,
+        8,
+        -2,
+        -30,
+        18,
+        10,
+        -1,
+        -35,
+        -1
+       ]
+      },
+      {
+       "net": -33,
+       "worst": -38,
+       "wins": 5,
+       "losses": 7,
+       "values": [
+        20,
+        -1,
+        0,
+        -37,
+        23,
+        9,
+        -1,
+        -32,
+        18,
+        10,
+        -3,
+        -38,
+        -1
+       ]
+      },
+      {
+       "net": -18,
+       "worst": -43,
+       "wins": 7,
+       "losses": 6,
+       "values": [
+        20,
+        2,
+        -2,
+        -43,
+        23,
+        10,
+        -1,
+        -30,
+        20,
+        11,
+        1,
+        -28,
+        -1
+       ]
+      },
+      {
+       "net": -35,
+       "worst": -43,
+       "wins": 5,
+       "losses": 7,
+       "values": [
+        20,
+        -8,
+        -3,
+        -43,
+        23,
+        8,
+        0,
+        -30,
+        19,
+        10,
+        -2,
+        -28,
+        -1
+       ]
+      },
+      {
+       "net": -26,
+       "worst": -32,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -1,
+        -2,
+        -29,
+        23,
+        8,
+        -9,
+        -32,
+        18,
+        10,
+        -1,
+        -30,
+        -1
+       ]
+      },
+      {
+       "net": -114,
+       "worst": -44,
+       "wins": 4,
+       "losses": 8,
+       "values": [
+        5,
+        -9,
+        -1,
+        -37,
+        -9,
+        0,
+        2,
+        -44,
+        1,
+        6,
+        -1,
+        -26,
+        -1
+       ]
+      },
+      {
+       "net": -89,
+       "worst": -44,
+       "wins": 3,
+       "losses": 7,
+       "values": [
+        10,
+        -3,
+        0,
+        -37,
+        -2,
+        12,
+        -7,
+        -44,
+        10,
+        -2,
+        0,
+        -26,
+        0
+       ]
+      },
+      {
+       "net": -6,
+       "worst": -32,
+       "wins": 7,
+       "losses": 6,
+       "values": [
+        20,
+        2,
+        -1,
+        -31,
+        23,
+        8,
+        -3,
+        -32,
+        26,
+        10,
+        5,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -10,
+       "worst": -13,
+       "wins": 2,
+       "losses": 8,
+       "values": [
+        -5,
+        -13,
+        0,
+        -1,
+        4,
+        -1,
+        -5,
+        -1,
+        17,
+        -4,
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "net": -97,
+       "worst": -44,
+       "wins": 5,
+       "losses": 6,
+       "values": [
+        3,
+        0,
+        0,
+        -37,
+        3,
+        2,
+        -5,
+        -44,
+        10,
+        1,
+        -3,
+        -26,
+        -1
+       ]
+      }
+     ],
+     "cross": [
+      {
+       "net": -10,
+       "worst": -34,
+       "wins": 7,
+       "losses": 5,
+       "values": [
+        20,
+        1,
+        5,
+        -31,
+        23,
+        11,
+        -4,
+        -34,
+        20,
+        12,
+        0,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -10,
+       "worst": -16,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        7,
+        -16,
+        4,
+        -1,
+        5,
+        -3,
+        -7,
+        -1,
+        8,
+        -6,
+        2,
+        -1,
+        -1
+       ]
+      },
+      {
+       "net": -15,
+       "worst": -35,
+       "wins": 6,
+       "losses": 6,
+       "values": [
+        20,
+        0,
+        2,
+        -35,
+        23,
+        9,
+        -1,
+        -27,
+        19,
+        10,
+        -2,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -25,
+       "worst": -35,
+       "wins": 5,
+       "losses": 6,
+       "values": [
+        20,
+        0,
+        0,
+        -35,
+        23,
+        9,
+        -1,
+        -30,
+        18,
+        10,
+        -3,
+        -35,
+        -1
+       ]
+      },
+      {
+       "net": -21,
+       "worst": -43,
+       "wins": 6,
+       "losses": 6,
+       "values": [
+        20,
+        2,
+        -2,
+        -43,
+        23,
+        8,
+        -3,
+        -30,
+        23,
+        10,
+        0,
+        -28,
+        -1
+       ]
+      },
+      {
+       "net": -24,
+       "worst": -18,
+       "wins": 3,
+       "losses": 10,
+       "values": [
+        8,
+        -18,
+        -2,
+        -1,
+        1,
+        -10,
+        -9,
+        -1,
+        18,
+        -7,
+        -1,
+        -1,
+        -1
+       ]
+      },
+      {
+       "net": -17,
+       "worst": -33,
+       "wins": 5,
+       "losses": 7,
+       "values": [
+        20,
+        0,
+        -3,
+        -33,
+        23,
+        9,
+        -2,
+        -26,
+        19,
+        10,
+        -2,
+        -31,
+        -1
+       ]
+      },
+      {
+       "net": -13,
+       "worst": -11,
+       "wins": 4,
+       "losses": 8,
+       "values": [
+        6,
+        -11,
+        0,
+        -1,
+        5,
+        -4,
+        -11,
+        -1,
+        10,
+        -7,
+        3,
+        -1,
+        -1
+       ]
+      },
+      {
+       "net": -1,
+       "worst": -9,
+       "wins": 3,
+       "losses": 10,
+       "values": [
+        7,
+        -9,
+        -1,
+        -1,
+        6,
+        -2,
+        -3,
+        -1,
+        11,
+        -5,
+        -1,
+        -1,
+        -1
+       ]
+      },
+      {
+       "net": -9,
+       "worst": -30,
+       "wins": 6,
+       "losses": 6,
+       "values": [
+        20,
+        0,
+        2,
+        -30,
+        23,
+        9,
+        -1,
+        -28,
+        19,
+        10,
+        -2,
+        -30,
+        -1
+       ]
+      },
+      {
+       "net": -27,
+       "worst": -36,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -2,
+        -3,
+        -35,
+        23,
+        8,
+        -2,
+        -34,
+        26,
+        10,
+        -1,
+        -36,
+        -1
+       ]
+      },
+      {
+       "net": -29,
+       "worst": -43,
+       "wins": 6,
+       "losses": 7,
+       "values": [
+        20,
+        -5,
+        -1,
+        -43,
+        23,
+        8,
+        -2,
+        -30,
+        19,
+        10,
+        1,
+        -28,
+        -1
+       ]
+      }
+     ],
+     "random": [
+      {
+       "net": -108,
+       "worst": -38,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        1,
+        -7,
+        -1,
+        -37,
+        4,
+        4,
+        -2,
+        -32,
+        3,
+        3,
+        -5,
+        -38,
+        -1
+       ]
+      },
+      {
+       "net": -48,
+       "worst": -40,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -5,
+        -2,
+        -36,
+        23,
+        8,
+        -9,
+        -40,
+        18,
+        10,
+        -1,
+        -33,
+        -1
+       ]
+      },
+      {
+       "net": -22,
+       "worst": -34,
+       "wins": 5,
+       "losses": 7,
+       "values": [
+        20,
+        0,
+        -2,
+        -31,
+        23,
+        9,
+        -1,
+        -34,
+        18,
+        10,
+        -1,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -12,
+       "worst": -9,
+       "wins": 4,
+       "losses": 8,
+       "values": [
+        6,
+        -8,
+        4,
+        -1,
+        -2,
+        0,
+        -9,
+        -1,
+        5,
+        -9,
+        5,
+        -1,
+        -1
+       ]
+      },
+      {
+       "net": -26,
+       "worst": -34,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -1,
+        -2,
+        -31,
+        23,
+        8,
+        -3,
+        -34,
+        18,
+        10,
+        -1,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -53,
+       "worst": -41,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -8,
+        -2,
+        -36,
+        23,
+        8,
+        -10,
+        -41,
+        18,
+        10,
+        -1,
+        -33,
+        -1
+       ]
+      },
+      {
+       "net": 7,
+       "worst": -30,
+       "wins": 7,
+       "losses": 6,
+       "values": [
+        20,
+        3,
+        -1,
+        -30,
+        23,
+        9,
+        -1,
+        -29,
+        26,
+        10,
+        6,
+        -28,
+        -1
+       ]
+      },
+      {
+       "net": -14,
+       "worst": -8,
+       "wins": 3,
+       "losses": 8,
+       "values": [
+        1,
+        -7,
+        0,
+        -1,
+        -1,
+        2,
+        -4,
+        -1,
+        10,
+        -8,
+        -4,
+        -1,
+        0
+       ]
+      },
+      {
+       "net": -37,
+       "worst": -38,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -2,
+        -2,
+        -37,
+        23,
+        8,
+        -3,
+        -32,
+        18,
+        10,
+        -1,
+        -38,
+        -1
+       ]
+      },
+      {
+       "net": -37,
+       "worst": -38,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -2,
+        -2,
+        -37,
+        23,
+        8,
+        -3,
+        -32,
+        18,
+        10,
+        -1,
+        -38,
+        -1
+       ]
+      },
+      {
+       "net": -110,
+       "worst": -36,
+       "wins": 4,
+       "losses": 6,
+       "values": [
+        -4,
+        1,
+        1,
+        -33,
+        1,
+        0,
+        -6,
+        -30,
+        4,
+        -8,
+        0,
+        -36,
+        0
+       ]
+      },
+      {
+       "net": -22,
+       "worst": -34,
+       "wins": 5,
+       "losses": 7,
+       "values": [
+        20,
+        0,
+        -2,
+        -31,
+        23,
+        9,
+        -1,
+        -34,
+        18,
+        10,
+        -1,
+        -32,
+        -1
+       ]
+      }
+     ],
+     "bonus": [
+      {
+       "net": -129,
+       "worst": -35,
+       "wins": 2,
+       "losses": 9,
+       "values": [
+        -10,
+        -1,
+        1,
+        -32,
+        -4,
+        -6,
+        -5,
+        -29,
+        3,
+        -11,
+        0,
+        -35,
+        0
+       ]
+      },
+      {
+       "net": -33,
+       "worst": -38,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -2,
+        -3,
+        -38,
+        23,
+        8,
+        -2,
+        -31,
+        21,
+        10,
+        -1,
+        -37,
+        -1
+       ]
+      },
+      {
+       "net": -13,
+       "worst": -34,
+       "wins": 7,
+       "losses": 6,
+       "values": [
+        20,
+        4,
+        -7,
+        -31,
+        23,
+        11,
+        1,
+        -34,
+        24,
+        12,
+        -3,
+        -32,
+        -1
+       ]
+      },
+      {
+       "net": -6,
+       "worst": -34,
+       "wins": 7,
+       "losses": 6,
+       "values": [
+        20,
+        2,
+        -1,
+        -34,
+        23,
+        8,
+        -4,
+        -34,
+        26,
+        10,
+        5,
+        -26,
+        -1
+       ]
+      },
+      {
+       "net": -36,
+       "worst": -38,
+       "wins": 5,
+       "losses": 8,
+       "values": [
+        20,
+        -2,
+        -2,
+        -37,
+        23,
+        8,
+        -2,
+        -32,
+        18,
+        10,
+        -1,
+        -38,
+        -1
+       ]
+      },
+      {
+       "net": -13,
+       "worst": -34,
+       "wins": 7,
+       "losses": 5,
+       "values": [
+        20,
+        1,
+        5,
+        -31,
+        23,
+        10,
+        -5,
+        -34,
+        20,
+        11,
+        0,
+        -32,
+        -1
+       ]
+      }
+     ]
+    },
+    "contest": {
+     "mutate": {
+      "net": 25,
+      "worst": -6,
+      "wins": 5,
+      "losses": 7,
+      "values": [
+       -3,
+       -6,
+       1,
+       -1,
+       9,
+       -2,
+       6,
+       -1,
+       17,
+       10,
+       -4,
+       -1
+      ]
+     },
+     "cross": {
+      "net": 8,
+      "worst": -5,
+      "wins": 5,
+      "losses": 5,
+      "values": [
+       2,
+       -5,
+       -2,
+       -1,
+       7,
+       1,
+       7,
+       -1,
+       1,
+       0,
+       0,
+       -1
+      ]
+     },
+     "random": {
+      "net": -18,
+      "worst": -9,
+      "wins": 3,
+      "losses": 9,
+      "values": [
+       -3,
+       -7,
+       -9,
+       -1,
+       6,
+       -5,
+       4,
+       -1,
+       -1,
+       2,
+       -2,
+       -1
+      ]
+     },
+     "bonus": {
+      "net": 7,
+      "worst": -34,
+      "wins": 7,
+      "losses": 4,
+      "values": [
+       17,
+       2,
+       1,
+       -24,
+       26,
+       10,
+       -1,
+       -34,
+       28,
+       14,
+       0,
+       -32
+      ]
+     }
+    },
+    "expr": [
+     "xor",
+     "dense",
+     "recent"
+    ],
+    "rival": [
+     "or",
+     [
+      "xor",
+      [
+       "or",
+       "recent",
+       "quiet"
+      ],
+      [
+       "or",
+       "recent",
+       "recent"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "xor",
+       "burst",
+       "repeat"
+      ],
+      "dense"
+     ]
+    ],
+    "winner": "mutate",
+    "tests": {
+     "cache": {
+      "net": 17,
+      "worst": -7,
+      "wins": 5,
+      "losses": 7,
+      "values": [
+       -1,
+       -7,
+       3,
+       -1,
+       4,
+       -4,
+       -4,
+       -1,
+       13,
+       10,
+       6,
+       -1
+      ]
+     },
+     "order": {
+      "net": -49,
+      "worst": -27,
+      "wins": 6,
+      "losses": 5,
+      "values": [
+       -3,
+       -2,
+       1,
+       -22,
+       5,
+       0,
+       5,
+       -14,
+       2,
+       2,
+       4,
+       -27
+      ]
+     },
+     "grid": {
+      "net": 0,
+      "worst": 0,
+      "wins": 0,
+      "losses": 0,
+      "values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "failure": {
+     "domain": "cache",
+     "capacity": 3,
+     "fee": 0,
+     "items": [
+      1121,
+      1122,
+      1123,
+      23,
+      21,
+      21
+     ]
+    },
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860"
+   }
+  ],
+  "credit": {
+   "mutate": 2.576,
+   "cross": -1.28,
+   "random": -1.296
+  },
+  "next": {
+   "n": 5,
+   "seed": 4000500,
+   "env": [
+    11,
+    8
+   ],
+   "weakness": "uniform",
+   "pools": {
+    "mutate": [
+     [
+      "or",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "or",
+      "near",
+      [
+       "and",
+       [
+        "unless",
+        "repeat",
+        "crowd"
+       ],
+       "dense"
+      ]
+     ],
+     [
+      "unless",
+      "repeat",
+      [
+       "unless",
+       [
+        "unless",
+        "dense",
+        "hot"
+       ],
+       [
+        "xor",
+        "crowd",
+        "return"
        ]
       ]
      ],
@@ -86197,33 +87678,273 @@
       "unless",
       "recent",
       [
+       "unless",
+       [
+        "unless",
+        "hot",
+        "return"
+       ],
+       "near"
+      ]
+     ],
+     [
+      "xor",
+      "hot",
+      [
        "xor",
+       [
+        "xor",
+        "repeat",
+        "pair"
+       ],
+       [
+        "and",
+        "return",
+        "dense"
+       ]
+      ]
+     ],
+     [
+      "xor",
+      "pair",
+      "hot"
+     ],
+     [
+      "xor",
+      "burst",
+      "recent"
+     ],
+     [
+      "or",
+      "crowd",
+      "quiet"
+     ],
+     [
+      "xor",
+      "hot",
+      [
+       "or",
+       [
+        "or",
+        "repeat",
+        "dense"
+       ],
        [
         "and",
         "crowd",
-        "crowd"
+        "hot"
+       ]
+      ]
+     ],
+     [
+      "xor",
+      "recent",
+      [
+       "xor",
+       [
+        "unless",
+        "dense",
+        "dense"
        ],
        [
         "unless",
-        "pair",
-        "return"
+        "hot",
+        "near"
+       ]
+      ]
+     ],
+     [
+      "unless",
+      "hot",
+      [
+       "and",
+       [
+        "and",
+        "recent",
+        "burst"
+       ],
+       [
+        "or",
+        "repeat",
+        "recent"
        ]
       ]
      ],
      [
       "and",
-      "quiet",
+      "near",
       [
-       "unless",
+       "and",
        [
         "or",
+        "burst",
+        "hot"
+       ],
+       "crowd"
+      ]
+     ]
+    ],
+    "cross": [
+     [
+      "and",
+      "quiet",
+      "near"
+     ],
+     [
+      "xor",
+      "hot",
+      "dense"
+     ],
+     [
+      "xor",
+      "recent",
+      "near"
+     ],
+     [
+      "or",
+      "dense",
+      "recent"
+     ],
+     [
+      "and",
+      [
+       "or",
+       [
+        "xor",
+        [
+         "or",
+         "recent",
+         "quiet"
+        ],
+        [
+         "or",
+         "recent",
+         "recent"
+        ]
+       ],
+       [
+        "unless",
+        [
+         "xor",
+         "burst",
+         "repeat"
+        ],
+        "dense"
+       ]
+      ],
+      "repeat"
+     ],
+     [
+      "xor",
+      "dense",
+      "repeat"
+     ],
+     [
+      "unless",
+      "near",
+      "repeat"
+     ],
+     [
+      "unless",
+      "recent",
+      "dense"
+     ],
+     [
+      "unless",
+      "hot",
+      "near"
+     ],
+     [
+      "or",
+      "repeat",
+      [
+       "or",
+       [
+        "xor",
+        [
+         "or",
+         "recent",
+         "quiet"
+        ],
+        [
+         "or",
+         "recent",
+         "recent"
+        ]
+       ],
+       [
+        "unless",
+        [
+         "xor",
+         "burst",
+         "repeat"
+        ],
+        "dense"
+       ]
+      ]
+     ],
+     [
+      "unless",
+      "near",
+      "dense"
+     ],
+     [
+      "and",
+      "near",
+      "repeat"
+     ]
+    ],
+    "random": [
+     [
+      "or",
+      [
+       "xor",
+       "crowd",
+       "hot"
+      ],
+      [
+       "and",
+       "repeat",
+       [
+        "xor",
         "pair",
+        "near"
+       ]
+      ]
+     ],
+     "return",
+     [
+      "and",
+      "quiet",
+      "pair"
+     ],
+     [
+      "and",
+      [
+       "or",
+       [
+        "and",
+        "repeat",
+        "recent"
+       ],
+       "near"
+      ],
+      "crowd"
+     ],
+     [
+      "unless",
+      "near",
+      [
+       "or",
+       [
+        "or",
+        "quiet",
         "repeat"
        ],
        [
-        "or",
-        "pair",
-        "pair"
+        "xor",
+        "crowd",
+        "return"
        ]
       ]
      ],
@@ -86232,518 +87953,215 @@
       [
        "xor",
        "quiet",
-       "hot"
-      ],
-      [
-       "or",
        [
-        "or",
-        "burst",
-        "crowd"
-       ],
-       [
-        "xor",
-        [
-         "or",
-         "crowd",
-         "pair"
-        ],
+        "and",
+        "repeat",
         "quiet"
        ]
-      ]
-     ],
-     [
-      "unless",
-      "crowd",
-      "hot"
-     ],
-     [
-      "unless",
-      [
-       "unless",
-       [
-        "xor",
-        "dense",
-        "quiet"
-       ],
-       "hot"
       ],
-      "near"
-     ],
-     [
-      "or",
-      "hot",
-      "return"
-     ],
-     [
-      "or",
-      "dense",
-      "near"
-     ],
-     [
-      "xor",
-      "quiet",
       [
        "xor",
        [
-        "and",
+        "xor",
         "return",
-        "recent"
-       ],
-       [
-        "or",
-        "quiet",
-        "crowd"
-       ]
-      ]
-     ]
-    ],
-    "cross": [
-     [
-      "or",
-      "repeat",
-      "near"
-     ],
-     [
-      "xor",
-      "repeat",
-      "quiet"
-     ],
-     [
-      "unless",
-      "repeat",
-      "hot"
-     ],
-     [
-      "and",
-      "repeat",
-      "near"
-     ],
-     [
-      "xor",
-      "near",
-      "recent"
-     ],
-     [
-      "and",
-      "dense",
-      [
-       "or",
-       [
-        "or",
-        "burst",
-        "crowd"
-       ],
-       [
-        "xor",
-        [
-         "or",
-         "crowd",
-         "pair"
-        ],
-        "quiet"
-       ]
-      ]
-     ],
-     [
-      "and",
-      "repeat",
-      "quiet"
-     ],
-     [
-      "unless",
-      "quiet",
-      "near"
-     ],
-     [
-      "unless",
-      [
-       "or",
-       "recent",
-       "quiet"
-      ],
-      "near"
-     ],
-     [
-      "or",
-      "hot",
-      "repeat"
-     ],
-     [
-      "and",
-      "quiet",
-      "hot"
-     ],
-     [
-      "unless",
-      "repeat",
-      "near"
-     ]
-    ],
-    "random": [
-     [
-      "or",
-      [
-       "unless",
-       [
-        "unless",
-        "burst",
-        "burst"
-       ],
-       [
-        "xor",
-        "burst",
-        "hot"
-       ]
-      ],
-      [
-       "unless",
-       [
-        "or",
-        "burst",
-        "crowd"
-       ],
-       "return"
-      ]
-     ],
-     [
-      "xor",
-      [
-       "unless",
-       [
-        "unless",
-        "return",
-        "return"
-       ],
-       [
-        "and",
-        "quiet",
-        "near"
-       ]
-      ],
-      [
-       "and",
-       [
-        "unless",
-        "dense",
-        "near"
-       ],
-       [
-        "and",
-        "hot",
-        "hot"
-       ]
-      ]
-     ],
-     [
-      "and",
-      "quiet",
-      [
-       "unless",
-       [
-        "xor",
-        "burst",
-        "near"
-       ],
-       [
-        "and",
-        "burst",
         "repeat"
-       ]
-      ]
-     ],
-     [
-      "or",
-      [
-       "xor",
-       [
-        "or",
-        "recent",
-        "quiet"
-       ],
-       [
-        "or",
-        "recent",
-        "recent"
-       ]
-      ],
-      [
-       "unless",
-       [
-        "xor",
-        "burst",
-        "repeat"
-       ],
-       "dense"
-      ]
-     ],
-     [
-      "unless",
-      "pair",
-      [
-       "xor",
-       [
-        "xor",
-        "crowd",
-        "burst"
-       ],
-       "burst"
-      ]
-     ],
-     [
-      "unless",
-      [
-       "unless",
-       [
-        "and",
-        "quiet",
-        "burst"
-       ],
-       [
-        "unless",
-        "pair",
-        "hot"
-       ]
-      ],
-      "near"
-     ],
-     [
-      "xor",
-      [
-       "and",
-       [
-        "unless",
-        "quiet",
-        "hot"
-       ],
-       "recent"
-      ],
-      [
-       "or",
-       [
-        "or",
-        "hot",
-        "return"
        ],
        [
         "and",
         "pair",
-        "dense"
-       ]
-      ]
-     ],
-     [
-      "xor",
-      [
-       "xor",
-       "recent",
-       [
-        "xor",
-        "near",
-        "near"
-       ]
-      ],
-      [
-       "or",
-       [
-        "or",
-        "dense",
-        "quiet"
-       ],
-       [
-        "xor",
-        "near",
-        "near"
-       ]
-      ]
-     ],
-     [
-      "and",
-      [
-       "or",
-       [
-        "or",
-        "return",
-        "dense"
-       ],
-       [
-        "and",
-        "pair",
-        "near"
-       ]
-      ],
-      "burst"
-     ],
-     [
-      "and",
-      [
-       "unless",
-       [
-        "or",
-        "near",
-        "pair"
-       ],
-       [
-        "xor",
-        "pair",
-        "burst"
-       ]
-      ],
-      "hot"
-     ],
-     [
-      "xor",
-      [
-       "xor",
-       [
-        "xor",
-        "dense",
-        "quiet"
-       ],
-       [
-        "and",
-        "pair",
-        "hot"
-       ]
-      ],
-      "crowd"
-     ],
-     [
-      "and",
-      [
-       "unless",
-       [
-        "and",
-        "quiet",
-        "near"
-       ],
-       "return"
-      ],
-      [
-       "or",
-       "recent",
-       [
-        "and",
-        "recent",
-        "burst"
-       ]
-      ]
-     ]
-    ],
-    "bonus": [
-     [
-      "xor",
-      [
-       "xor",
-       [
-        "xor",
-        "hot",
-        "dense"
-       ],
-       "repeat"
-      ],
-      [
-       "unless",
-       [
-        "xor",
-        "quiet",
-        "crowd"
-       ],
-       [
-        "and",
-        "near",
         "repeat"
        ]
-      ]
-     ],
-     [
-      "and",
-      [
-       "and",
-       "hot",
-       "repeat"
-      ],
-      [
-       "or",
-       [
-        "or",
-        "burst",
-        "repeat"
-       ],
-       [
-        "or",
-        "quiet",
-        "hot"
-       ]
-      ]
-     ],
-     [
-      "xor",
-      [
-       "and",
-       [
-        "unless",
-        "burst",
-        "recent"
-       ],
-       [
-        "or",
-        "quiet",
-        "repeat"
-       ]
-      ],
-      [
-       "xor",
-       [
-        "unless",
-        "recent",
-        "burst"
-       ],
-       [
-        "and",
-        "recent",
-        "repeat"
-       ]
-      ]
-     ],
-     [
-      "xor",
-      [
-       "or",
-       [
-        "or",
-        "burst",
-        "return"
-       ],
-       [
-        "unless",
-        "hot",
-        "near"
-       ]
-      ],
-      [
-       "or",
-       [
-        "unless",
-        "near",
-        "recent"
-       ],
-       "burst"
       ]
      ],
      "burst",
      [
+      "unless",
+      "hot",
+      [
+       "or",
+       [
+        "and",
+        "recent",
+        "dense"
+       ],
+       "burst"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "and",
+       [
+        "or",
+        "near",
+        "hot"
+       ],
+       [
+        "unless",
+        "repeat",
+        "dense"
+       ]
+      ],
+      [
+       "unless",
+       "burst",
+       "hot"
+      ]
+     ],
+     [
       "or",
-      "repeat",
+      "return",
+      [
+       "unless",
+       [
+        "unless",
+        "hot",
+        "near"
+       ],
+       [
+        "xor",
+        "recent",
+        "burst"
+       ]
+      ]
+     ],
+     [
+      "xor",
+      [
+       "unless",
+       [
+        "and",
+        "burst",
+        "pair"
+       ],
+       "pair"
+      ],
+      [
+       "xor",
+       [
+        "and",
+        "crowd",
+        "crowd"
+       ],
+       [
+        "unless",
+        "near",
+        "pair"
+       ]
+      ]
+     ],
+     "crowd"
+    ],
+    "bonus": [
+     [
+      "and",
+      "hot",
       "pair"
+     ],
+     [
+      "or",
+      [
+       "and",
+       [
+        "or",
+        "repeat",
+        "dense"
+       ],
+       [
+        "xor",
+        "recent",
+        "quiet"
+       ]
+      ],
+      [
+       "xor",
+       "burst",
+       "repeat"
+      ]
+     ],
+     [
+      "and",
+      "dense",
+      "return"
+     ],
+     [
+      "and",
+      [
+       "or",
+       [
+        "xor",
+        [
+         "or",
+         "recent",
+         "quiet"
+        ],
+        [
+         "or",
+         "recent",
+         "recent"
+        ]
+       ],
+       [
+        "unless",
+        [
+         "xor",
+         "burst",
+         "repeat"
+        ],
+        "dense"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "or",
+        "near",
+        "dense"
+       ],
+       [
+        "xor",
+        "crowd",
+        "recent"
+       ]
+      ]
+     ],
+     [
+      "xor",
+      [
+       "and",
+       [
+        "unless",
+        "repeat",
+        "return"
+       ],
+       "dense"
+      ],
+      "quiet"
+     ],
+     [
+      "and",
+      [
+       "or",
+       [
+        "and",
+        "return",
+        "dense"
+       ],
+       [
+        "or",
+        "return",
+        "burst"
+       ]
+      ],
+      "quiet"
      ]
     ]
    },
-   "bonus_method": "random"
+   "bonus_method": "mutate"
   }
  },
  "invent": {
-  "total": 1,
+  "total": 2,
   "promotions": 0,
   "history": [
    {
@@ -88705,6 +90123,1913 @@
     "promote": false,
     "run": "52718852262",
     "sha": "c902b4040a87e8d88c1be996cef3f0574e9af340",
+    "fed": false
+   },
+   {
+    "n": 2,
+    "metric_version": 2,
+    "source": {
+     "incumbent": [
+      "choose",
+      "atom",
+      "fresh"
+     ],
+     "expr": [
+      "xor",
+      "dense",
+      "recent"
+     ],
+     "rival": [
+      "or",
+      [
+       "xor",
+       [
+        "or",
+        "recent",
+        "quiet"
+       ],
+       [
+        "or",
+        "recent",
+        "recent"
+       ]
+      ],
+      [
+       "unless",
+       [
+        "xor",
+        "burst",
+        "repeat"
+       ],
+       "dense"
+      ]
+     ],
+     "failure": {
+      "domain": "cache",
+      "capacity": 3,
+      "fee": 0,
+      "items": [
+       1121,
+       1122,
+       1123,
+       23,
+       21,
+       21
+      ]
+     }
+    },
+    "seed": 8002000,
+    "env": [
+     6,
+     4
+    ],
+    "other": [
+     1,
+     8
+    ],
+    "recipes": {
+     "0": [
+      "choose",
+      "locality",
+      "fresh"
+     ],
+     "1": [
+      "choose",
+      [
+       "unless",
+       "locality",
+       "atom"
+      ],
+      "fresh"
+     ],
+     "2": [
+      "choose",
+      "locality",
+      "winner"
+     ]
+    },
+    "rounds": {
+     "0": {
+      "candidates": [
+       [
+        "or",
+        "dense",
+        [
+         "or",
+         [
+          "or",
+          "recent",
+          "hot"
+         ],
+         [
+          "or",
+          "recent",
+          "dense"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        "near",
+        [
+         "and",
+         "repeat",
+         [
+          "unless",
+          "dense",
+          "return"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        "near",
+        [
+         "and",
+         "crowd",
+         [
+          "unless",
+          "crowd",
+          "hot"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        "pair",
+        [
+         "xor",
+         [
+          "xor",
+          "return",
+          "quiet"
+         ],
+         [
+          "unless",
+          "hot",
+          "repeat"
+         ]
+        ]
+       ],
+       [
+        "and",
+        "near",
+        "quiet"
+       ],
+       [
+        "xor",
+        "dense",
+        [
+         "or",
+         [
+          "xor",
+          "burst",
+          "near"
+         ],
+         [
+          "and",
+          "repeat",
+          "dense"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        "dense",
+        [
+         "unless",
+         [
+          "unless",
+          "return",
+          "near"
+         ],
+         [
+          "unless",
+          "hot",
+          "recent"
+         ]
+        ]
+       ],
+       [
+        "or",
+        "dense",
+        [
+         "unless",
+         [
+          "and",
+          "quiet",
+          "near"
+         ],
+         "hot"
+        ]
+       ]
+      ],
+      "train": [
+       [
+        -0.5,
+        -0.2692307692307692,
+        -0.6153846153846154
+       ],
+       [
+        -0.23076923076923078,
+        0.22863247863247863,
+        -0.6153846153846154
+       ],
+       [
+        -0.5,
+        -0.24358974358974358,
+        -0.6666666666666666
+       ],
+       [
+        -0.6153846153846154,
+        -0.14957264957264957,
+        -0.7692307692307693
+       ],
+       [
+        -0.23076923076923078,
+        0.20085470085470086,
+        -0.6153846153846154
+       ],
+       [
+        -0.6923076923076923,
+        -0.03632478632478633,
+        -0.8461538461538461
+       ],
+       [
+        -0.9166666666666666,
+        -0.3504273504273504,
+        -0.9166666666666666
+       ],
+       [
+        -0.9230769230769231,
+        -0.33547008547008544,
+        -0.9230769230769231
+       ]
+      ],
+      "expr": [
+       "xor",
+       "near",
+       [
+        "and",
+        "repeat",
+        [
+         "unless",
+         "dense",
+         "return"
+        ]
+       ]
+      ],
+      "test": {
+       "cache": {
+        "net": -15,
+        "worst": -38,
+        "wins": 7,
+        "losses": 5,
+        "values": [
+         17,
+         9,
+         -8,
+         -29,
+         23,
+         10,
+         12,
+         -36,
+         28,
+         9,
+         -12,
+         -38
+        ]
+       },
+       "order": {
+        "net": 25,
+        "worst": -9,
+        "wins": 9,
+        "losses": 3,
+        "values": [
+         6,
+         4,
+         4,
+         -4,
+         5,
+         5,
+         2,
+         -2,
+         4,
+         4,
+         6,
+         -9
+        ]
+       },
+       "grid": {
+        "net": 30,
+        "worst": 1,
+        "wins": 4,
+        "losses": 0,
+        "values": [
+         1,
+         9,
+         12,
+         8
+        ]
+       }
+      },
+      "metric": [
+       0.16666666666666666,
+       0.5555555555555556,
+       -0.4166666666666667
+      ]
+     },
+     "1": {
+      "candidates": [
+       [
+        "or",
+        [
+         "unless",
+         "dense",
+         "dense"
+        ],
+        [
+         "or",
+         "dense",
+         "pair"
+        ]
+       ],
+       [
+        "unless",
+        [
+         "unless",
+         "dense",
+         "crowd"
+        ],
+        [
+         "xor",
+         [
+          "xor",
+          "burst",
+          "recent"
+         ],
+         [
+          "unless",
+          "quiet",
+          "quiet"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         "near",
+         "recent"
+        ],
+        "quiet"
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         "dense",
+         "hot"
+        ],
+        "hot"
+       ],
+       [
+        "or",
+        [
+         "unless",
+         "crowd",
+         "recent"
+        ],
+        "dense"
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         "dense",
+         "return"
+        ],
+        [
+         "unless",
+         [
+          "unless",
+          "near",
+          "return"
+         ],
+         [
+          "or",
+          "return",
+          "crowd"
+         ]
+        ]
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         "crowd",
+         "return"
+        ],
+        "pair"
+       ],
+       [
+        "xor",
+        [
+         "unless",
+         "crowd",
+         "hot"
+        ],
+        [
+         "xor",
+         [
+          "or",
+          "burst",
+          "burst"
+         ],
+         "quiet"
+        ]
+       ]
+      ],
+      "train": [
+       [
+        -0.6923076923076923,
+        0.019230769230769232,
+        -0.8461538461538461
+       ],
+       [
+        -1.0,
+        -0.5576923076923077,
+        -1.0
+       ],
+       [
+        -1.0,
+        -0.23076923076923078,
+        -1.0
+       ],
+       [
+        -0.6923076923076923,
+        -0.202991452991453,
+        -0.8461538461538461
+       ],
+       [
+        -1.0,
+        -0.6217948717948718,
+        -1.0
+       ],
+       [
+        -0.8461538461538461,
+        -0.44871794871794873,
+        -0.8461538461538461
+       ],
+       [
+        -0.75,
+        -0.4423076923076923,
+        -0.8333333333333334
+       ],
+       [
+        -0.8461538461538461,
+        -0.6709401709401709,
+        -0.9230769230769231
+       ]
+      ],
+      "expr": [
+       "or",
+       [
+        "unless",
+        "dense",
+        "dense"
+       ],
+       [
+        "or",
+        "dense",
+        "pair"
+       ]
+      ],
+      "test": {
+       "cache": {
+        "net": -23,
+        "worst": -12,
+        "wins": 2,
+        "losses": 10,
+        "values": [
+         -12,
+         -6,
+         -9,
+         -1,
+         -6,
+         -5,
+         8,
+         -1,
+         24,
+         -5,
+         -9,
+         -1
+        ]
+       },
+       "order": {
+        "net": 47,
+        "worst": -1,
+        "wins": 9,
+        "losses": 3,
+        "values": [
+         7,
+         5,
+         5,
+         -1,
+         6,
+         8,
+         1,
+         -1,
+         8,
+         5,
+         5,
+         -1
+        ]
+       },
+       "grid": {
+        "net": 27,
+        "worst": 0,
+        "wins": 3,
+        "losses": 0,
+        "values": [
+         0,
+         7,
+         12,
+         8
+        ]
+       }
+      },
+      "metric": [
+       -0.6666666666666666,
+       0.19444444444444445,
+       -0.8333333333333334
+      ]
+     },
+     "2": {
+      "candidates": [
+       [
+        "or",
+        "dense",
+        [
+         "xor",
+         "dense",
+         "recent"
+        ]
+       ],
+       [
+        "or",
+        "crowd",
+        [
+         "xor",
+         "dense",
+         "recent"
+        ]
+       ],
+       [
+        "or",
+        "near",
+        "dense"
+       ],
+       [
+        "and",
+        "quiet",
+        "dense"
+       ],
+       [
+        "and",
+        "near",
+        [
+         "xor",
+         "dense",
+         "recent"
+        ]
+       ],
+       [
+        "unless",
+        "dense",
+        "recent"
+       ],
+       [
+        "xor",
+        "near",
+        [
+         "xor",
+         "dense",
+         "recent"
+        ]
+       ],
+       [
+        "and",
+        "near",
+        "recent"
+       ]
+      ],
+      "train": [
+       [
+        -0.5,
+        -0.23931623931623933,
+        -0.6923076923076923
+       ],
+       [
+        -0.5,
+        -0.24358974358974358,
+        -0.6666666666666666
+       ],
+       [
+        -0.6923076923076923,
+        0.019230769230769232,
+        -0.8461538461538461
+       ],
+       [
+        -1.0,
+        -0.3974358974358974,
+        -1.0
+       ],
+       [
+        -0.23076923076923078,
+        0.2564102564102564,
+        -0.6153846153846154
+       ],
+       [
+        -1.0,
+        -0.5576923076923077,
+        -1.0
+       ],
+       [
+        -0.8333333333333334,
+        -0.6239316239316239,
+        -0.8333333333333334
+       ],
+       [
+        -0.07692307692307693,
+        0.33547008547008544,
+        -0.5384615384615384
+       ]
+      ],
+      "expr": [
+       "and",
+       "near",
+       "recent"
+      ],
+      "test": {
+       "cache": {
+        "net": -16,
+        "worst": -38,
+        "wins": 7,
+        "losses": 5,
+        "values": [
+         17,
+         9,
+         -8,
+         -29,
+         23,
+         10,
+         12,
+         -36,
+         28,
+         9,
+         -13,
+         -38
+        ]
+       },
+       "order": {
+        "net": 51,
+        "worst": -1,
+        "wins": 10,
+        "losses": 2,
+        "values": [
+         10,
+         6,
+         5,
+         -1,
+         6,
+         6,
+         2,
+         1,
+         5,
+         6,
+         6,
+         -1
+        ]
+       },
+       "grid": {
+        "net": 30,
+        "worst": 1,
+        "wins": 4,
+        "losses": 0,
+        "values": [
+         1,
+         9,
+         12,
+         8
+        ]
+       }
+      },
+      "metric": [
+       0.16666666666666666,
+       0.6111111111111112,
+       -0.4166666666666667
+      ]
+     }
+    },
+    "proposal": [
+     "choose",
+     "locality",
+     "winner"
+    ],
+    "checks": [
+     {
+      "incumbent": {
+       "candidates": [
+        [
+         "unless",
+         "hot",
+         [
+          "or",
+          [
+           "xor",
+           "quiet",
+           "quiet"
+          ],
+          [
+           "and",
+           "dense",
+           "hot"
+          ]
+         ]
+        ],
+        [
+         "xor",
+         "dense",
+         [
+          "unless",
+          [
+           "xor",
+           "quiet",
+           "return"
+          ],
+          [
+           "or",
+           "dense",
+           "repeat"
+          ]
+         ]
+        ],
+        [
+         "xor",
+         "hot",
+         [
+          "xor",
+          [
+           "or",
+           "repeat",
+           "dense"
+          ],
+          [
+           "xor",
+           "hot",
+           "pair"
+          ]
+         ]
+        ],
+        [
+         "or",
+         "quiet",
+         "repeat"
+        ],
+        [
+         "xor",
+         "dense",
+         [
+          "and",
+          [
+           "unless",
+           "pair",
+           "return"
+          ],
+          [
+           "unless",
+           "hot",
+           "recent"
+          ]
+         ]
+        ],
+        [
+         "unless",
+         "near",
+         [
+          "or",
+          [
+           "or",
+           "return",
+           "hot"
+          ],
+          "repeat"
+         ]
+        ],
+        [
+         "or",
+         "burst",
+         "near"
+        ],
+        [
+         "xor",
+         "return",
+         [
+          "and",
+          [
+           "and",
+           "recent",
+           "dense"
+          ],
+          [
+           "and",
+           "burst",
+           "dense"
+          ]
+         ]
+        ]
+       ],
+       "train": [
+        [
+         -0.07692307692307693,
+         0.36324786324786323,
+         -0.5384615384615384
+        ],
+        [
+         -0.8333333333333334,
+         -0.32264957264957267,
+         -0.8333333333333334
+        ],
+        [
+         -0.6923076923076923,
+         -0.03632478632478633,
+         -0.7692307692307693
+        ],
+        [
+         -0.6923076923076923,
+         -0.03632478632478633,
+         -0.8461538461538461
+        ],
+        [
+         -1.0,
+         -0.391025641025641,
+         -1.0
+        ],
+        [
+         0.07692307692307693,
+         0.41452991452991456,
+         -0.46153846153846156
+        ],
+        [
+         0.15384615384615385,
+         0.5512820512820513,
+         -0.38461538461538464
+        ],
+        [
+         -0.5833333333333334,
+         0.11324786324786325,
+         -0.75
+        ]
+       ],
+       "expr": [
+        "or",
+        "burst",
+        "near"
+       ],
+       "test": {
+        "cache": {
+         "net": -25,
+         "worst": -36,
+         "wins": 7,
+         "losses": 5,
+         "values": [
+          18,
+          1,
+          4,
+          -36,
+          23,
+          14,
+          -3,
+          -36,
+          21,
+          7,
+          -9,
+          -29
+         ]
+        },
+        "order": {
+         "net": 62,
+         "worst": -1,
+         "wins": 11,
+         "losses": 1,
+         "values": [
+          11,
+          6,
+          5,
+          -1,
+          8,
+          8,
+          7,
+          3,
+          6,
+          1,
+          6,
+          2
+         ]
+        },
+        "grid": {
+         "net": 24,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          9,
+          12,
+          2
+         ]
+        }
+       },
+       "metric": [
+        0.16666666666666666,
+        0.6666666666666666,
+        -0.4166666666666667
+       ]
+      },
+      "proposal": {
+       "candidates": [
+        [
+         "unless",
+         "pair",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ],
+        [
+         "or",
+         "crowd",
+         "recent"
+        ],
+        [
+         "unless",
+         "near",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ],
+        [
+         "or",
+         "pair",
+         "recent"
+        ],
+        [
+         "unless",
+         "dense",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ],
+        [
+         "xor",
+         "crowd",
+         "dense"
+        ],
+        [
+         "and",
+         "pair",
+         "recent"
+        ],
+        [
+         "and",
+         "pair",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ]
+       ],
+       "train": [
+        [
+         -0.16666666666666666,
+         0.2777777777777778,
+         -0.46153846153846156
+        ],
+        [
+         0.0,
+         0.027777777777777776,
+         -0.46153846153846156
+        ],
+        [
+         -0.16666666666666666,
+         0.2777777777777778,
+         -0.46153846153846156
+        ],
+        [
+         0.0,
+         0.4722222222222222,
+         -0.46153846153846156
+        ],
+        [
+         -0.25,
+         0.25,
+         -0.46153846153846156
+        ],
+        [
+         -1.0,
+         -0.4358974358974359,
+         -1.0
+        ],
+        [
+         0.07692307692307693,
+         0.5256410256410257,
+         -0.46153846153846156
+        ],
+        [
+         0.07692307692307693,
+         0.5256410256410257,
+         -0.46153846153846156
+        ]
+       ],
+       "expr": [
+        "and",
+        "pair",
+        "recent"
+       ],
+       "test": {
+        "cache": {
+         "net": -22,
+         "worst": -36,
+         "wins": 7,
+         "losses": 5,
+         "values": [
+          18,
+          1,
+          4,
+          -36,
+          23,
+          13,
+          -3,
+          -36,
+          20,
+          7,
+          -4,
+          -29
+         ]
+        },
+        "order": {
+         "net": 73,
+         "worst": -1,
+         "wins": 11,
+         "losses": 1,
+         "values": [
+          11,
+          6,
+          5,
+          -1,
+          9,
+          11,
+          8,
+          3,
+          9,
+          5,
+          5,
+          2
+         ]
+        },
+        "grid": {
+         "net": 24,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          9,
+          12,
+          2
+         ]
+        }
+       },
+       "metric": [
+        0.16666666666666666,
+        0.6666666666666666,
+        -0.4166666666666667
+       ]
+      },
+      "random": {
+       "candidates": [
+        [
+         "unless",
+         [
+          "or",
+          [
+           "xor",
+           "quiet",
+           "quiet"
+          ],
+          [
+           "and",
+           "dense",
+           "hot"
+          ]
+         ],
+         [
+          "xor",
+          [
+           "unless",
+           "return",
+           "pair"
+          ],
+          [
+           "unless",
+           "pair",
+           "crowd"
+          ]
+         ]
+        ],
+        "dense",
+        [
+         "and",
+         [
+          "xor",
+          [
+           "xor",
+           "dense",
+           "burst"
+          ],
+          "dense"
+         ],
+         [
+          "xor",
+          [
+           "xor",
+           "near",
+           "quiet"
+          ],
+          "repeat"
+         ]
+        ],
+        [
+         "or",
+         [
+          "and",
+          [
+           "xor",
+           "return",
+           "hot"
+          ],
+          [
+           "and",
+           "recent",
+           "near"
+          ]
+         ],
+         "recent"
+        ],
+        [
+         "xor",
+         [
+          "and",
+          [
+           "and",
+           "dense",
+           "recent"
+          ],
+          [
+           "or",
+           "burst",
+           "repeat"
+          ]
+         ],
+         "dense"
+        ],
+        [
+         "unless",
+         [
+          "and",
+          "burst",
+          [
+           "and",
+           "quiet",
+           "near"
+          ]
+         ],
+         [
+          "unless",
+          "near",
+          "burst"
+         ]
+        ],
+        [
+         "unless",
+         [
+          "xor",
+          [
+           "xor",
+           "repeat",
+           "dense"
+          ],
+          [
+           "and",
+           "dense",
+           "burst"
+          ]
+         ],
+         [
+          "xor",
+          "crowd",
+          [
+           "unless",
+           "recent",
+           "pair"
+          ]
+         ]
+        ],
+        "return"
+       ],
+       "train": [
+        [
+         -1.0,
+         0.0,
+         -1.0
+        ],
+        [
+         -1.0,
+         -0.391025641025641,
+         -1.0
+        ],
+        [
+         -0.08333333333333333,
+         0.3055555555555556,
+         -0.46153846153846156
+        ],
+        [
+         0.0,
+         0.4722222222222222,
+         -0.46153846153846156
+        ],
+        [
+         -1.0,
+         -0.391025641025641,
+         -1.0
+        ],
+        [
+         -0.08333333333333333,
+         0.3055555555555556,
+         -0.46153846153846156
+        ],
+        [
+         -0.9230769230769231,
+         -0.2799145299145299,
+         -0.9230769230769231
+        ],
+        [
+         -0.6666666666666666,
+         0.08547008547008547,
+         -0.75
+        ]
+       ],
+       "expr": [
+        "or",
+        [
+         "and",
+         [
+          "xor",
+          "return",
+          "hot"
+         ],
+         [
+          "and",
+          "recent",
+          "near"
+         ]
+        ],
+        "recent"
+       ],
+       "test": {
+        "cache": {
+         "net": -16,
+         "worst": -36,
+         "wins": 7,
+         "losses": 5,
+         "values": [
+          18,
+          7,
+          4,
+          -36,
+          23,
+          14,
+          -8,
+          -36,
+          24,
+          10,
+          -7,
+          -29
+         ]
+        },
+        "order": {
+         "net": 30,
+         "worst": -1,
+         "wins": 8,
+         "losses": 3,
+         "values": [
+          7,
+          3,
+          3,
+          -1,
+          6,
+          4,
+          6,
+          1,
+          -1,
+          -1,
+          3,
+          0
+         ]
+        },
+        "grid": {
+         "net": 24,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          9,
+          12,
+          2
+         ]
+        }
+       },
+       "metric": [
+        0.16666666666666666,
+        0.5277777777777778,
+        -0.4166666666666667
+       ]
+      }
+     },
+     {
+      "incumbent": {
+       "candidates": [
+        [
+         "and",
+         "quiet",
+         [
+          "xor",
+          [
+           "and",
+           "near",
+           "repeat"
+          ],
+          [
+           "unless",
+           "quiet",
+           "recent"
+          ]
+         ]
+        ],
+        [
+         "and",
+         "quiet",
+         [
+          "or",
+          [
+           "xor",
+           "near",
+           "hot"
+          ],
+          [
+           "xor",
+           "quiet",
+           "hot"
+          ]
+         ]
+        ],
+        [
+         "xor",
+         "recent",
+         "near"
+        ],
+        [
+         "xor",
+         "crowd",
+         "quiet"
+        ],
+        [
+         "or",
+         "repeat",
+         [
+          "or",
+          [
+           "xor",
+           "crowd",
+           "crowd"
+          ],
+          [
+           "and",
+           "return",
+           "return"
+          ]
+         ]
+        ],
+        [
+         "or",
+         "recent",
+         "hot"
+        ],
+        [
+         "xor",
+         "return",
+         [
+          "unless",
+          [
+           "and",
+           "dense",
+           "recent"
+          ],
+          [
+           "xor",
+           "near",
+           "recent"
+          ]
+         ]
+        ],
+        [
+         "xor",
+         "near",
+         [
+          "or",
+          "near",
+          "burst"
+         ]
+        ]
+       ],
+       "train": [
+        [
+         -1.0,
+         -0.07692307692307693,
+         -1.0
+        ],
+        [
+         -1.0,
+         -0.1794871794871795,
+         -1.0
+        ],
+        [
+         -1.0,
+         -0.07692307692307693,
+         -1.0
+        ],
+        [
+         -1.0,
+         -0.7371794871794872,
+         -1.0
+        ],
+        [
+         -0.75,
+         -0.07051282051282051,
+         -0.8333333333333334
+        ],
+        [
+         -0.23076923076923078,
+         0.3952991452991453,
+         -0.6153846153846154
+        ],
+        [
+         -0.5833333333333334,
+         0.010683760683760684,
+         -0.6923076923076923
+        ],
+        [
+         -1.0,
+         -0.10256410256410256,
+         -1.0
+        ]
+       ],
+       "expr": [
+        "or",
+        "recent",
+        "hot"
+       ],
+       "test": {
+        "cache": {
+         "net": -86,
+         "worst": -36,
+         "wins": 4,
+         "losses": 7,
+         "values": [
+          17,
+          -11,
+          4,
+          -34,
+          13,
+          -8,
+          -4,
+          -31,
+          11,
+          -7,
+          0,
+          -36
+         ]
+        },
+        "order": {
+         "net": 2,
+         "worst": -3,
+         "wins": 5,
+         "losses": 4,
+         "values": [
+          -1,
+          1,
+          2,
+          -3,
+          0,
+          1,
+          2,
+          0,
+          -1,
+          0,
+          3,
+          -2
+         ]
+        },
+        "grid": {
+         "net": 37,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          16,
+          8,
+          12
+         ]
+        }
+       },
+       "metric": [
+        -0.25,
+        0.2777777777777778,
+        -0.5833333333333334
+       ]
+      },
+      "proposal": {
+       "candidates": [
+        [
+         "and",
+         "dense",
+         "recent"
+        ],
+        [
+         "and",
+         "quiet",
+         "recent"
+        ],
+        [
+         "and",
+         "quiet",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ],
+        [
+         "xor",
+         "quiet",
+         "recent"
+        ],
+        [
+         "unless",
+         "pair",
+         [
+          "xor",
+          "dense",
+          "recent"
+         ]
+        ],
+        [
+         "xor",
+         "crowd",
+         "recent"
+        ],
+        [
+         "or",
+         "near",
+         "dense"
+        ],
+        [
+         "xor",
+         "crowd",
+         "dense"
+        ]
+       ],
+       "train": [
+        [
+         -0.3333333333333333,
+         0.11965811965811966,
+         -0.6153846153846154
+        ],
+        [
+         -0.3076923076923077,
+         0.1752136752136752,
+         -0.6153846153846154
+        ],
+        [
+         -0.6666666666666666,
+         -0.042735042735042736,
+         -0.75
+        ],
+        [
+         -0.07692307692307693,
+         0.33547008547008544,
+         -0.5384615384615384
+        ],
+        [
+         -0.3076923076923077,
+         0.14743589743589744,
+         -0.6153846153846154
+        ],
+        [
+         -0.7692307692307693,
+         -0.7008547008547008,
+         -0.8461538461538461
+        ],
+        [
+         -0.3076923076923077,
+         0.3141025641025641,
+         -0.6153846153846154
+        ],
+        [
+         -1.0,
+         -0.5897435897435898,
+         -1.0
+        ]
+       ],
+       "expr": [
+        "xor",
+        "quiet",
+        "recent"
+       ],
+       "test": {
+        "cache": {
+         "net": -22,
+         "worst": -11,
+         "wins": 3,
+         "losses": 9,
+         "values": [
+          8,
+          -11,
+          3,
+          -1,
+          4,
+          -8,
+          -6,
+          -1,
+          -1,
+          -7,
+          -1,
+          -1
+         ]
+        },
+        "order": {
+         "net": -116,
+         "worst": -41,
+         "wins": 2,
+         "losses": 10,
+         "values": [
+          -2,
+          -3,
+          1,
+          -26,
+          -1,
+          1,
+          -1,
+          -41,
+          -3,
+          -1,
+          -1,
+          -39
+         ]
+        },
+        "grid": {
+         "net": 37,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          16,
+          8,
+          12
+         ]
+        }
+       },
+       "metric": [
+        -0.6666666666666666,
+        -0.05555555555555555,
+        -0.8333333333333334
+       ]
+      },
+      "random": {
+       "candidates": [
+        [
+         "unless",
+         [
+          "xor",
+          [
+           "and",
+           "near",
+           "repeat"
+          ],
+          [
+           "unless",
+           "quiet",
+           "recent"
+          ]
+         ],
+         "quiet"
+        ],
+        [
+         "or",
+         [
+          "xor",
+          "quiet",
+          [
+           "unless",
+           "hot",
+           "pair"
+          ]
+         ],
+         [
+          "and",
+          "near",
+          "repeat"
+         ]
+        ],
+        [
+         "unless",
+         "repeat",
+         [
+          "or",
+          [
+           "xor",
+           "crowd",
+           "crowd"
+          ],
+          [
+           "and",
+           "return",
+           "return"
+          ]
+         ]
+        ],
+        "crowd",
+        [
+         "and",
+         "burst",
+         [
+          "or",
+          [
+           "or",
+           "repeat",
+           "near"
+          ],
+          [
+           "and",
+           "dense",
+           "burst"
+          ]
+         ]
+        ],
+        "dense",
+        "recent",
+        [
+         "unless",
+         "hot",
+         [
+          "and",
+          "near",
+          [
+           "and",
+           "recent",
+           "hot"
+          ]
+         ]
+        ]
+       ],
+       "train": [
+        [
+         -0.8333333333333334,
+         0.004273504273504274,
+         -0.8333333333333334
+        ],
+        [
+         -0.6666666666666666,
+         -0.06837606837606838,
+         -0.7692307692307693
+        ],
+        [
+         -0.25,
+         0.17307692307692307,
+         -0.6153846153846154
+        ],
+        [
+         -1.0,
+         -0.5641025641025641,
+         -1.0
+        ],
+        [
+         -0.8333333333333334,
+         -0.021367521367521368,
+         -0.8333333333333334
+        ],
+        [
+         -1.0,
+         -0.23076923076923078,
+         -1.0
+        ],
+        [
+         -0.23076923076923078,
+         0.45085470085470086,
+         -0.6153846153846154
+        ],
+        [
+         -0.9166666666666666,
+         -0.12606837606837606,
+         -0.9166666666666666
+        ]
+       ],
+       "expr": "recent",
+       "test": {
+        "cache": {
+         "net": -87,
+         "worst": -37,
+         "wins": 4,
+         "losses": 7,
+         "values": [
+          17,
+          -11,
+          4,
+          -34,
+          13,
+          -8,
+          -4,
+          -31,
+          11,
+          -7,
+          0,
+          -37
+         ]
+        },
+        "order": {
+         "net": 2,
+         "worst": -3,
+         "wins": 5,
+         "losses": 4,
+         "values": [
+          -1,
+          1,
+          2,
+          -3,
+          0,
+          1,
+          2,
+          0,
+          -1,
+          0,
+          3,
+          -2
+         ]
+        },
+        "grid": {
+         "net": 37,
+         "worst": 1,
+         "wins": 4,
+         "losses": 0,
+         "values": [
+          1,
+          16,
+          8,
+          12
+         ]
+        }
+       },
+       "metric": [
+        -0.25,
+        0.2777777777777778,
+        -0.5833333333333334
+       ]
+      }
+     }
+    ],
+    "promote": false,
+    "run": "52719394143",
+    "sha": "d1e48f6a25da28e051ffc280fe42bdd8cc10f860",
     "fed": false
    }
   ],
