@@ -1,0 +1,5431 @@
+{
+ "summary": {
+  "universe": 108,
+  "rules": 128,
+  "distinct": 119,
+  "operations": 452,
+  "removed": 139,
+  "reduced": 74,
+  "guessed": 25,
+  "path_change": 14,
+  "path_change_inputs": 27,
+  "count_change": 13,
+  "count_change_inputs": 26,
+  "chain": 12,
+  "random": 6,
+  "both": 5
+ },
+ "rows": [
+  {
+   "block": 0,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      "hot",
+      "quiet"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      "hot",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 33,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "or",
+      [
+       "and",
+       "pair",
+       "hot"
+      ],
+      [
+       "or",
+       "crowd",
+       "near"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "or",
+      "crowd",
+      "near"
+     ]
+    ],
+    "guess": [
+     "or",
+     "near",
+     "crowd"
+    ],
+    "observed": 30,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 0,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "unless",
+       "quiet",
+       "hot"
+      ],
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "unless",
+       "quiet",
+       "hot"
+      ],
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "or",
+     "recent",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "observed": 25,
+    "removed": 0
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 0,
+   "t": 35,
+   "proof": {
+    "original": [
+     "or",
+     "hot",
+     [
+      "unless",
+      [
+       "and",
+       "dense",
+       "repeat"
+      ],
+      [
+       "xor",
+       "near",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "hot",
+     [
+      "unless",
+      [
+       "and",
+       "dense",
+       "repeat"
+      ],
+      [
+       "xor",
+       "near",
+       "pair"
+      ]
+     ]
+    ],
+    "guess": [
+     "or",
+     "hot",
+     [
+      "and",
+      "repeat",
+      "dense"
+     ]
+    ],
+    "observed": 36,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 0,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "xor",
+      [
+       "and",
+       "recent",
+       "pair"
+      ],
+      "return"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "return"
+    ],
+    "guess": null,
+    "observed": 29,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "xor",
+      "hot",
+      [
+       "xor",
+       "repeat",
+       "near"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "xor",
+      "hot",
+      [
+       "xor",
+       "repeat",
+       "near"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 29,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 38,
+   "proof": {
+    "original": [
+     "or",
+     "repeat",
+     [
+      "or",
+      [
+       "unless",
+       "crowd",
+       "quiet"
+      ],
+      [
+       "and",
+       "pair",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     [
+      "unless",
+      "crowd",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 33,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     "hot",
+     [
+      "or",
+      [
+       "xor",
+       "quiet",
+       "crowd"
+      ],
+      [
+       "or",
+       "burst",
+       "crowd"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "hot",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "or",
+     "quiet",
+     "crowd"
+    ],
+    "observed": 20,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 0,
+   "t": 40,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     "crowd"
+    ],
+    "safe": [
+     "or",
+     "return",
+     "crowd"
+    ],
+    "guess": null,
+    "observed": 33,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 28,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "or",
+      [
+       "and",
+       "quiet",
+       "return"
+      ],
+      [
+       "unless",
+       "dense",
+       "burst"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "or",
+      [
+       "and",
+       "quiet",
+       "return"
+      ],
+      [
+       "unless",
+       "dense",
+       "burst"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 47,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     "repeat",
+     "dense"
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 44,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "unless",
+       "burst",
+       "near"
+      ],
+      [
+       "xor",
+       "hot",
+       "recent"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "unless",
+       "burst",
+       "near"
+      ],
+      [
+       "xor",
+       "hot",
+       "recent"
+      ]
+     ]
+    ],
+    "guess": [
+     "xor",
+     "recent",
+     [
+      "or",
+      "repeat",
+      "return"
+     ]
+    ],
+    "observed": 24,
+    "removed": 0
+   },
+   "count_change": 3,
+   "path_change": 3,
+   "tests": {
+    "chain": {
+     "count": 20,
+     "first": {
+      "index": 3,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 9,
+      "alternative": 10
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 0,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "xor",
+       "dense",
+       "return"
+      ],
+      [
+       "or",
+       "burst",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "xor",
+      "dense",
+      "return"
+     ]
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     "dense"
+    ],
+    "safe": [
+     "or",
+     "return",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 25,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 0,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "xor",
+       "near",
+       "return"
+      ],
+      [
+       "or",
+       "recent",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      "quiet",
+      "return"
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "xor",
+      [
+       "and",
+       "hot",
+       "recent"
+      ],
+      "recent"
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "unless",
+      "recent",
+      "hot"
+     ]
+    ],
+    "guess": [
+     "or",
+     "recent",
+     "return"
+    ],
+    "observed": 28,
+    "removed": 1
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 12,
+     "first": {
+      "index": 6,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 10,
+      "alternative": 9
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 1,
+   "t": 33,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "unless",
+      [
+       "or",
+       "dense",
+       "pair"
+      ],
+      "hot"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "unless",
+      "dense",
+      "hot"
+     ]
+    ],
+    "guess": [
+     "or",
+     "recent",
+     "dense"
+    ],
+    "observed": 21,
+    "removed": 1
+   },
+   "count_change": 4,
+   "path_change": 4,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 1,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "unless",
+      "quiet",
+      [
+       "and",
+       "repeat",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 29,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 35,
+   "proof": {
+    "original": [
+     "or",
+     "repeat",
+     "quiet"
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 40,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "xor",
+      [
+       "and",
+       "return",
+       "burst"
+      ],
+      "pair"
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     "pair"
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "xor",
+       "crowd",
+       "dense"
+      ],
+      [
+       "or",
+       "repeat",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "xor",
+       "crowd",
+       "dense"
+      ],
+      [
+       "or",
+       "repeat",
+       "return"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 38,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "and",
+       "return",
+       "crowd"
+      ],
+      [
+       "xor",
+       "repeat",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "and",
+       "return",
+       "crowd"
+      ],
+      [
+       "xor",
+       "repeat",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 23,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "or",
+      [
+       "xor",
+       "pair",
+       "quiet"
+      ],
+      [
+       "unless",
+       "quiet",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "xor",
+      "pair",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 40,
+   "proof": {
+    "original": [
+     "or",
+     "repeat",
+     "dense"
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     "burst"
+    ],
+    "safe": [
+     "or",
+     "return",
+     "burst"
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     "return"
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "return"
+    ],
+    "guess": null,
+    "observed": 23,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "unless",
+      "quiet",
+      [
+       "unless",
+       "recent",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "unless",
+      "quiet",
+      [
+       "unless",
+       "recent",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": [
+     "or",
+     "return",
+     [
+      "unless",
+      "quiet",
+      "recent"
+     ]
+    ],
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 1,
+     "first": {
+      "index": 30,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       3,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 7,
+      "alternative": 8
+     }
+    },
+    "random": {
+     "count": 1,
+     "first": {
+      "index": 9,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       2,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 6,
+      "alternative": 7
+     }
+    }
+   }
+  },
+  {
+   "block": 1,
+   "t": 44,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "or",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "or",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "or",
+     "dense",
+     "crowd"
+    ],
+    "observed": 26,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 5,
+     "first": {
+      "index": 9,
+      "items": [
+       3,
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 5,
+      "alternative": 6
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 1,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     "repeat",
+     [
+      "or",
+      [
+       "or",
+       "return",
+       "hot"
+      ],
+      "return"
+     ]
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     [
+      "or",
+      "return",
+      "hot"
+     ]
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 1,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "xor",
+      [
+       "and",
+       "recent",
+       "quiet"
+      ],
+      "dense"
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "xor",
+      [
+       "and",
+       "recent",
+       "quiet"
+      ],
+      "dense"
+     ]
+    ],
+    "guess": [
+     "or",
+     "dense",
+     [
+      "and",
+      "recent",
+      "quiet"
+     ]
+    ],
+    "observed": 40,
+    "removed": 0
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 5,
+     "first": {
+      "index": 9,
+      "items": [
+       3,
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 5,
+      "alternative": 6
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 1,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "or",
+       "pair",
+       "dense"
+      ],
+      [
+       "or",
+       "crowd",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      [
+       "or",
+       "pair",
+       "dense"
+      ],
+      [
+       "or",
+       "crowd",
+       "return"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 20,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "xor",
+      [
+       "or",
+       "burst",
+       "quiet"
+      ],
+      [
+       "or",
+       "repeat",
+       "hot"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "xor",
+       "hot",
+       "pair"
+      ],
+      "quiet"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "xor",
+      [
+       "or",
+       "burst",
+       "quiet"
+      ],
+      [
+       "or",
+       "repeat",
+       "hot"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "xor",
+       "hot",
+       "pair"
+      ],
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 33,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "or",
+      [
+       "or",
+       "quiet",
+       "burst"
+      ],
+      "hot"
+     ],
+     "recent"
+    ],
+    "safe": [
+     "xor",
+     [
+      "or",
+      "hot",
+      "quiet"
+     ],
+     "recent"
+    ],
+    "guess": [
+     "xor",
+     "recent",
+     "quiet"
+    ],
+    "observed": 21,
+    "removed": 1
+   },
+   "count_change": 5,
+   "path_change": 5,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 2,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      [
+       "or",
+       "quiet",
+       "hot"
+      ],
+      [
+       "unless",
+       "repeat",
+       "return"
+      ]
+     ],
+     [
+      "xor",
+      "pair",
+      [
+       "xor",
+       "dense",
+       "burst"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      [
+       "or",
+       "quiet",
+       "hot"
+      ],
+      "repeat"
+     ],
+     [
+      "xor",
+      "pair",
+      [
+       "xor",
+       "dense",
+       "burst"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 38,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 35,
+   "proof": {
+    "original": [
+     "xor",
+     "repeat",
+     [
+      "or",
+      [
+       "unless",
+       "pair",
+       "hot"
+      ],
+      [
+       "xor",
+       "crowd",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     "repeat",
+     [
+      "or",
+      [
+       "unless",
+       "pair",
+       "hot"
+      ],
+      [
+       "xor",
+       "crowd",
+       "quiet"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 40,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "xor",
+      [
+       "unless",
+       "crowd",
+       "return"
+      ],
+      "crowd"
+     ],
+     [
+      "or",
+      [
+       "xor",
+       "quiet",
+       "return"
+      ],
+      "near"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "return",
+      "crowd"
+     ],
+     [
+      "or",
+      [
+       "xor",
+       "quiet",
+       "return"
+      ],
+      "near"
+     ]
+    ],
+    "guess": null,
+    "observed": 27,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 37,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "and",
+      [
+       "xor",
+       "repeat",
+       "crowd"
+      ],
+      "burst"
+     ],
+     [
+      "xor",
+      [
+       "or",
+       "return",
+       "crowd"
+      ],
+      [
+       "or",
+       "pair",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "unless",
+      "burst",
+      "crowd"
+     ],
+     [
+      "xor",
+      [
+       "or",
+       "return",
+       "crowd"
+      ],
+      [
+       "or",
+       "pair",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 38,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "xor",
+      "hot",
+      "dense"
+     ],
+     [
+      "xor",
+      [
+       "or",
+       "crowd",
+       "recent"
+      ],
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "xor",
+      "hot",
+      "dense"
+     ],
+     [
+      "unless",
+      "recent",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 37,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 39,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "and",
+      "quiet",
+      [
+       "xor",
+       "return",
+       "recent"
+      ]
+     ],
+     [
+      "and",
+      [
+       "xor",
+       "recent",
+       "hot"
+      ],
+      [
+       "or",
+       "near",
+       "burst"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "and",
+      "quiet",
+      [
+       "xor",
+       "return",
+       "recent"
+      ]
+     ],
+     [
+      "unless",
+      "near",
+      "hot"
+     ]
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 40,
+   "proof": {
+    "original": [
+     "xor",
+     "recent",
+     "quiet"
+    ],
+    "safe": [
+     "xor",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 44,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "xor",
+      [
+       "or",
+       "dense",
+       "dense"
+      ],
+      [
+       "xor",
+       "hot",
+       "recent"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "unless",
+       "repeat",
+       "near"
+      ],
+      [
+       "and",
+       "pair",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "xor",
+      "dense",
+      [
+       "xor",
+       "hot",
+       "recent"
+      ]
+     ],
+     [
+      "unless",
+      "repeat",
+      "near"
+     ]
+    ],
+    "guess": [
+     "xor",
+     "recent",
+     [
+      "xor",
+      "dense",
+      "hot"
+     ]
+    ],
+    "observed": 27,
+    "removed": 3
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 12,
+     "first": {
+      "index": 6,
+      "items": [
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 5,
+      "alternative": 6
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 2,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "or",
+      [
+       "or",
+       "repeat",
+       "quiet"
+      ],
+      [
+       "or",
+       "repeat",
+       "near"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "or",
+       "near",
+       "crowd"
+      ],
+      [
+       "and",
+       "burst",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "or",
+      "repeat",
+      [
+       "or",
+       "near",
+       "quiet"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "or",
+       "near",
+       "crowd"
+      ],
+      [
+       "and",
+       "burst",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": [
+     "or",
+     "near",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "observed": 22,
+    "removed": 1
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 2,
+   "t": 43,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "or",
+      [
+       "or",
+       "dense",
+       "hot"
+      ],
+      [
+       "and",
+       "crowd",
+       "recent"
+      ]
+     ],
+     [
+      "and",
+      "return",
+      [
+       "or",
+       "pair",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "or",
+      "dense",
+      "hot"
+     ],
+     [
+      "and",
+      "crowd",
+      "recent"
+     ]
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 44,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "or",
+      [
+       "or",
+       "pair",
+       "near"
+      ],
+      [
+       "xor",
+       "pair",
+       "dense"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "unless",
+       "recent",
+       "return"
+      ],
+      [
+       "or",
+       "repeat",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "or",
+      "dense",
+      "near"
+     ],
+     [
+      "unless",
+      "recent",
+      [
+       "or",
+       "repeat",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 45,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "xor",
+      [
+       "xor",
+       "pair",
+       "hot"
+      ],
+      "near"
+     ],
+     [
+      "unless",
+      [
+       "xor",
+       "near",
+       "quiet"
+      ],
+      [
+       "unless",
+       "quiet",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     "pair",
+     [
+      "xor",
+      "hot",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 4
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     "pair",
+     [
+      "xor",
+      [
+       "xor",
+       "quiet",
+       "burst"
+      ],
+      [
+       "unless",
+       "crowd",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "pair",
+     [
+      "xor",
+      [
+       "xor",
+       "quiet",
+       "burst"
+      ],
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 33,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 2,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "unless",
+      [
+       "and",
+       "quiet",
+       "dense"
+      ],
+      [
+       "or",
+       "return",
+       "recent"
+      ]
+     ],
+     [
+      "and",
+      [
+       "xor",
+       "crowd",
+       "quiet"
+      ],
+      "dense"
+     ]
+    ],
+    "safe": [
+     "and",
+     "dense",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 5
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "unless",
+      [
+       "xor",
+       "quiet",
+       "crowd"
+      ],
+      [
+       "xor",
+       "repeat",
+       "burst"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "xor",
+       "return",
+       "crowd"
+      ],
+      [
+       "or",
+       "quiet",
+       "hot"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "unless",
+      [
+       "xor",
+       "quiet",
+       "crowd"
+      ],
+      [
+       "xor",
+       "repeat",
+       "burst"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "xor",
+       "return",
+       "crowd"
+      ],
+      [
+       "or",
+       "quiet",
+       "hot"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 38,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 33,
+   "proof": {
+    "original": [
+     "unless",
+     "repeat",
+     [
+      "xor",
+      [
+       "and",
+       "near",
+       "recent"
+      ],
+      [
+       "xor",
+       "pair",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     "repeat",
+     [
+      "xor",
+      "near",
+      "pair"
+     ]
+    ],
+    "guess": null,
+    "observed": 41,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 34,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "xor",
+      [
+       "or",
+       "repeat",
+       "dense"
+      ],
+      [
+       "unless",
+       "crowd",
+       "repeat"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "xor",
+       "near",
+       "recent"
+      ],
+      [
+       "or",
+       "near",
+       "crowd"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "or",
+      "repeat",
+      [
+       "or",
+       "dense",
+       "crowd"
+      ]
+     ],
+     [
+      "unless",
+      "recent",
+      [
+       "or",
+       "near",
+       "crowd"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 35,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "xor",
+      "near",
+      [
+       "unless",
+       "pair",
+       "crowd"
+      ]
+     ],
+     [
+      "and",
+      [
+       "or",
+       "repeat",
+       "dense"
+      ],
+      [
+       "and",
+       "burst",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     "near",
+     [
+      "unless",
+      "pair",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 45,
+    "removed": 4
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "xor",
+      [
+       "unless",
+       "repeat",
+       "return"
+      ],
+      [
+       "unless",
+       "crowd",
+       "repeat"
+      ]
+     ],
+     [
+      "or",
+      [
+       "and",
+       "crowd",
+       "pair"
+      ],
+      "dense"
+     ]
+    ],
+    "safe": [
+     "or",
+     "repeat",
+     [
+      "or",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "or",
+     "dense",
+     "crowd"
+    ],
+    "observed": 24,
+    "removed": 4
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 6,
+     "first": {
+      "index": 9,
+      "items": [
+       3,
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 5,
+      "alternative": 6
+     }
+    },
+    "random": {
+     "count": 1,
+     "first": {
+      "index": 15,
+      "items": [
+       1,
+       2,
+       0,
+       3,
+       1,
+       1,
+       2
+      ],
+      "capacity": 3,
+      "original": 7,
+      "alternative": 6
+     }
+    }
+   }
+  },
+  {
+   "block": 3,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "or",
+      "quiet",
+      [
+       "or",
+       "pair",
+       "return"
+      ]
+     ],
+     "crowd"
+    ],
+    "safe": [
+     "or",
+     [
+      "or",
+      "quiet",
+      [
+       "or",
+       "pair",
+       "return"
+      ]
+     ],
+     "crowd"
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 38,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "xor",
+      [
+       "or",
+       "recent",
+       "near"
+      ],
+      [
+       "and",
+       "quiet",
+       "return"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "unless",
+       "quiet",
+       "dense"
+      ],
+      [
+       "unless",
+       "crowd",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     [
+      "xor",
+      "recent",
+      [
+       "and",
+       "quiet",
+       "return"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "unless",
+       "quiet",
+       "dense"
+      ],
+      [
+       "unless",
+       "crowd",
+       "pair"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "xor",
+      [
+       "or",
+       "return",
+       "quiet"
+      ],
+      [
+       "and",
+       "recent",
+       "repeat"
+      ]
+     ],
+     "recent"
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      "quiet",
+      "return"
+     ]
+    ],
+    "guess": null,
+    "observed": 22,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 40,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "unless",
+      [
+       "xor",
+       "dense",
+       "return"
+      ],
+      [
+       "and",
+       "return",
+       "crowd"
+      ]
+     ],
+     "return"
+    ],
+    "safe": [
+     "unless",
+     "dense",
+     "return"
+    ],
+    "guess": null,
+    "observed": 38,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 41,
+   "proof": {
+    "original": [
+     "xor",
+     [
+      "or",
+      [
+       "and",
+       "dense",
+       "near"
+      ],
+      [
+       "or",
+       "hot",
+       "recent"
+      ]
+     ],
+     [
+      "and",
+      [
+       "or",
+       "repeat",
+       "quiet"
+      ],
+      [
+       "or",
+       "pair",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "or",
+      "hot",
+      "recent"
+     ],
+     [
+      "and",
+      [
+       "or",
+       "repeat",
+       "quiet"
+      ],
+      [
+       "or",
+       "pair",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 42,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "xor",
+      "repeat",
+      [
+       "xor",
+       "return",
+       "return"
+      ]
+     ],
+     [
+      "unless",
+      [
+       "xor",
+       "quiet",
+       "recent"
+      ],
+      "near"
+     ]
+    ],
+    "safe": [
+     "and",
+     "repeat",
+     [
+      "or",
+      "near",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 38,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "unless",
+      [
+       "xor",
+       "near",
+       "quiet"
+      ],
+      [
+       "unless",
+       "pair",
+       "near"
+      ]
+     ],
+     "quiet"
+    ],
+    "safe": [
+     "or",
+     "near",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 36,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 44,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "xor",
+      [
+       "xor",
+       "quiet",
+       "return"
+      ],
+      [
+       "xor",
+       "near",
+       "return"
+      ]
+     ],
+     [
+      "and",
+      [
+       "xor",
+       "quiet",
+       "recent"
+      ],
+      [
+       "and",
+       "hot",
+       "hot"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     [
+      "xor",
+      "near",
+      "quiet"
+     ],
+     [
+      "and",
+      [
+       "xor",
+       "quiet",
+       "recent"
+      ],
+      "hot"
+     ]
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     "quiet",
+     "recent"
+    ],
+    "safe": [
+     "or",
+     "quiet",
+     "recent"
+    ],
+    "guess": null,
+    "observed": 20,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "or",
+      "near",
+      [
+       "xor",
+       "repeat",
+       "crowd"
+      ]
+     ],
+     [
+      "xor",
+      [
+       "xor",
+       "pair",
+       "hot"
+      ],
+      [
+       "xor",
+       "hot",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "or",
+      "near",
+      [
+       "xor",
+       "repeat",
+       "crowd"
+      ]
+     ],
+     [
+      "xor",
+      "dense",
+      "pair"
+     ]
+    ],
+    "guess": null,
+    "observed": 37,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 3,
+   "t": 47,
+   "proof": {
+    "original": [
+     "unless",
+     [
+      "unless",
+      [
+       "or",
+       "quiet",
+       "hot"
+      ],
+      [
+       "xor",
+       "hot",
+       "burst"
+      ]
+     ],
+     [
+      "and",
+      "hot",
+      [
+       "and",
+       "burst",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     "quiet",
+     "hot"
+    ],
+    "guess": null,
+    "observed": 40,
+    "removed": 5
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 32,
+   "proof": {
+    "original": [
+     "and",
+     "repeat",
+     [
+      "or",
+      "dense",
+      [
+       "unless",
+       "pair",
+       "burst"
+      ]
+     ]
+    ],
+    "safe": [
+     "and",
+     "repeat",
+     [
+      "or",
+      "dense",
+      [
+       "unless",
+       "pair",
+       "burst"
+      ]
+     ]
+    ],
+    "guess": [
+     "and",
+     "repeat",
+     [
+      "or",
+      "dense",
+      "pair"
+     ]
+    ],
+    "observed": 39,
+    "removed": 0
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 4,
+   "t": 33,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "or",
+      [
+       "unless",
+       "hot",
+       "near"
+      ],
+      "quiet"
+     ]
+    ],
+    "safe": [
+     "and",
+     "recent",
+     [
+      "or",
+      [
+       "unless",
+       "hot",
+       "near"
+      ],
+      "quiet"
+     ]
+    ],
+    "guess": [
+     "and",
+     "recent",
+     [
+      "or",
+      "hot",
+      "quiet"
+     ]
+    ],
+    "observed": 39,
+    "removed": 0
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 4,
+   "t": 34,
+   "proof": {
+    "original": [
+     "and",
+     "return",
+     "crowd"
+    ],
+    "safe": [
+     "and",
+     "return",
+     "crowd"
+    ],
+    "guess": null,
+    "observed": 44,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 35,
+   "proof": {
+    "original": [
+     "and",
+     "return",
+     "hot"
+    ],
+    "safe": [
+     "and",
+     "return",
+     "hot"
+    ],
+    "guess": null,
+    "observed": 44,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 36,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "xor",
+      [
+       "and",
+       "burst",
+       "repeat"
+      ],
+      [
+       "or",
+       "repeat",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     "burst",
+     "repeat"
+    ],
+    "guess": "repeat",
+    "observed": 36,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 4,
+   "t": 37,
+   "proof": {
+    "original": [
+     "and",
+     "repeat",
+     [
+      "unless",
+      "quiet",
+      [
+       "xor",
+       "return",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "and",
+     "repeat",
+     [
+      "unless",
+      "quiet",
+      "pair"
+     ]
+    ],
+    "guess": null,
+    "observed": 58,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 38,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "xor",
+      [
+       "unless",
+       "near",
+       "quiet"
+      ],
+      [
+       "xor",
+       "recent",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     [
+      "unless",
+      "near",
+      "quiet"
+     ],
+     [
+      "xor",
+      "recent",
+      "pair"
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 39,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "xor",
+      [
+       "unless",
+       "hot",
+       "dense"
+      ],
+      [
+       "or",
+       "dense",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "and",
+     "recent",
+     [
+      "or",
+      "dense",
+      [
+       "xor",
+       "hot",
+       "quiet"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 40,
+   "proof": {
+    "original": [
+     "and",
+     "return",
+     [
+      "xor",
+      "quiet",
+      "near"
+     ]
+    ],
+    "safe": [
+     "and",
+     "quiet",
+     "return"
+    ],
+    "guess": null,
+    "observed": 41,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 41,
+   "proof": {
+    "original": [
+     "and",
+     "repeat",
+     [
+      "xor",
+      [
+       "or",
+       "return",
+       "return"
+      ],
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ]
+     ]
+    ],
+    "safe": [
+     "and",
+     "repeat",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 42,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "and",
+      [
+       "unless",
+       "recent",
+       "dense"
+      ],
+      [
+       "xor",
+       "repeat",
+       "recent"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     "recent",
+     [
+      "or",
+      "repeat",
+      "dense"
+     ]
+    ],
+    "guess": [
+     "unless",
+     "recent",
+     "dense"
+    ],
+    "observed": 29,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 14,
+     "first": {
+      "index": 3,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 10,
+      "alternative": 9
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 4,
+   "t": 43,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "unless",
+      [
+       "xor",
+       "repeat",
+       "burst"
+      ],
+      [
+       "unless",
+       "hot",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "unless",
+     [
+      "xor",
+      "repeat",
+      "burst"
+     ],
+     [
+      "unless",
+      "hot",
+      "dense"
+     ]
+    ],
+    "guess": [
+     "unless",
+     "repeat",
+     [
+      "unless",
+      "hot",
+      "dense"
+     ]
+    ],
+    "observed": 46,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 4,
+   "t": 44,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "or",
+      [
+       "unless",
+       "crowd",
+       "near"
+      ],
+      [
+       "unless",
+       "return",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "and",
+     "recent",
+     [
+      "unless",
+      "crowd",
+      "near"
+     ]
+    ],
+    "guess": null,
+    "observed": 43,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 45,
+   "proof": {
+    "original": [
+     "and",
+     "return",
+     "quiet"
+    ],
+    "safe": [
+     "and",
+     "return",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 53,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 46,
+   "proof": {
+    "original": [
+     "and",
+     "recent",
+     [
+      "xor",
+      [
+       "xor",
+       "burst",
+       "return"
+      ],
+      [
+       "or",
+       "pair",
+       "near"
+      ]
+     ]
+    ],
+    "safe": [
+     "xor",
+     "near",
+     "burst"
+    ],
+    "guess": null,
+    "observed": 47,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 4,
+   "t": 47,
+   "proof": {
+    "original": [
+     "and",
+     "hot",
+     [
+      "xor",
+      [
+       "unless",
+       "quiet",
+       "near"
+      ],
+      "near"
+     ]
+    ],
+    "safe": [
+     "and",
+     "hot",
+     [
+      "or",
+      "near",
+      "quiet"
+     ]
+    ],
+    "guess": null,
+    "observed": 42,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 33,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "burst"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "burst"
+     ],
+     "dense"
+    ],
+    "guess": [
+     "or",
+     "dense",
+     "burst"
+    ],
+    "observed": 47,
+    "removed": 1
+   },
+   "count_change": 4,
+   "path_change": 4,
+   "tests": {
+    "chain": {
+     "count": 6,
+     "first": {
+      "index": 9,
+      "items": [
+       3,
+       3,
+       3,
+       3,
+       0,
+       1,
+       2,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 6,
+      "alternative": 5
+     }
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 5,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "unless",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "unless",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 34,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 35,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "repeat",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "repeat",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "burst"
+     ],
+     [
+      "unless",
+      "repeat",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "unless",
+     "repeat",
+     [
+      "unless",
+      "crowd",
+      "burst"
+     ]
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "or",
+     "pair",
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 19,
+     "first": {
+      "index": 3,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       0
+      ],
+      "capacity": 3,
+      "original": 5,
+      "alternative": 6
+     }
+    },
+    "random": {
+     "count": 2,
+     "first": {
+      "index": 9,
+      "items": [
+       3,
+       0,
+       2,
+       1,
+       1,
+       1
+      ],
+      "capacity": 3,
+      "original": 6,
+      "alternative": 5
+     }
+    }
+   }
+  },
+  {
+   "block": 5,
+   "t": 38,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "repeat",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "repeat",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 33,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 40,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "return",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "return",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 23,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "burst"
+     ],
+     [
+      "unless",
+      "pair",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "burst"
+     ],
+     [
+      "unless",
+      "pair",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "unless",
+     "near",
+     [
+      "unless",
+      "crowd",
+      "burst"
+     ]
+    ],
+    "observed": 36,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 1,
+     "first": {
+      "index": 13,
+      "items": [
+       2,
+       0,
+       3,
+       4,
+       1,
+       4,
+       1,
+       1
+      ],
+      "capacity": 4,
+      "original": 7,
+      "alternative": 6
+     }
+    }
+   }
+  },
+  {
+   "block": 5,
+   "t": 44,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "hot"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "hot"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 39,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "near",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "and",
+     "recent",
+     [
+      "or",
+      "near",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "crowd"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     "crowd",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 22,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 5,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "crowd",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "and",
+     "crowd",
+     "recent"
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     "hot",
+     [
+      "xor",
+      [
+       "xor",
+       "hot",
+       "dense"
+      ],
+      [
+       "or",
+       "burst",
+       "near"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "hot",
+     [
+      "xor",
+      "dense",
+      "near"
+     ]
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 33,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "or",
+      "quiet",
+      [
+       "unless",
+       "return",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "and",
+      [
+       "or",
+       "dense",
+       "quiet"
+      ],
+      [
+       "or",
+       "repeat",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 28,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 35,
+   "proof": {
+    "original": [
+     "or",
+     "hot",
+     [
+      "or",
+      "quiet",
+      [
+       "and",
+       "crowd",
+       "near"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "hot",
+     [
+      "or",
+      "quiet",
+      [
+       "and",
+       "crowd",
+       "near"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 36,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "or",
+       "quiet",
+       "burst"
+      ],
+      [
+       "xor",
+       "repeat",
+       "pair"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "or",
+       "quiet",
+       "burst"
+      ],
+      [
+       "xor",
+       "repeat",
+       "pair"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "or",
+      "crowd",
+      [
+       "xor",
+       "repeat",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 32,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 38,
+   "proof": {
+    "original": [
+     "or",
+     "hot",
+     [
+      "or",
+      [
+       "or",
+       "crowd",
+       "dense"
+      ],
+      [
+       "unless",
+       "repeat",
+       "quiet"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "hot",
+     [
+      "or",
+      [
+       "or",
+       "crowd",
+       "dense"
+      ],
+      [
+       "unless",
+       "repeat",
+       "quiet"
+      ]
+     ]
+    ],
+    "guess": [
+     "or",
+     "dense",
+     [
+      "or",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "observed": 41,
+    "removed": 0
+   },
+   "count_change": 1,
+   "path_change": 1,
+   "tests": {
+    "chain": {
+     "count": 1,
+     "first": {
+      "index": 16,
+      "items": [
+       1,
+       2,
+       3,
+       4,
+       4,
+       3,
+       2,
+       1,
+       0,
+       4,
+       4
+      ],
+      "capacity": 4,
+      "original": 6,
+      "alternative": 7
+     }
+    },
+    "random": {
+     "count": 1,
+     "first": {
+      "index": 20,
+      "items": [
+       3,
+       3,
+       2,
+       1,
+       0,
+       4,
+       5,
+       3,
+       2
+      ],
+      "capacity": 5,
+      "original": 8,
+      "alternative": 7
+     }
+    }
+   }
+  },
+  {
+   "block": 6,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "or",
+      "dense",
+      [
+       "or",
+       "repeat",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "dense",
+     [
+      "or",
+      "repeat",
+      "return"
+     ]
+    ],
+    "guess": null,
+    "observed": 46,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 40,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "or",
+      [
+       "unless",
+       "pair",
+       "recent"
+      ],
+      [
+       "or",
+       "quiet",
+       "return"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "quiet",
+     "return"
+    ],
+    "guess": null,
+    "observed": 27,
+    "removed": 3
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     "dense"
+    ],
+    "safe": [
+     "or",
+     "return",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 30,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     "burst",
+     [
+      "xor",
+      [
+       "or",
+       "crowd",
+       "hot"
+      ],
+      [
+       "or",
+       "recent",
+       "dense"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "burst",
+     [
+      "xor",
+      [
+       "or",
+       "crowd",
+       "hot"
+      ],
+      [
+       "or",
+       "recent",
+       "dense"
+      ]
+     ]
+    ],
+    "guess": null,
+    "observed": 43,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     "dense"
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "dense"
+    ],
+    "guess": null,
+    "observed": 20,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 44,
+   "proof": {
+    "original": [
+     "or",
+     "return",
+     [
+      "xor",
+      [
+       "and",
+       "quiet",
+       "burst"
+      ],
+      [
+       "or",
+       "burst",
+       "repeat"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "return",
+     [
+      "xor",
+      [
+       "and",
+       "quiet",
+       "burst"
+      ],
+      "repeat"
+     ]
+    ],
+    "guess": [
+     "or",
+     "repeat",
+     "return"
+    ],
+    "observed": 30,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0,
+   "tests": {
+    "chain": {
+     "count": 0,
+     "first": null
+    },
+    "random": {
+     "count": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "block": 6,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "unless",
+      [
+       "unless",
+       "dense",
+       "return"
+      ],
+      "hot"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     [
+      "unless",
+      "dense",
+      "return"
+     ]
+    ],
+    "guess": null,
+    "observed": 24,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 22,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 6,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     "recent",
+     [
+      "xor",
+      "repeat",
+      [
+       "xor",
+       "quiet",
+       "recent"
+      ]
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "quiet"
+    ],
+    "guess": null,
+    "observed": 26,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 32,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "burst",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "and",
+     "recent",
+     [
+      "or",
+      "burst",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 31,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 33,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 61,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 34,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 54,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 35,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 20,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 36,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "guess": [
+     "and",
+     "pair",
+     [
+      "or",
+      "hot",
+      "crowd"
+     ]
+    ],
+    "observed": 39,
+    "removed": 0
+   },
+   "count_change": 2,
+   "path_change": 2,
+   "tests": {
+    "chain": {
+     "count": 8,
+     "first": {
+      "index": 6,
+      "items": [
+       0,
+       1,
+       2,
+       3,
+       3,
+       3,
+       0,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "original": 7,
+      "alternative": 8
+     }
+    },
+    "random": {
+     "count": 1,
+     "first": {
+      "index": 7,
+      "items": [
+       0,
+       1,
+       4,
+       3,
+       2,
+       2,
+       2,
+       3,
+       2,
+       0
+      ],
+      "capacity": 4,
+      "original": 9,
+      "alternative": 8
+     }
+    }
+   }
+  },
+  {
+   "block": 7,
+   "t": 37,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 38,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "crowd",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "and",
+     "crowd",
+     "near"
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 39,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "crowd"
+     ],
+     [
+      "unless",
+      "near",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     "near",
+     "crowd"
+    ],
+    "guess": null,
+    "observed": 35,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 40,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 34,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 41,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "crowd"
+     ],
+     [
+      "unless",
+      "recent",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     "recent",
+     "crowd"
+    ],
+    "guess": null,
+    "observed": 28,
+    "removed": 2
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 42,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "hot"
+     ],
+     [
+      "unless",
+      "return",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "hot"
+     ],
+     [
+      "unless",
+      "return",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 39,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 43,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "recent"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 24,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 44,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "near"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 45,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     [
+      "unless",
+      "dense",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "pair"
+     ],
+     "dense"
+    ],
+    "guess": null,
+    "observed": 52,
+    "removed": 1
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 46,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "return"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 29,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  },
+  {
+   "block": 7,
+   "t": 47,
+   "proof": {
+    "original": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "safe": [
+     "or",
+     [
+      "and",
+      "crowd",
+      "repeat"
+     ],
+     [
+      "unless",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    "guess": null,
+    "observed": 48,
+    "removed": 0
+   },
+   "count_change": 0,
+   "path_change": 0
+  }
+ ]
+}
