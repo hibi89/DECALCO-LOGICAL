@@ -45,6 +45,7 @@ jobs:
           python -B research/queue/check_forge.py
           python -B research/queue/check_invent.py
           python -B research/queue/check_sequence.py
+          python -B research/queue/check_codec.py
           timeout 600 python -B research/queue/run.py ledger "$MODE"
           if test -f report/STATUS.md; then
             python -B research/queue/check_relation.py --export trial/grid_rule.py --html trial/grid.html

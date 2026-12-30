@@ -177,6 +177,9 @@ def status(state):
     if 'tables' in state:
         import tables
         rows[5:5] = tables.summary(state['tables'])
+    if 'codec' in state:
+        import codec_lab
+        rows[5:5] = codec_lab.summary(state['codec'])
     return '\n'.join(rows)+'\n'
 
 
@@ -222,6 +225,8 @@ def main(ledger,mode):
             mine.tick(state)
             import tables
             tables.tick(state)
+            import codec_lab
+            codec_lab.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -233,6 +238,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'codec' in state:
+            import codec_lab
+            codec_lab.release(state['codec'],release)
         if 'mine' in state:
             import mine
             mine.release(state['mine'],release)

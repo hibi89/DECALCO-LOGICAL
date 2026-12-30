@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[073 · 수식으로 CSV를 압축하고 복원하기](experiments/073/)
+
 [072 · 격자 식 재발견과 보류 조건](experiments/072/)
 
 [071 · 숫자 열 자동 탐색과 정수열 압축](experiments/071/) · [독립 파이썬 도구](research/queue/sequence.py)
