@@ -4,7 +4,7 @@ import json
 import random
 from pathlib import Path
 
-VERSION = 1
+VERSION = 2
 FIXED = None  # replaced on export
 ATOMS = ('recent','repeat','dense','near','pair','hot','quiet','return','burst','crowd')
 OPS = ('and','or','xor','unless')
@@ -252,6 +252,75 @@ def shrink(case,expr):
     return dict(case,items=current)
 
 
+def intervention(seq,capacity,expr,budget=200000):
+    """Admit one bypassed request. Future signals use the unchanged request history."""
+    cache=[]
+    skipped=[]
+    misses=[]
+    admissions=[]
+    for i,x in enumerate(seq):
+        hit=x in cache
+        admit=truth(expr,signals(seq[max(0,i-4*capacity):i],x,capacity))
+        admissions.append(admit)
+        if hit: cache.remove(x)
+        else:
+            misses.append(i)
+            if len(cache)==capacity:
+                if not admit:
+                    skipped.append(i)
+                    continue
+                cache.pop(0)
+        cache.append(x)
+    missed=set(misses)
+    best=None
+    checked=0
+    # Bound the total number of simulated requests for long sequences.
+    count=min(len(skipped),max(1,budget//len(seq)))
+    for j in range(count):
+        index=skipped[j*(len(skipped)-1)//max(1,count-1)]
+        cache=[]
+        first=None
+        reads=0
+        for i,x in enumerate(seq):
+            hit=x in cache
+            if (not hit)!=(i in missed) and first is None: first=i
+            if hit: cache.remove(x)
+            else:
+                reads+=1
+                if len(cache)==capacity:
+                    if i!=index and not admissions[i]: continue
+                    cache.pop(0)
+            cache.append(x)
+        checked+=1
+        gain=len(misses)-reads
+        if best is None or gain>best['gain']:
+            best=dict(index=index,first_effect=first,gain=gain,reads=reads)
+    return dict(checked=checked,available=len(skipped),best=best,reads=len(misses))
+
+
+def loss_case(case,expr,result):
+    # A fixed setup fee alone survives every deletion, even when all decisions are correct.
+    if result['saving']+case['fee']>=0: return case
+    return shrink(dict(case,fee=0),expr)
+
+
+def evidence(case,expr):
+    problem=prepare(case)
+    result=compare(problem,expr,True)
+    proof=dict(version=VERSION,program=expr,case=case,result=result)
+    if result['saving']>=0: return proof
+    gross=result['saving']+case['fee']
+    proof['counterexample']=loss_case(case,expr,result)
+    detail=dict(gross=gross,fee=case['fee'],reason='fee' if gross>=0 else 'rule')
+    if gross<0 and case['domain'] in ('grid','cache'):
+        seq=problem[5] if result.get('route')=='blank' else problem[1]
+        test=intervention(seq,case['capacity'],expr)
+        if test['reads']!=result['trial']: raise ValueError('intervention replay mismatch')
+        detail['admit_once']=test
+    proof['diagnosis']=detail
+    return proof
+
+
 def export(expr,path):
     if not valid(expr): raise ValueError('invalid program')
     source = Path(__file__).read_text(encoding='utf8')
@@ -264,10 +333,14 @@ def replay(payload):
     if isinstance(payload,dict) and payload.get('v')==1 and payload.get('mode')=='lab':
         if FIXED is not None: raise ValueError('old lab records require forge.py')
         return legacy_lab(payload)
-    if payload.get('version')!=VERSION or not valid(payload['program']):
+    if payload.get('version') not in (1,VERSION) or not valid(payload['program']):
         raise ValueError('version or program')
     if FIXED is not None and payload['program']!=FIXED:
         raise ValueError('different tool')
+    if payload['version']==VERSION:
+        expected=evidence(payload['case'],payload['program'])
+        if expected!=payload: raise ValueError('record or diagnosis mismatch')
+        return expected['result']
     result = compare(prepare(payload['case']),payload['program'],True)
     if result!=payload['result']:
         raise ValueError('replay mismatch')
@@ -343,16 +416,14 @@ def main():
         expr = max(pool,key=lambda e:(sum(compare(p,e) for p in train),-len(str(e))))
     else:
         case = payload
-    result = compare(prepare(case),expr,True)
-    record = dict(version=VERSION,program=expr,case=case,result=result)
-    if result['saving']<0:
-        record['counterexample'] = shrink(case,expr)
+    record=evidence(case,expr)
+    result=record['result']
     if args.record:
         args.record.write_text(json.dumps(record,ensure_ascii=False),encoding='utf8')
     if args.export:
         if result['chosen']!='rule': raise ValueError('holdout failed; no export')
         export(expr,args.export)
-    print(json.dumps(dict(program=expr,result=result),ensure_ascii=False))
+    print(json.dumps(dict(program=expr,result=result,diagnosis=record.get('diagnosis')),ensure_ascii=False))
 
 
 if __name__=='__main__':

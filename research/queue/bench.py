@@ -29,9 +29,10 @@ def prepare_policy(source,trial,seed,previous=None):
     if previous:
         old=previous['evidence']
         if old['result']['saving']>=0: raise ValueError('손해가 난 기록을 선택하세요.')
-        if any(dict(old[key],fee=trial['fee'])==trial for key in ('case','counterexample')):
+        witness=forge.loss_case(old['case'],old['program'],old['result'])
+        if any(dict(item,fee=trial['fee'])==trial for item in (old['case'],witness,old['counterexample'])):
             raise ValueError('이전 실패와 다른 평가 사례를 넣으세요.')
-        rechecks=[forge.prepare(old[k]) for k in ('case','counterexample')]
+        rechecks=[forge.prepare(old['case']),forge.prepare(witness)]
     parents=['recent','near','hot','quiet','repeat','dense']
     if previous: parents.append(previous['evidence']['program'])
     methods={}
@@ -57,9 +58,8 @@ def policy(domain,payload,fee,seed,previous=None):
         raise ValueError('학습과 평가에 같은 사례를 쓸 수 없습니다.')
     winner,methods=prepare_policy(source,trial,seed,previous)
     expr=winner['expr']
-    result=forge.compare(forge.prepare(trial),expr,True)
-    proof=dict(version=1,case=trial,program=expr,result=result)
-    if result['saving']<0: proof['counterexample']=forge.shrink(trial,expr)
+    proof=forge.evidence(trial,expr)
+    result=proof['result']
     if forge.replay(proof)!=result: raise ValueError('재생 실패')
     ok=winner['score']>0 and result['saving']>0 and all(v>=0 for v in winner['replay'])
     score=dict(base=result['base'],trial=result['base']-result['saving'],
@@ -167,10 +167,23 @@ def explain(report):
         proof=report['evidence']
         count=sum(map(len,report['methods'].values()))
         lines.append(f"{count}개 후보 비교 · 학습 점수 {report['training_score']} · 처리 {s['processed']}건")
-        lines.append('원래 실패와 축소 사례의 새 순절감  '+str(report['prior_savings']) if report['prior_used'] else '이전 반례 없음')
+        lines.append('기존 사례와 검산 사례의 새 순절감  '+str(report['prior_savings']) if report['prior_used'] else '이전 반례 없음')
         if 'counterexample' in proof:
             c=proof['counterexample']
-            lines.append(f"손해 사례를 다시 확인할 수 있습니다. {len(c.get('items',[])) or '격자'}")
+            info=proof['diagnosis']
+            lines.append(f"비용 차감 전 {info['gross']:+d}회 · 추가 비용 {info['fee']}회")
+            if info['reason']=='fee':
+                lines.append('추가 비용을 빼면 손실이 없습니다. 원본을 그대로 보존했습니다.')
+            else:
+                lines.append(f"추가 비용 없이도 손해가 남는 사례  {len(c.get('items',[])) or '격자'}")
+            if 'admit_once' in info:
+                probe=info['admit_once']
+                lines.append(f"보관하지 않은 요청 {probe['available']}건 중 {probe['checked']}건을 한 번씩 바꿔 봤습니다.")
+                best=probe['best']
+                if best and best['gain']>0:
+                    lines.append(f"{best['index']+1}번째 요청을 한 번만 보관하면 {best['first_effect']+1}번째부터 읽기 여부가 달라지고 총 {best['gain']}회 덜 읽습니다.")
+                else:
+                    lines.append('시험한 단일 변경에서는 읽기 수가 줄지 않았습니다.')
     if report['domain']=='formula':
         lines.append(f"별도 자료에서 조건을 지킨 행 {s['processed']}개 · 채택한 식의 허용 구간 내 오류 0개" if s['rule'] else '검증 가능한 관계식을 찾지 못했습니다.')
         if s['rule']: lines.append(relation.describe(s['rule']))

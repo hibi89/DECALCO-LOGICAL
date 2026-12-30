@@ -1,0 +1,25 @@
+n,sample,reads,skips,eligible,linked,first,alone,gain,held
+15,original,80,15,105,0,,,,
+15,same,73,14,90,0,,,,False
+15,changed,71,16,120,0,,,,False
+16,original,79,48,1107,3,"[37, 38]","[0, -1]",1,
+16,same,67,36,623,0,,,,False
+16,changed,64,27,349,0,,,,False
+17,original,94,89,3892,0,,,,
+17,same,90,85,3562,0,,,,False
+17,changed,93,89,3909,0,,,,False
+18,original,65,18,143,0,,,,
+18,same,59,19,167,0,,,,False
+18,changed,66,14,91,0,,,,False
+19,original,78,56,1529,0,,,,
+19,same,79,57,1590,0,,,,False
+19,changed,78,65,2076,0,,,,False
+20,original,80,36,628,0,,,,
+20,same,76,47,1070,0,,,,False
+20,changed,73,35,594,1,"[87, 90]","[0, 0]",1,False
+21,original,49,9,36,0,,,,
+21,same,51,15,105,0,,,,False
+21,changed,55,14,90,0,,,,False
+22,original,71,2,1,0,,,,
+22,same,87,1,0,0,,,,False
+22,changed,76,4,6,0,,,,False

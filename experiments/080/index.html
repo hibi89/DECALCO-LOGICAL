@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한 번을 아끼는 조합 · DECALCO 080</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#182e31;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}main{max-width:940px;margin:auto;padding:4vw}header{border-bottom:2px solid;padding-bottom:12px;display:flex;justify-content:space-between;font:700 13px monospace;letter-spacing:.09em}h1{font-size:clamp(27px,5vw,50px);letter-spacing:-.05em;line-height:1.2;margin:32px 0 12px}h2{font-size:18px;margin:24px 0 10px}.flex,#choices,#path{display:flex;gap:7px;flex-wrap:wrap;align-items:center}label{flex:1;min-width:135px;font-size:14px}input{display:block;width:95%;accent-color:#086b60}button{font:inherit;background:white;color:inherit;border:1px solid #bcc7be;padding:6px 12px;border-radius:6px;cursor:pointer}button:hover{border-color:#14292c}button[aria-pressed=true],.forced{background:#184c50;color:white}.scores{margin:24px 0 10px;display:grid;grid-template-columns:repeat(3,1fr);background:#16373b;color:white;border-radius:12px;padding:18px 0;text-align:center;font-size:14px}strong{display:block;font:600 38px monospace}.accent{color:#acf3c4}#path button{padding:6px;font:600 14px monospace;min-width:38px;height:46px}#path button span{display:block;font:11px system-ui}.hit{background:#c6ebcf}.skip{background:#ffdfba}#path [aria-current=true]{outline:2px solid #14292c;outline-offset:2px}article{padding:18px;background:white;border-radius:10px;margin-top:14px}small{color:#436066}output{font-weight:bold}#states{overflow-wrap:anywhere;word-break:normal}footer{margin-top:28px;border-top:1px solid #b4c2ba;padding:16px 0;font-size:14px}
+</style><main><header><span>DECALCO–LOGICAL</span><span>EXP / 080</span></header>
+<h1>셋을 다 골라야 한 번이 줄어든다?</h1>
+<p>보관함을 A 문서로 채운 다음 새 문서 B를 읽습니다. 16번 규칙이 그냥 넘기려던 B를 골라서 보관해 보세요. 오래된 A부터 밀려납니다. 이후 A 일부를 다시 읽고 B 전체를 순서대로 다시 읽습니다.</p>
+<div class="flex"><button id="two">둘의 조합</button><button id="three">셋의 조합</button><button id="none">이득이 없는 예</button></div>
+<article><div class="flex">
+<label>보관 칸 C　<output id="cv"></output><input id="c" type="range" min="2" max="12" value="3"></label>
+<label>새 문서 k　<output id="kv"></output><input id="k" type="range" min="2" max="3" value="3"></label>
+<label>다시 읽는 A 수 r　<output id="rv"></output><input id="r" type="range" min="0" max="3" value="2"></label></div>
+<h2>첫 방문 때 보관할 문서</h2><div id="choices"></div></article>
+<div class="scores" aria-live="polite"><div>16번 원래 규칙<strong id="base"></strong></div><div class="accent">내 선택<strong id="trial"></strong></div><div>항상 보관 LRU<strong id="lru"></strong></div></div>
+<output id="effect"></output>
+<h2>요청별 보관함</h2><p>각 칸을 눌러 그 순간을 확인하세요. ‘적중’만 새로 읽지 않습니다.</p><div id="path"></div><article id="states" aria-live="polite"></article>
+<footer>이 순서에서만 적용되는 식입니다. j개를 선택하면 원래 규칙보다 max(0, j − r)회 덜 읽습니다. r을 k보다 하나 작게 두면 전부 골라야 한 번 줄어듭니다. 실제 요청에서 언제 보관할지는 이 식으로 알 수 없습니다. 숫자는 시간이나 비용이 아닌 읽기 횟수입니다.</footer></main>
+<script>
+function run(c,k,r,mask,lru=false){
+ const a=Array.from({length:c},(_,i)=>'A'+(i+1)),b=Array.from({length:k},(_,i)=>'B'+(i+1))
+ const seq=a.concat(b,a.slice(0,r),b),cache=[],rows=[]
+ let reads=0
+ seq.forEach((x,i)=>{
+  const past=seq.slice(0,i),p=cache.indexOf(x),force=i>=c&&i<c+k&&Boolean(mask&(1<<(i-c)))
+  const admit=lru||force||cache.length<c||past.slice(-(c>>1)).includes(x)||new Set(past.slice(-c)).size<c||past.slice(-2*c).filter(y=>y===x).length>=2
+  let gone=''
+  if(p>=0)cache.splice(p,1)
+  else{reads++;if(admit&&cache.length===c)gone=cache.shift()}
+  if(p>=0||admit)cache.push(x)
+  rows.push({x,reads,gone,cache:cache.slice(),kind:p>=0?'hit':force?'forced':admit?'read':'skip'})
+ })
+ return {reads,rows}
+}
+const el=id=>document.getElementById(id),kinds={hit:'적중',forced:'선택',read:'보관',skip:'통과'}
+let mask=7
+function button(box,label,click){
+ const b=document.createElement('button');b.textContent=label;b.onclick=click;el(box).append(b);return b
+}
+function draw(){
+ const c=+el('c').value;el('k').max=c
+ const k=+el('k').value;el('r').max=k
+ const r=+el('r').value;mask&=(1<<k)-1
+ for(const id of ['c','k','r'])el(id+'v').textContent=el(id).value
+ el('choices').replaceChildren()
+ for(let i=0;i<k;i++)button('choices','B'+(i+1),()=>{mask^=1<<i;draw();el('choices').children[i].focus()}).setAttribute('aria-pressed',!!(mask&(1<<i)))
+ button('choices','모두',()=>{mask=(1<<k)-1;draw()});button('choices','비우기',()=>{mask=0;draw()})
+ const base=run(c,k,r,0),trial=run(c,k,r,mask),lru=run(c,k,r,0,true)
+ for(const [id,obj] of Object.entries({base,trial,lru}))el(id).textContent=obj.reads
+ const j=mask.toString(2).split('1').length-1,d=lru.reads-trial.reads
+ el('effect').textContent=j+'개 선택 · 원래 규칙보다 '+(base.reads-trial.reads)+'회 절약 · LRU와 '+(d===0?'동점':Math.abs(d)+'회 차이 ('+(d>0?'절약':'추가')+')')
+ const path=el('path');path.replaceChildren()
+ function show(i){
+  for(const b of path.children)b.removeAttribute('aria-current')
+  path.children[i].setAttribute('aria-current','true')
+  const row=trial.rows[i]
+  el('states').textContent=(i+1)+'번째 요청 '+row.x+' · '+kinds[row.kind]+(row.gone?' · '+row.gone+' 퇴출':'')+' · 누적 '+row.reads+'회 읽음'
+  for(const [name,obj] of [['내 선택',trial],['원래 규칙',base],['LRU',lru]]){
+   const line=document.createElement('div');line.textContent=name+'　'+obj.rows[i].cache.join(' → ');el('states').append(line)
+  }
+  const hint=document.createElement('small');hint.textContent='왼쪽이 가장 오래전에 사용한 문서입니다.';el('states').append(hint)
+ }
+ trial.rows.forEach((row,i)=>{const b=button('path',row.x,()=>show(i));b.className=row.kind;const s=document.createElement('span');s.textContent=kinds[row.kind];b.append(s)})
+ show(trial.rows.length-1)
+}
+function preset(k,r){el('c').value=k;el('k').max=k;el('k').value=k;el('r').max=k;el('r').value=r;mask=(1<<k)-1;draw()}
+el('two').onclick=()=>preset(2,1);el('three').onclick=()=>preset(3,2);el('none').onclick=()=>preset(3,3)
+for(const id of ['c','k','r'])el(id).oninput=draw
+draw()
+</script></html>
