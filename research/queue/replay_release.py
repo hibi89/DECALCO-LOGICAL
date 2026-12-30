@@ -9,6 +9,7 @@ import tempfile
 import forge
 import invent
 import transfer
+import adapt
 from check_forge import verify
 
 
@@ -35,6 +36,11 @@ def audit(state,folder):
         assert actual==latest['tests'][d]['values']
     # Re-evaluate each generator contest from its original seed and inputs.
     assert entry['source']['expr']==expr
+    if 'adapt' in state:
+        item=state['adapt']['history'][-1]
+        assert item['run']==entry['run']
+        test=adapt.assess(expr,item['seed'],item['shift'],item['scan'])
+        assert all(item[k]==v for k,v in test.items())
     if entry.get('metric_version',1)==1:
         # The original GitHub run used Python 3.12 compensated float summation.
         def legacy(stats):

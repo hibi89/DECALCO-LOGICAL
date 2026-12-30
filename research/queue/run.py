@@ -168,6 +168,9 @@ def status(state):
     if 'invent' in state:
         import invent
         rows[5:5] = invent.summary(state['invent'])
+    if 'adapt' in state:
+        import adapt
+        rows[5:5] = adapt.summary(state['adapt'])
     return '\n'.join(rows)+'\n'
 
 
@@ -207,6 +210,8 @@ def main(ledger,mode):
             transfer.tick(state)
             import invent
             invent.tick(state)
+            import adapt
+            adapt.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -219,6 +224,8 @@ def main(ledger,mode):
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
         forge.export(probe['expr'],release/'rule.py')
+        if state.get('adapt',{}).get('history') and state['adapt']['history'][-1]['passed']:
+            forge.export(state['adapt']['history'][-1]['selected'],release/'order_candidate.py')
         if probe['failure']:
             (release/'counterexample.json').write_text(json.dumps(probe['failure']),encoding='utf8')
     (root/'state.json').write_text(json.dumps(state,ensure_ascii=False,indent=1),encoding='utf8')

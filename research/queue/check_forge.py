@@ -9,6 +9,7 @@ from pathlib import Path
 
 import forge
 import transfer
+import adapt
 
 
 def reference(items,c,expr):
@@ -80,6 +81,12 @@ def check():
     assert second['task']['bonus_method'] in transfer.METHODS
     assert len(second['training']['bonus'])==6
     assert first['failure'] and forge.compare(forge.prepare(first['failure']),first['expr'])<0
+    adapted = adapt.assess('pair',12000010,3,4)
+    for i,results in enumerate(adapted['checks'],1):
+        assert results['pair']==results['direct']
+        assert not adapt.guard(dict(results,adapted=results['pair']))
+        for p in adapt.dataset(12000010+i,3,4,i==2):
+            verify(p[0],adapted['selected'])
     case = dict(domain='order',items=['X','Y','X'],capacity=3,fee=0,deps=[[1,2]])
     assert verify(case,'recent')['chosen']=='baseline'
     for edge in ([[2,0]], [[3,4]], [[0,0]]):
