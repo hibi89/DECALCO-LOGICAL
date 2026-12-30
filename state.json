@@ -1096,6 +1096,5436 @@
    "run": "52706875093",
    "utc": "2026-12-30T07:54:27.541516+00:00",
    "seconds": 0.133
+  },
+  {
+   "stage": 0,
+   "shift": 6,
+   "scan": 4,
+   "first_seed": 1000,
+   "prior": {
+    "stable": 35.55,
+    "moving": 0,
+    "uniform": -20.85,
+    "pairs": -0.27,
+    "switch": 0.28
+   },
+   "scores": {
+    "Q1-049": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.58,
+      "worst": -12,
+      "worst_seed": 1017,
+      "active": 65,
+      "switches": 42,
+      "wins": 0,
+      "losses": 25
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-058": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.37,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 10,
+      "switches": 7,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-059": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.32,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 19,
+      "switches": 5,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-020": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.16,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 4,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-118": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.48,
+      "worst": -14,
+      "worst_seed": 1005,
+      "active": 84,
+      "switches": 35,
+      "wins": 2,
+      "losses": 21
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-071": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.78,
+      "worst": -24,
+      "worst_seed": 1039,
+      "active": 608,
+      "switches": 103,
+      "wins": 20,
+      "losses": 65
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-037": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.68,
+      "worst": -30,
+      "worst_seed": 1003,
+      "active": 314,
+      "switches": 235,
+      "wins": 7,
+      "losses": 82
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-042": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.95,
+      "worst": -21,
+      "worst_seed": 1015,
+      "active": 638,
+      "switches": 110,
+      "wins": 18,
+      "losses": 70
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-014": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.79,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 73,
+      "switches": 48,
+      "wins": 2,
+      "losses": 24
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-098": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.24,
+      "worst": -29,
+      "worst_seed": 1061,
+      "active": 249,
+      "switches": 194,
+      "wins": 6,
+      "losses": 74
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-015": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.72,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 113,
+      "switches": 42,
+      "wins": 3,
+      "losses": 23
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-117": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.48,
+      "worst": -14,
+      "worst_seed": 1005,
+      "active": 84,
+      "switches": 35,
+      "wins": 2,
+      "losses": 21
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-095": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.54,
+      "worst": -24,
+      "worst_seed": 1039,
+      "active": 771,
+      "switches": 123,
+      "wins": 25,
+      "losses": 68
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-032": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -12.6,
+      "worst": -33,
+      "worst_seed": 1062,
+      "active": 392,
+      "switches": 320,
+      "wins": 8,
+      "losses": 90
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-030": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-073": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.4,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 157,
+      "switches": 118,
+      "wins": 4,
+      "losses": 53
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-110": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.5,
+      "worst": -12,
+      "worst_seed": 1025,
+      "active": 97,
+      "switches": 69,
+      "wins": 4,
+      "losses": 36
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-035": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.09,
+      "worst": -28,
+      "worst_seed": 1033,
+      "active": 856,
+      "switches": 136,
+      "wins": 27,
+      "losses": 69
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-024": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.11,
+      "worst": -6,
+      "worst_seed": 1070,
+      "active": 15,
+      "switches": 3,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-019": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.16,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 4,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-120": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.15,
+      "worst": -13,
+      "worst_seed": 1024,
+      "active": 117,
+      "switches": 26,
+      "wins": 3,
+      "losses": 20
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-090": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.99,
+      "worst": -12,
+      "worst_seed": 1028,
+      "active": 91,
+      "switches": 19,
+      "wins": 0,
+      "losses": 17
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-094": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.6,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 561,
+      "switches": 201,
+      "wins": 18,
+      "losses": 75
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-028": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-093": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.85,
+      "worst": -46,
+      "worst_seed": 1094,
+      "active": 622,
+      "switches": 227,
+      "wins": 16,
+      "losses": 77
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-007": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.65,
+      "worst": -26,
+      "worst_seed": 1068,
+      "active": 297,
+      "switches": 212,
+      "wins": 9,
+      "losses": 68
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-079": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.65,
+      "worst": -20,
+      "worst_seed": 1061,
+      "active": 95,
+      "switches": 70,
+      "wins": 3,
+      "losses": 36
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-009": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.77,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 445,
+      "switches": 156,
+      "wins": 12,
+      "losses": 62
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-084": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.76,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 209,
+      "switches": 42,
+      "wins": 5,
+      "losses": 33
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-076": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.42,
+      "worst": -18,
+      "worst_seed": 1061,
+      "active": 237,
+      "switches": 91,
+      "wins": 9,
+      "losses": 48
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-041": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.11,
+      "worst": -24,
+      "worst_seed": 1039,
+      "active": 650,
+      "switches": 112,
+      "wins": 18,
+      "losses": 70
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-089": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.99,
+      "worst": -12,
+      "worst_seed": 1028,
+      "active": 91,
+      "switches": 19,
+      "wins": 0,
+      "losses": 17
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-002": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -12.99,
+      "worst": -32,
+      "worst_seed": 1076,
+      "active": 424,
+      "switches": 340,
+      "wins": 9,
+      "losses": 90
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-012": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.34,
+      "worst": -21,
+      "worst_seed": 1015,
+      "active": 540,
+      "switches": 97,
+      "wins": 18,
+      "losses": 56
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-081": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.48,
+      "worst": -19,
+      "worst_seed": 1061,
+      "active": 146,
+      "switches": 60,
+      "wins": 4,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-119": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.15,
+      "worst": -13,
+      "worst_seed": 1024,
+      "active": 117,
+      "switches": 26,
+      "wins": 3,
+      "losses": 20
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-055": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.29,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 7,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-052": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.78,
+      "worst": -14,
+      "worst_seed": 1033,
+      "active": 86,
+      "switches": 39,
+      "wins": 0,
+      "losses": 25
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-045": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.6,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 219,
+      "switches": 88,
+      "wins": 5,
+      "losses": 49
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-023": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.11,
+      "worst": -6,
+      "worst_seed": 1070,
+      "active": 15,
+      "switches": 3,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-099": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -6,
+      "worst": -30,
+      "worst_seed": 1003,
+      "active": 434,
+      "switches": 157,
+      "wins": 13,
+      "losses": 67
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-067": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.07,
+      "worst": -26,
+      "worst_seed": 1074,
+      "active": 297,
+      "switches": 219,
+      "wins": 8,
+      "losses": 78
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-083": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.76,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 209,
+      "switches": 42,
+      "wins": 5,
+      "losses": 33
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-027": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-112": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.28,
+      "worst": -13,
+      "worst_seed": 1006,
+      "active": 146,
+      "switches": 58,
+      "wins": 5,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-082": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.4,
+      "worst": -13,
+      "worst_seed": 1028,
+      "active": 143,
+      "switches": 59,
+      "wins": 4,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-103": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.45,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 172,
+      "switches": 124,
+      "wins": 5,
+      "losses": 55
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-105": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.79,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 260,
+      "switches": 99,
+      "wins": 10,
+      "losses": 50
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-097": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.85,
+      "worst": -30,
+      "worst_seed": 1003,
+      "active": 272,
+      "switches": 210,
+      "wins": 6,
+      "losses": 74
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-008": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -6.35,
+      "worst": -21,
+      "worst_seed": 1053,
+      "active": 256,
+      "switches": 180,
+      "wins": 9,
+      "losses": 68
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-022": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.16,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 4,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-044": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.77,
+      "worst": -13,
+      "worst_seed": 1002,
+      "active": 136,
+      "switches": 99,
+      "wins": 2,
+      "losses": 53
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-091": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -12.82,
+      "worst": -38,
+      "worst_seed": 1045,
+      "active": 436,
+      "switches": 336,
+      "wins": 8,
+      "losses": 85
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-096": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.49,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 758,
+      "switches": 121,
+      "wins": 25,
+      "losses": 68
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-026": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-003": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -10.66,
+      "worst": -46,
+      "worst_seed": 1094,
+      "active": 763,
+      "switches": 275,
+      "wins": 20,
+      "losses": 77
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-064": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.48,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 594,
+      "switches": 217,
+      "wins": 18,
+      "losses": 78
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-070": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.97,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 447,
+      "switches": 157,
+      "wins": 15,
+      "losses": 71
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-033": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -10.24,
+      "worst": -46,
+      "worst_seed": 1094,
+      "active": 708,
+      "switches": 259,
+      "wins": 18,
+      "losses": 79
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-043": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.16,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 145,
+      "switches": 108,
+      "wins": 2,
+      "losses": 53
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-013": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.8,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 79,
+      "switches": 49,
+      "wins": 2,
+      "losses": 24
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-047": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.8,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 306,
+      "switches": 64,
+      "wins": 9,
+      "losses": 45
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-061": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -14.03,
+      "worst": -38,
+      "worst_seed": 1045,
+      "active": 468,
+      "switches": 365,
+      "wins": 8,
+      "losses": 89
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-062": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -11.87,
+      "worst": -29,
+      "worst_seed": 1061,
+      "active": 376,
+      "switches": 303,
+      "wins": 8,
+      "losses": 89
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-048": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.66,
+      "worst": -18,
+      "worst_seed": 1045,
+      "active": 299,
+      "switches": 63,
+      "wins": 9,
+      "losses": 45
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-004": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.75,
+      "worst": -29,
+      "worst_seed": 1089,
+      "active": 663,
+      "switches": 234,
+      "wins": 22,
+      "losses": 75
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-075": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.56,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 246,
+      "switches": 92,
+      "wins": 9,
+      "losses": 48
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-040": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -6.53,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 465,
+      "switches": 171,
+      "wins": 13,
+      "losses": 75
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-101": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.74,
+      "worst": -24,
+      "worst_seed": 1039,
+      "active": 575,
+      "switches": 100,
+      "wins": 17,
+      "losses": 61
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-057": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.37,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 10,
+      "switches": 7,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-074": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4,
+      "worst": -21,
+      "worst_seed": 1061,
+      "active": 150,
+      "switches": 110,
+      "wins": 4,
+      "losses": 53
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-066": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.89,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 798,
+      "switches": 127,
+      "wins": 25,
+      "losses": 70
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-114": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.68,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 199,
+      "switches": 43,
+      "wins": 5,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-092": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -10.79,
+      "worst": -29,
+      "worst_seed": 1061,
+      "active": 352,
+      "switches": 279,
+      "wins": 8,
+      "losses": 85
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-039": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.04,
+      "worst": -30,
+      "worst_seed": 1003,
+      "active": 500,
+      "switches": 183,
+      "wins": 13,
+      "losses": 75
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-102": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.66,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 568,
+      "switches": 98,
+      "wins": 17,
+      "losses": 61
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-021": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.16,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 4,
+      "wins": 0,
+      "losses": 3
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-006": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.72,
+      "worst": -29,
+      "worst_seed": 1089,
+      "active": 867,
+      "switches": 133,
+      "wins": 29,
+      "losses": 65
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-080": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.56,
+      "worst": -12,
+      "worst_seed": 1000,
+      "active": 94,
+      "switches": 68,
+      "wins": 3,
+      "losses": 36
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-025": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-010": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.19,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 407,
+      "switches": 143,
+      "wins": 12,
+      "losses": 62
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-068": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.66,
+      "worst": -29,
+      "worst_seed": 1061,
+      "active": 276,
+      "switches": 207,
+      "wins": 8,
+      "losses": 78
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-104": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.17,
+      "worst": -17,
+      "worst_seed": 1005,
+      "active": 166,
+      "switches": 118,
+      "wins": 5,
+      "losses": 55
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-018": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.26,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 155,
+      "switches": 29,
+      "wins": 5,
+      "losses": 21
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-065": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.98,
+      "worst": -24,
+      "worst_seed": 1039,
+      "active": 814,
+      "switches": 131,
+      "wins": 25,
+      "losses": 70
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-016": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.71,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 107,
+      "switches": 41,
+      "wins": 3,
+      "losses": 23
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-072": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.72,
+      "worst": -23,
+      "worst_seed": 1039,
+      "active": 603,
+      "switches": 102,
+      "wins": 20,
+      "losses": 65
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-029": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-017": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.26,
+      "worst": -15,
+      "worst_seed": 1089,
+      "active": 155,
+      "switches": 29,
+      "wins": 5,
+      "losses": 21
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-005": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.02,
+      "worst": -31,
+      "worst_seed": 1033,
+      "active": 901,
+      "switches": 139,
+      "wins": 29,
+      "losses": 65
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-108": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.62,
+      "worst": -18,
+      "worst_seed": 1045,
+      "active": 349,
+      "switches": 70,
+      "wins": 14,
+      "losses": 45
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-050": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.58,
+      "worst": -12,
+      "worst_seed": 1017,
+      "active": 65,
+      "switches": 42,
+      "wins": 0,
+      "losses": 25
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-031": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -15.47,
+      "worst": -38,
+      "worst_seed": 1045,
+      "active": 507,
+      "switches": 400,
+      "wins": 8,
+      "losses": 90
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-113": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.68,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 199,
+      "switches": 43,
+      "wins": 5,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-077": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.49,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 333,
+      "switches": 65,
+      "wins": 12,
+      "losses": 43
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-069": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -6.09,
+      "worst": -27,
+      "worst_seed": 1011,
+      "active": 465,
+      "switches": 162,
+      "wins": 15,
+      "losses": 71
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-078": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.35,
+      "worst": -18,
+      "worst_seed": 1077,
+      "active": 326,
+      "switches": 64,
+      "wins": 12,
+      "losses": 43
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-053": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.39,
+      "worst": -14,
+      "worst_seed": 1033,
+      "active": 124,
+      "switches": 28,
+      "wins": 1,
+      "losses": 24
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-051": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.78,
+      "worst": -14,
+      "worst_seed": 1033,
+      "active": 86,
+      "switches": 39,
+      "wins": 0,
+      "losses": 25
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-085": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.21,
+      "worst": -12,
+      "worst_seed": 1095,
+      "active": 42,
+      "switches": 30,
+      "wins": 0,
+      "losses": 18
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-111": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.28,
+      "worst": -13,
+      "worst_seed": 1006,
+      "active": 146,
+      "switches": 58,
+      "wins": 5,
+      "losses": 34
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-088": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.24,
+      "worst": -14,
+      "worst_seed": 1028,
+      "active": 63,
+      "switches": 27,
+      "wins": 0,
+      "losses": 17
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-056": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.29,
+      "worst": -11,
+      "worst_seed": 1070,
+      "active": 8,
+      "switches": 7,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-086": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.21,
+      "worst": -12,
+      "worst_seed": 1095,
+      "active": 42,
+      "switches": 30,
+      "wins": 0,
+      "losses": 18
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-109": {
+     "stable": {
+      "avg": 31.57,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 898,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.5,
+      "worst": -12,
+      "worst_seed": 1025,
+      "active": 97,
+      "switches": 69,
+      "wins": 4,
+      "losses": 36
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.7,
+      "worst": -9,
+      "worst_seed": 1029,
+      "active": 398,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-046": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.47,
+      "worst": -15,
+      "worst_seed": 1035,
+      "active": 211,
+      "switches": 87,
+      "wins": 5,
+      "losses": 49
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-034": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -8.88,
+      "worst": -29,
+      "worst_seed": 1089,
+      "active": 626,
+      "switches": 227,
+      "wins": 20,
+      "losses": 77
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-116": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.51,
+      "worst": -13,
+      "worst_seed": 1024,
+      "active": 58,
+      "switches": 39,
+      "wins": 2,
+      "losses": 22
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-063": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -9.75,
+      "worst": -46,
+      "worst_seed": 1094,
+      "active": 660,
+      "switches": 246,
+      "wins": 16,
+      "losses": 80
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-036": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -4.87,
+      "worst": -29,
+      "worst_seed": 1089,
+      "active": 829,
+      "switches": 131,
+      "wins": 27,
+      "losses": 69
+     },
+     "pairs": {
+      "avg": -0.13,
+      "worst": -13,
+      "worst_seed": 1083,
+      "active": 1,
+      "switches": 2,
+      "wins": 0,
+      "losses": 1
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-087": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.24,
+      "worst": -14,
+      "worst_seed": 1028,
+      "active": 63,
+      "switches": 27,
+      "wins": 0,
+      "losses": 17
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-011": {
+     "stable": {
+      "avg": 35.49,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 998,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.66,
+      "worst": -31,
+      "worst_seed": 1033,
+      "active": 558,
+      "switches": 101,
+      "wins": 18,
+      "losses": 56
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.22,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 498,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-054": {
+     "stable": {
+      "avg": 31.53,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 897,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.39,
+      "worst": -14,
+      "worst_seed": 1033,
+      "active": 124,
+      "switches": 28,
+      "wins": 1,
+      "losses": 24
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.74,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 397,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-106": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -3.65,
+      "worst": -17,
+      "worst_seed": 1011,
+      "active": 251,
+      "switches": 98,
+      "wins": 10,
+      "losses": 50
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-038": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -7.71,
+      "worst": -26,
+      "worst_seed": 1068,
+      "active": 287,
+      "switches": 213,
+      "wins": 7,
+      "losses": 82
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    }
+   },
+   "sha": "6917f16fdecca3efa09ee00a0de533561f4dc7f5",
+   "run": "52707038449",
+   "utc": "2026-12-30T07:55:31.110784+00:00",
+   "seconds": 0.356
   }
- ]
+ ],
+ "frozen": [
+  "Q1-012",
+  "Q1-102",
+  "Q1-072"
+ ],
+ "role": "기각 원인 조사용"
 }
