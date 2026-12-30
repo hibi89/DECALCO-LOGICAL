@@ -1,0 +1,7 @@
+n,setting,ends,overlap,timer_gain,improved,regressed
+20,same,550,550,0,0,0
+20,shift,643,643,0,0,0
+24,same,263,238,0,2,3
+24,shift,255,240,-2,3,3
+25,same,281,178,-31,7,17
+25,shift,303,180,-53,4,23
