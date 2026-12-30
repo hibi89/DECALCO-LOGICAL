@@ -121,6 +121,11 @@ def fit(q,env,prior=None):
     data=[prepare(case,q['rule']) for case in training]
     models={}
     for name,options in choices.items():
+        if name=='linked':
+            import reuse
+            rows,_=reuse.score(data,options,len(data)*len(options))
+            models[name]=options[reuse.choose(rows)]
+            continue
         scores=[sum(simulate(d,p).reads for d in data) for p in options]
         models[name]=options[scores.index(min(scores))]
     return dict(n=q['n'],seed=seed,env=env,rule=q['rule'],positions=q['positions'],

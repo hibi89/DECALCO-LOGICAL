@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[082 · 같은 판단을 다시 계산하지 않으면](experiments/082/) · [피터의 실험실 v5 · 번호 검산](research/queue/LAB.md)
+
 [081 · 미래를 보지 않고 두 결정을 연결하면](experiments/081/) · [연구 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)
 
 [080 · 하나씩 바꾸면 보이지 않는 이득](experiments/080/) · [피터의 실험실 v4 · 실패 진단과 보관함 재생](research/queue/LAB.md)

@@ -33,11 +33,27 @@ for d in bench.LABELS:
         if d=='formula':
             print(r['score']['rule'])
             run('-I',tool,'examples/row.json')
-run('run_lab.py','cache','--test','examples/loss.json','--record','loss.json')
+run('run_lab.py','cache','--test','examples/loss.json','--record','loss.json','--packet','numbered-loss.json')
+assert not json.loads(run('receipt.py','numbered-loss.json').stdout)['accepted']
+assert 'NEW' not in Path('numbered-loss.json').read_text()
 old=json.loads(Path('loss.json').read_bytes())
 assert old['evidence']['result']['saving']<0
-run('run_lab.py','cache','--feedback','loss.json','--record','repair.json','--export','repair.py')
+run('run_lab.py','cache','--feedback','loss.json','--record','repair.json','--export','repair.py','--packet','numbered.json')
 new=json.loads(Path('repair.json').read_bytes())
+assert json.loads(run('receipt.py','numbered.json').stdout)==new['score']
+assert new['reuse']['simulated']<new['reuse']['required']
+import receipt
+packet=json.loads(Path('numbered.json').read_bytes())
+packet['expected']['methods']['random'][0]['score']+=1
+try: receipt.verify(packet)
+except ValueError: pass
+else: raise AssertionError('changed candidate accepted')
+try: receipt.save(packet,'numbered.json')
+except FileExistsError: pass
+else: raise AssertionError('overwrote numbered record')
+try: bench.policy('cache',dict(train=[dict(packet['test'],extra='ignored')],test=packet['test']),1,87)
+except ValueError: pass
+else: raise AssertionError('metadata bypass')
 assert len(new['prior_savings'])==2 and min(new['prior_savings'])>=0
 assert forge.replay(new['evidence'])['saving']>0
 print('feedback',new['prior_savings'],new['score'])
@@ -84,6 +100,8 @@ if '--ui' in sys.argv:
             root.update()
             time.sleep(.01)
         assert studio.report['domain']==d and studio.record['state']=='normal'
+        assert (studio.numbered['state']=='normal')==(d=='cache')
+        if d=='cache': assert receipt.verify(studio.packet)==studio.report['score']
         assert (studio.export['state']=='normal')==studio.report['score']['accepted']
     pane=studio.research()
     pane.win.withdraw()

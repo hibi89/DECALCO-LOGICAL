@@ -7,6 +7,7 @@ import time
 import tracemalloc
 
 import forge
+import cache_scores
 import relation
 import sequence
 import tablecodec
@@ -22,6 +23,12 @@ def text_input(path,limit=3000000):
     return path.read_text(encoding='utf-8-sig')
 
 
+def same_trial(item,trial):
+    if item.get('domain')==trial.get('domain')=='cache':
+        return item.get('items')==trial.get('items') and item.get('capacity')==trial.get('capacity')
+    return dict(item,fee=trial['fee'])==trial
+
+
 def prepare_policy(source,trial,seed,previous=None):
     train=[forge.prepare(x) for x in source]
     rechecks=[]
@@ -30,7 +37,7 @@ def prepare_policy(source,trial,seed,previous=None):
         old=previous['evidence']
         if old['result']['saving']>=0: raise ValueError('손해가 난 기록을 선택하세요.')
         witness=forge.loss_case(old['case'],old['program'],old['result'])
-        if any(dict(item,fee=trial['fee'])==trial for item in (old['case'],witness,old['counterexample'])):
+        if any(same_trial(item,trial) for item in (old['case'],witness,old['counterexample'])):
             raise ValueError('이전 실패와 다른 평가 사례를 넣으세요.')
         rechecks=[forge.prepare(old['case']),forge.prepare(witness)]
     parents=['recent','near','hot','quiet','repeat','dense']
@@ -41,12 +48,16 @@ def prepare_policy(source,trial,seed,previous=None):
         methods[name]=pool
     if previous:
         methods['repair']=list(forge.ATOMS)
-    for name,pool in methods.items():
-        methods[name]=[dict(expr=e,score=sum(forge.compare(t,e) for t in train),
-                            replay=[forge.compare(t,e) for t in rechecks]) for e in pool]
+    stats=None
+    if trial['domain']=='cache' and all(p[0]['domain']=='cache' for p in train+rechecks):
+        methods,stats=cache_scores.score(methods,train,rechecks)
+    else:
+        for name,pool in methods.items():
+            methods[name]=[dict(expr=e,score=sum(forge.compare(t,e) for t in train),
+                                replay=[forge.compare(t,e) for t in rechecks]) for e in pool]
     winner=max((item for group in methods.values() for item in group),
                key=lambda x:(all(v>=0 for v in x['replay']),x['score'],-len(str(x['expr']))))
-    return winner,methods
+    return winner,methods,stats,[p[0] for p in rechecks]
 
 
 def policy(domain,payload,fee,seed,previous=None):
@@ -54,18 +65,19 @@ def policy(domain,payload,fee,seed,previous=None):
     trial=dict(payload['test'],fee=fee)
     if trial.get('domain')!=domain: raise ValueError('시험 입력 분야가 다릅니다.')
     if not 1<=len(source)<=16: raise ValueError('학습 사례는 1~16개까지 지원합니다.')
-    if any(dict(c,fee=fee)==trial for c in source):
+    if any(same_trial(c,trial) for c in source):
         raise ValueError('학습과 평가에 같은 사례를 쓸 수 없습니다.')
-    winner,methods=prepare_policy(source,trial,seed,previous)
+    winner,methods,stats,rechecks=prepare_policy(source,trial,seed,previous)
     expr=winner['expr']
     proof=forge.evidence(trial,expr)
     result=proof['result']
     if forge.replay(proof)!=result: raise ValueError('재생 실패')
+    if stats: cache_scores.check_winner(winner,source,rechecks,trial,proof)
     ok=winner['score']>0 and result['saving']>0 and all(v>=0 for v in winner['replay'])
     score=dict(base=result['base'],trial=result['base']-result['saving'],
                unit='준비 횟수' if domain=='order' else '읽기 환산 횟수',
                accepted=ok,processed=result['processed'],rule=expr)
-    return dict(score=score,evidence=proof,methods=methods,training_score=winner['score'],
+    return dict(score=score,evidence=proof,methods=methods,training_score=winner['score'],reuse=stats,
                 prior_used=bool(previous),prior_savings=winner['replay'])
 
 
@@ -124,7 +136,7 @@ def csv_test(domain,train,test,fee,seed):
     return dict(score=score,evidence=dict(matches=verified,failures=failures),methods=trials)
 
 
-def conduct(domain,train,test,fee,seed,record=None):
+def conduct(domain,train,test,fee,seed,record=None,packet=None):
     if type(fee)!=int or not 0<=fee<=1000000 or not 0<=seed<=99999999: raise ValueError('비용·시드 범위를 확인하세요.')
     if domain not in LABELS: raise ValueError('지원하지 않는 분야입니다.')
     previous=None
@@ -147,6 +159,11 @@ def conduct(domain,train,test,fee,seed,record=None):
     finally: tracemalloc.stop()
     result.update(lab=VERSION,domain=domain,seed=seed,fee=fee,
                   measured=dict(ms=round((time.perf_counter()-start)*1000,1),peak=peak))
+    if packet is not None and result.get('reuse'):
+        import receipt
+        try: numbered=receipt.record(a if isinstance(a,list) else [a],previous,result)
+        except ValueError: pass
+        else: packet.update(numbered)
     return result
 
 
@@ -167,6 +184,9 @@ def explain(report):
         proof=report['evidence']
         count=sum(map(len,report['methods'].values()))
         lines.append(f"{count}개 후보 비교 · 학습 점수 {report['training_score']} · 처리 {s['processed']}건")
+        if report.get('reuse'):
+            stats=report['reuse']
+            lines.append(f"학습·재검사 {stats['required']}회 중 {stats['simulated']}회 계산 · 선택 규칙 별도 검산 완료")
         lines.append('기존 사례와 검산 사례의 새 순절감  '+str(report['prior_savings']) if report['prior_used'] else '이전 반례 없음')
         if 'counterexample' in proof:
             c=proof['counterexample']

@@ -16,7 +16,7 @@ def build(dest):
     samples=out/'examples'
     samples.mkdir()
     (out/'chain.html').write_bytes((ROOT/'experiments/080/index.html').read_bytes())
-    files=['bench.py','studio.pyw','forge.py','relation.py','sequence.py','tablecodec.py','LAB.md','run_lab.py']
+    files=['bench.py','studio.pyw','forge.py','cache_scores.py','cache_audit.py','receipt.py','relation.py','sequence.py','tablecodec.py','LAB.md','run_lab.py']
     for f in files: (out/f).write_bytes((HERE/f).read_bytes())
     for f in ('planner.py','splice.py','worlds.py','recombine.py','make_questions.py','operators.py','research_window.py','try_rule.py'):
         (out/f).write_bytes((HERE/f).read_bytes())

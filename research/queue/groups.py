@@ -8,14 +8,14 @@ import tempfile
 
 # An entry owns every book it can mutate. Shared parent feedback stays in the same group.
 GROUPS={
-    'rules':('transfer','repair','invent','adapt','pairs','online'),
+    'rules':('transfer','repair','invent','adapt','pairs','online','reuse'),
     'series':('mine',),
     'tables':('tables','codec'),
     'search':('arena',),
     'routes':('active',),
     'tasks':('worlds','recombine','operators'),
 }
-LABELS=dict(rules='Q4·5·6·11·16·17',series='Q7',tables='Q8·9',search='Q10',routes='Q12',tasks='Q13·14·15')
+LABELS=dict(rules='Q4·5·6·11·16·17·18',series='Q7',tables='Q8·9',search='Q10',routes='Q12',tasks='Q13·14·15')
 FILES={
     'rules':{'rule.py','counterexample.json','order_candidate.py','loss-record.json','online-replay.json'},
     'series':{'series_tool.py'},
@@ -25,7 +25,7 @@ FILES={
     'tasks':{'operation-replay.json','learned_priority.py','window_planner.py',
              'window_plan.json','plan-replay.json','task_planner.py'},
 }
-ORDER=('transfer','invent','adapt','mine','tables','codec','arena','repair','active','worlds','recombine','operators','pairs','online')
+ORDER=('transfer','invent','adapt','mine','tables','codec','arena','repair','active','worlds','recombine','operators','pairs','online','reuse')
 MODULES=dict(active='active_lab',codec='codec_lab',pairs='interactions')
 TIMEOUT=60
 

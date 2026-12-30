@@ -33,6 +33,7 @@ class Studio:
         root.configure(bg=PAPER)
         root.option_add('*Font',('Malgun Gothic',10))
         self.report=None
+        self.packet={}
         self.busy=False
         self.results=queue.Queue()
         self.domain='cache'
@@ -90,7 +91,9 @@ class Studio:
         self.export.pack(side='right')
         self.record=self.button(foot,'기록 저장',self.save_record)
         self.record.pack(side='right',padx=5)
-        tk.Label(foot,text='로컬 전용  ·  기록에는 입력이 포함될 수 있습니다.',bg=PAPER,fg=MUTED,anchor='w').pack(side='left')
+        self.numbered=self.button(foot,'번호 검산 저장',self.save_numbered)
+        self.numbered.pack(side='right')
+        tk.Label(foot,text='기록 저장 시 원래 입력 포함',bg=PAPER,fg=MUTED,anchor='w').pack(side='left')
         tk.Label(panel,textvariable=self.notice,fg=GREEN,bg=PAPER,anchor='w',
                  font=('Malgun Gothic',12,'bold')).pack(fill='x',pady=3)
         self.text=tk.Text(panel,bg=INK,fg='#dbf6e4',padx=16,pady=14,wrap='word',
@@ -125,11 +128,13 @@ class Studio:
         if self.domain=='formula': self.fee_entry.config(state='disabled')
         if self.domain=='sequence': self.seed_entry.config(state='disabled')
         if not self.report: self.record.config(state='disabled')
+        if not self.report or not self.packet: self.numbered.config(state='disabled')
         if not self.report or not self.report['score']['accepted']: self.export.config(state='disabled')
 
     def invalidate(self,*_):
         if self.busy: return
         self.report=None
+        self.packet={}
         self.notice.set('입력 준비')
         self.write('기본 예제로 바로 실험할 수 있습니다.\n\n학습용과 평가용 자료를 따로 고른 뒤 실험 실행을 누르세요.\n비용은 읽기·준비 횟수 또는 바이트 단위의 정수입니다.\n\n결과는 자동 저장되지 않습니다.')
         self.refresh()
@@ -164,8 +169,9 @@ class Studio:
         self.refresh()
         self.notice.set('후보 비교와 검산 중')
         self.write('계산 중입니다. 입력 파일을 수정하지 않습니다.')
+        self.packet={}
         def work():
-            try: self.results.put(bench.conduct(*args))
+            try: self.results.put(bench.conduct(*args,packet=self.packet))
             except Exception as error: self.results.put(error)
         threading.Thread(target=work,daemon=True).start()
         self.root.after(80,self.finish)
@@ -184,6 +190,17 @@ class Studio:
             self.notice.set('비교 완료  ·  연구용 도구 저장 가능' if answer['score']['accepted'] else '비교 완료  ·  기존 방식 유지')
             self.write(bench.explain(answer))
         self.refresh()
+
+    def save_numbered(self):
+        if not self.packet: return
+        messagebox.showinfo('번호 검산 저장','문서 이름은 번호로 바뀝니다. 학습·평가·이전 실패의 요청 순서와 반복 패턴이 남습니다. 외부로 보내기 전에 확인하세요.')
+        dest=filedialog.asksaveasfilename(defaultextension='.json',initialfile='numbered.json')
+        if not dest: return
+        try:
+            import receipt
+            receipt.save(self.packet,dest)
+            self.notice.set('번호 검산 저장 완료 · receipt.py로 재생할 수 있습니다.')
+        except Exception as e: messagebox.showerror('저장 실패',str(e))
 
     def save_record(self):
         dest=filedialog.asksaveasfilename(defaultextension='.json',initialfile='experiment.json')
