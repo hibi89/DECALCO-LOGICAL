@@ -1,6 +1,6 @@
 # DECALCO-LOGICAL
 
-[최종 설계 2.0](ULTIMATE.md) · [실험 재생실](prototypes/loop/) · [067 방향 전환 가설](experiments/067/)
+[문서 실험실 MVP 내려받기](https://github.com/hibi89/DECALCO-LOGICAL/raw/refs/heads/main/prototypes/loop/lab.html) · [068 결과와 반례](experiments/068/) · [최종 설계 2.1](ULTIMATE.md) · [실행 방법](prototypes/loop/) · [067 방향 전환 가설](experiments/067/)
 
 [12월 28일 연구 일지 · 066](daily/2026-12-28.md) · [12월 27일 연구 일지 · 001–065와 공동연구 두 건](daily/2026-12-27.md)
 

@@ -1,4 +1,12 @@
-# 실험 재생실 1
+# 문서 보관 MVP
+
+[lab.html 내려받기](https://github.com/hibi89/DECALCO-LOGICAL/raw/refs/heads/main/prototypes/loop/lab.html) 후 브라우저로 연다. 비식별 문서 ID를 요청 순서대로 공백으로 구분해 6~20,000건 입력한다. 추가 비용에는 평가 구간에서 후보를 사용하는 비용을 읽기 몇 회로 볼지 넣는다. 기본값은 0이다.
+
+비교 실행 → 첫 차이와 반례 확인 → 두 구간 모두 개선되면 독립 도구 받기 → 새 파일을 열고 다른 요청열 입력. 도구는 규칙과 칸 수를 고정하고 새 입력 전체에서 다시 비교한다. 내보낼 때 원본 요청과 비용은 복사하지 않는다. 비용은 매번 직접 지정한다. 첫 화면에는 합성 예제가 보인다.
+
+기록 저장은 전체 요청을 포함한다. 같은 판의 실험실 또는 같은 규칙 도구에서 각각 다시 연다. 재계산 결과 비교는 서명 검증이 아니다. [068 검증과 한계](../../experiments/068/)
+
+## 실험 재생실 1
 
 [index.html 내려받기](https://github.com/hibi89/DECALCO-LOGICAL/raw/refs/heads/main/prototypes/loop/index.html) 후 브라우저로 연다. 설치와 인터넷 연결이 필요 없다.
 

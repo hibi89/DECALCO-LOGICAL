@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>DECALCO · 문서 보관 실험실</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:32px 5%;background:#f3f2ec;color:#172c2a;font:16px/1.65 system-ui;word-break:keep-all;overflow-wrap:anywhere}
+header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between;border-bottom:2px solid;padding-bottom:14px;letter-spacing:2px;font:bold 13px monospace}
+h1{font-size:clamp(26px,5vw,42px);letter-spacing:-.055em;margin:24px 0 2px}h2{font-size:19px;margin:0 0 10px}p{margin:6px 0 15px}
+section{padding:22px;background:white;border:1px solid #d8ddd7;border-radius:16px;margin:18px 0}
+textarea,input,button,.file{font:inherit;color:inherit;padding:8px 13px;border:1px solid #bdcac6;border-radius:9px;background:white;max-width:100%}
+button,.file{cursor:pointer;font-weight:600}button:hover,.file:hover{border-color:#167869;background:#edf9f3}
+textarea{width:100%;font:14px/1.6 monospace;resize:vertical;margin:10px 0}input{width:105px}
+#run,#export{background:#106957;color:white}small,footer{color:#536768}#error{color:#ac370a}
+#score{background:#153936;color:white}#numbers{font-size:clamp(19px,4vw,32px);font-weight:700;color:#b6f4c8}
+progress{width:100%;accent-color:#12957a}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:6px;border-bottom:1px solid #dde4df;text-align:left}
+summary{cursor:pointer;font-weight:bold}details{margin-top:14px}tr:first-child td{background:#eef8ed}
+[hidden]{display:none!important}@media(max-width:520px){section{padding:15px}body{padding:20px 4%}button,.file{font-size:14px}}
+</style>
+<body>
+<header>DECALCO–LOGICAL <span id="badge">068 / LAB 1</span></header>
+<h1 id="title">어떤 문서를 남길까?</h1>
+<p id="intro">앞 ⅔에서 규칙을 하나 고르고, 남겨 둔 뒤 ⅓에서 기존 방식과 비교합니다. 두 구간 모두 빈 보관함에서 시작합니다.</p>
+<section>
+<nav><button id="demo">반복과 훑어보기</button><button id="bad">실패 예제</button><label class="file">기록 열기<input type="file" hidden id="load" accept=".json"></label></nav>
+<label for="data">요청 순서 · 문서 ID를 공백 또는 쉼표로 구분</label>
+<textarea id="data" rows="4" autocomplete="off" spellcheck="false"></textarea>
+<div class="row"><label>보관 칸 <input id="cap" type="number" min="1" max="32" value="4"></label>
+<label>추가 비용 (읽기 환산 횟수) <input id="fee" type="number" min="0" max="20000" value="0"></label>
+<label id="seedlabel">시드 <input id="seed" type="number" min="0" max="99999999" value="87"></label>
+<button id="run">비교 실행</button></div>
+<small>최대 20,000건 · ID당 64자 이내 · 입력은 이 브라우저에서만 계산합니다.</small>
+<div id="error" role="alert"></div>
+</section>
+<main hidden id="result" aria-live="polite">
+<section id="score"><h2 id="decision"></h2><div id="numbers"></div><p id="rule"></p><div id="cost"></div></section>
+<section><h2>어디서 갈렸나</h2><p id="diff"></p>
+<label>요청 <span id="step"></span><input style="width:100%" type="range" min="1" id="slide"></label>
+<div id="trace"></div>
+<details id="pool"><summary>탐색 기록과 탈락 후보</summary><p id="train"></p>
+<table><thead><tr><th>최근 요청 수</th><th>최소 등장</th><th>강제 보관 주기</th><th>읽기</th></tr></thead><tbody id="rows"></tbody></table></details></section>
+<section><h2>이 규칙이 지는 경우</h2><p id="counter"></p>
+<nav><button id="try">반례 재생</button><button id="export">독립 도구 받기</button><button id="save">입력 포함 기록 저장</button></nav>
+<small>도구에는 규칙과 칸 수만 담습니다. JSON 기록에는 전체 ID가 들어가므로 공유 전에 확인하세요.</small></section>
+</main>
+<footer>기존 방식(LRU)은 공간이 부족하면 가장 오래 쓰지 않은 문서를 내보냅니다. 후보는 읽은 문서를 보관할지 추가로 판단합니다. 읽기 횟수만 비교하며 속도와 메모리 이득을 보장하지 않습니다. 알려진 순서에 대한 모의실험으로 실제 파일은 건드리지 않습니다.</footer>
+<script type="application/json" id="recipe">null</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), put=(id,s)=>$(id).textContent=s;
+const template=document.documentElement.cloneNode(true), fixed=JSON.parse($('recipe').textContent);
+let record, trace;
+function candidates(seed){
+ const all=[];
+ for(const w of [4,8,16,32,64])for(const k of [1,2,3])for(const p of [0,5,11,23])all.push({w,k,p});
+ const out=[];
+ while(out.length<16){
+  seed=(Math.imul(1664525,seed)+1013904223)>>>0;
+  out.push(all.splice(Math.floor(seed/4294967296*all.length),1)[0]);
+ }
+ return out;
+}
+function sim(a,c,r,log=false){
+ const cache=new Set(),freq=new Map(),steps=[];
+ let n=0;
+ for(let i=0;i<a.length;i++){
+  const x=a[i],hit=cache.delete(x);
+  if(!hit)n++;
+  if(hit||!r||cache.size<c||(freq.get(x)||0)>=r.k||(r.p&&n%r.p===0)){
+   if(cache.size===c)cache.delete(cache.values().next().value);
+   cache.add(x);
+  }
+  if(r){
+   freq.set(x,(freq.get(x)||0)+1);
+   if(i>=r.w){const y=a[i-r.w],v=freq.get(y)-1;if(v)freq.set(y,v);else freq.delete(y)}
+  }
+  if(log)steps.push({hit,n,list:[...cache]});
+ }
+ return {n,steps};
+}
+function loss(c,r){
+ let a=Array.from({length:c},(_,i)=>'D'+i).concat('NEW','NEW');
+ const loses=b=>sim(b,c,r).n>sim(b,c,null).n;
+ if(!loses(a))a.splice(c,0,'EXTRA');
+ if(!loses(a))return [];
+ for(let i=a.length-1;i>=0;i--){const b=a.filter((_,j)=>i!==j);if(loses(b))a=b}
+ return a;
+}
+function invalidate(){$('result').hidden=true;record=null;put('error','')}
+function show(){
+ const i=Number($('slide').value)-1;
+ const line=t=>(t.hit?'적중':'읽기')+' · 누적 '+t.n+'회 · '+t.list.join(' › ');
+ put('step',(i+1)+' / '+trace.a.length+' · '+trace.a[i]);
+ $('trace').style.whiteSpace='pre-line';
+ put('trace','기존   '+line(trace.b[i])+'\n후보   '+line(trace.t[i]));
+}
+function run(expected){
+ invalidate();
+ try{
+ const a=$('data').value.split(/[\s,]+/u).filter(Boolean),c=$('cap').valueAsNumber,seed=fixed?0:$('seed').valueAsNumber;
+ if(a.length<(fixed?1:6)||a.length>20000||a.some(x=>x.length>64))throw Error('요청은 '+(fixed?1:6)+'~20,000건, ID는 64자 이내로 입력하세요.');
+ if(!Number.isInteger(c)||c<1||c>32||!Number.isInteger(seed)||seed<0||seed>99999999)throw Error('칸 수는 1~32, 시드는 0~99999999 범위의 정수로 넣으세요.');
+ const fee=$('fee').valueAsNumber;
+ if(!Number.isInteger(fee)||fee<0||fee>20000)throw Error('추가 비용은 0~20000 사이 정수로 넣으세요.');
+ const cut=fixed?0:Math.floor(a.length*2/3),train=a.slice(0,cut),test=a.slice(cut);
+ const pool=fixed?[]:candidates(seed).map(r=>({...r,n:sim(train,c,r).n})).sort((x,y)=>x.n-y.n);
+ const {w,k,p}=fixed||pool[0],r={w,k,p},base=sim(train,c,null).n;
+ const b=sim(test,c,null,true),t=sim(test,c,r,true),ok=(!fixed||fixed.c===c)&&(fixed||pool[0].n<base)&&t.n+fee<b.n;
+ const counter=loss(c,r);
+ const snapshot={v:1,mode:fixed?'tool':'lab',a,c,fee,seed,r,pool,base,baseline:b.n,trial:t.n,selected:ok?'candidate':'LRU',counter};
+ if(expected&&JSON.stringify(snapshot)!==JSON.stringify(expected))throw Error('판본, 규칙 또는 재계산 결과가 다릅니다.');
+ record=snapshot;
+ put('decision',(fixed?'전체':'검증')+' '+test.length+'건 · '+(ok?'후보 선택':'기존 LRU 유지')+(fixed&&fixed.c!==c?' (보관 칸 변경)':''));
+ put('numbers','기존 '+b.n+'회 → 후보 '+t.n+'회 · 최종 '+(ok?t.n:b.n)+'회 읽기');
+ put('rule','가득 찼을 때 직전 '+w+'건에 '+k+'번 이상 나온 문서만 새로 보관'+(p?' · 매 '+p+'번째 읽기는 무조건 보관':'')+'.');
+ put('cost','후보 순절감 '+(b.n-t.n-fee)+'회 상당 (추가 비용 '+fee+'회 반영). 요청 ID 최대 '+w+'개와 빈도표를 더 사용합니다.');
+ $('pool').hidden=!!fixed;
+ if(!fixed){
+  put('train','앞 '+cut+'건 · 기존 '+base+'회 · 60개 조합 중 16개 추첨, 동점은 추첨 순서. 두 구간 모두 개선해야 선택합니다.');
+  $('rows').replaceChildren();
+  for(const z of pool){const row=$('rows').insertRow();for(const v of [z.w,z.k,z.p||'없음',z.n])row.insertCell().textContent=v}
+ }
+ trace={a:test,b:b.steps,t:t.steps};
+ const i=b.steps.findIndex((z,j)=>JSON.stringify(z.list)!==JSON.stringify(t.steps[j].list));
+ const j=b.steps.findIndex((z,j)=>z.hit!==t.steps[j].hit);
+ put('diff',(i<0?'보관 내용이 같습니다.':(i+1)+'번째에 보관 내용이 달라졌습니다.')+(j<0?' 적중 여부는 끝까지 같습니다.':' 첫 적중 차이는 '+(j+1)+'번째입니다.')+' 오른쪽이 최근 문서입니다.');
+ $('slide').max=test.length;$('slide').value=i<0?test.length:i+1;show();
+ put('counter',counter.length?counter.join(' ')+' · 기존 '+sim(counter,c,null).n+'회, 후보 '+sim(counter,c,r).n+'회. 처음 온 NEW를 보관하지 않아 다시 읽습니다.':'이번 합성 예제에서는 손해를 찾지 못했습니다.');
+ $('try').hidden=!counter.length;$('export').hidden=!!fixed||!ok;
+ $('result').hidden=false;
+ }catch(e){invalidate();put('error',e.message)}
+}
+function download(body,name,type){
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([body],{type}));link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+}
+$('export').onclick=()=>{
+ const doc=template.cloneNode(true);
+ doc.querySelector('#recipe').textContent=JSON.stringify({...record.r,c:record.c});
+ download('<!doctype html>\n'+doc.outerHTML,'Decalco-Rule.html','text/html;charset=utf-8');
+};
+$('save').onclick=()=>download(JSON.stringify(record),'Decalco.json','application/json');
+$('load').onchange=async e=>{
+ const file=e.target.files[0];e.target.value='';if(!file)return;
+ invalidate();
+ try{
+ if(file.size>9000000)throw Error();
+ const d=JSON.parse(await file.text());
+ if(!Array.isArray(d.a)||d.a.length>20000||!d.a.every(x=>typeof x==='string')||!Number.isInteger(d.c)||!Number.isInteger(d.seed))throw Error();
+ if(!Number.isInteger(d.fee))throw Error();
+ $('data').value=d.a.join(' ');$('cap').value=d.c;$('fee').value=d.fee;$('seed').value=d.seed;run(d);
+ }catch{put('error','올바른 재생 기록을 선택하세요.')}
+};
+function example(bad){
+ const a=bad?'A B C D E E F F G G H H': 'A B C D A B C D X Y Z U V W A B C D';
+ $('data').value=Array(12).fill(a).join(' ');$('cap').value=fixed?fixed.c:4;$('seed').value=87;$('fee').value=0;run();
+}
+$('try').onclick=()=>{
+ const x=record.counter.join(' ');
+ if(!fixed){
+  put('diff','반례를 같은 규칙으로 재생 중입니다. 위 점수는 원래 검증 구간입니다.');
+  const b=sim(record.counter,record.c,null,true),t=sim(record.counter,record.c,record.r,true);
+  trace={a:record.counter,b:b.steps,t:t.steps};$('slide').max=trace.a.length;$('slide').value=trace.a.length;show();
+ }else{$('data').value=x;run()}
+};
+for(const id of ['data','seed','cap','fee'])$(id).oninput=invalidate;
+$('slide').oninput=show;$('run').onclick=()=>run();$('demo').onclick=()=>example(false);$('bad').onclick=()=>example(true);
+if(fixed){
+ put('badge','068 / RULE 1');put('title','내 목록에서도 이득일까?');$('seedlabel').hidden=true;
+ put('intro','고정 규칙으로 전체 목록을 다시 계산합니다. '+fixed.c+'칸에서 읽기가 줄어들 때만 후보를 선택합니다. 동점·손해·칸 변경 시 기존 방식을 유지합니다.');
+}
+example(false);
+</script>
+</body></html>
