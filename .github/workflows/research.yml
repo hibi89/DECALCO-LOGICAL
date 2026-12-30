@@ -49,6 +49,7 @@ jobs:
           echo "base=$(git -C ledger rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           python -B research/queue/check_groups.py
           python -B research/queue/check_interactions.py
+          python -B research/queue/check_online.py
           python -B experiments/080/chainproof.py
           python -B research/queue/check_forge.py
           python -B research/queue/check_invent.py

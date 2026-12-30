@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[081 · 미래를 보지 않고 두 결정을 연결하면](experiments/081/) · [연구 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)
+
 [080 · 하나씩 바꾸면 보이지 않는 이득](experiments/080/) · [피터의 실험실 v4 · 실패 진단과 보관함 재생](research/queue/LAB.md)
 
 [079 · 연산 상속과 같은 예산의 무작위 비교](experiments/079/) · [피터의 실험실 v3 · 자율 연구와 내 작업 검산](research/queue/LAB.md)
