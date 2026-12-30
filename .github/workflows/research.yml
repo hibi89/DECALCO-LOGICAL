@@ -1,5 +1,8 @@
 name: Decalco research
 on:
+  push:
+    branches: [main]
+    paths: ['research/queue/*.py', 'experiments/068/forward.py']
   schedule:
     - cron: '17 3,9,15,21 * * *'
   workflow_dispatch:

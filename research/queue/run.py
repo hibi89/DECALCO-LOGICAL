@@ -122,7 +122,6 @@ def advance(state, mode):
     if not todo:
         stage = 1+sum(r['stage']>0 for r in runs)
         if stage>len(TESTS):
-            print('EMPTY: refill requested')
             return None
         todo = [c for c in CARDS if c['id'] in state['frozen']]
         if 'variants' not in state:
@@ -156,7 +155,32 @@ def status(state):
                 continue
             values = '|'.join(str(x[t]['avg']) for t in KINDS)
             rows.append(f"|{r['stage']}|{r['first_seed']}|{r['shift']} / {r['scan']}|{k}|{values}|{rank(x)[0]}|")
+    if 'q2' in state:
+        import q2
+        rows[0] = '# DECALCO · Q1 / Q2 연구 현황'
+        rows[5:6] = q2.summary(state['q2'])
     return '\n'.join(rows)+'\n'
+
+
+def drain(state,mode,budget=480):
+    import q2
+    start = time.monotonic()
+    changed = False
+    while time.monotonic()-start < budget:
+        tick = time.monotonic()
+        result = advance(state,mode)
+        if result is not None:
+            state['runs'].append(result)
+        elif mode=='next':
+            result = q2.step(state.setdefault('q2',{}),series,plan.engine['compare'])
+        if result is None:
+            break
+        result.update(sha=os.getenv('GITHUB_SHA','local'),run=os.getenv('GITHUB_RUN_ID','local'),
+                      utc=datetime.now(timezone.utc).isoformat(),seconds=round(time.monotonic()-tick,3))
+        changed = True
+        if mode=='pilot':
+            break
+    return changed
 
 
 def main(ledger,mode):
@@ -164,13 +188,9 @@ def main(ledger,mode):
     state = json.loads(path.read_text(encoding='utf8')) if path.exists() else dict(version=1,cards=CARDS,runs=[])
     if state['version']!=1 or state['cards']!=CARDS or mode not in ('pilot','next'):
         raise ValueError('queue version or mode mismatch')
-    start = time.monotonic()
-    result = advance(state,mode)
-    if result is None:
+    if not drain(state,mode):
+        print('No pending work')
         return
-    result.update(sha=os.getenv('GITHUB_SHA','local'),run=os.getenv('GITHUB_RUN_ID','local'),
-                  utc=datetime.now(timezone.utc).isoformat(),seconds=round(time.monotonic()-start,3))
-    state['runs'].append(result)
     root = Path('report')
     root.mkdir(exist_ok=False)
     (root/'state.json').write_text(json.dumps(state,ensure_ascii=False,indent=1),encoding='utf8')
