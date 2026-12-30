@@ -100,7 +100,7 @@ def summary(q):
     rows = ['','## Q2 · 문서 종류 수와 이전 구간 중복도',
             f"탐색 {n}/{len(GRID)} · 탐색 기준 충족 {sum(eligible(v) for v in q['scores'].values())}개 · 후속 시험 {len(q['checks'])}/4",
             f"마지막 계산 {last['utc']} · 실행 {last['run']}",
-            '대기열 소진 · 보충 필요' if done else '진행 중',
+            'Q2 고정 시험 완료' if done else '진행 중',
             '', '각 칸은 기존 LRU 대비 평균 순절감이다. ID는 GRID의 0부터 시작하는 위치다.']
     if q.get('frozen'):
         rows += ['','|시드 시작|ID|고정|교체|균등|쌍|급변|최악|','|---|---|---|---|---|---|---|---|']

@@ -159,6 +159,9 @@ def status(state):
         import q2
         rows[0] = '# DECALCO · Q1 / Q2 연구 현황'
         rows[5:6] = q2.summary(state['q2'])
+    if 'evolution' in state:
+        import evolve
+        rows = evolve.summary(state['evolution'])+rows
     return '\n'.join(rows)+'\n'
 
 
@@ -188,7 +191,14 @@ def main(ledger,mode):
     state = json.loads(path.read_text(encoding='utf8')) if path.exists() else dict(version=1,cards=CARDS,runs=[])
     if state['version']!=1 or state['cards']!=CARDS or mode not in ('pilot','next'):
         raise ValueError('queue version or mode mismatch')
-    if not drain(state,mode):
+    changed = drain(state,mode)
+    if mode=='next' and len(state.get('q2',{}).get('checks',[]))==4:
+        import evolve
+        if evolve.tick(state,series,plan.engine['compare'],os.getenv('GITHUB_RUN_ID','local'),
+                       int(os.getenv('GITHUB_RUN_NUMBER','0')),os.getenv('GITHUB_SHA','local')):
+            state['evolution']['utc'] = datetime.now(timezone.utc).isoformat()
+            changed = True
+    if not changed:
         print('No pending work')
         return
     root = Path('report')
