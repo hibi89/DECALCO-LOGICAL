@@ -1,0 +1,92 @@
+name: Decalco research
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [next, pilot]
+        default: next
+        description: "pilot replays the first five without advancing"
+permissions:
+  contents: read
+concurrency:
+  group: decalco-research
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.ref == 'refs/heads/main' && github.repository == 'hibi89/DECALCO-LOGICAL'
+    runs-on: ubuntu-latest
+    timeout-minutes: 11
+    outputs:
+      changed: ${{ steps.lab.outputs.changed }}
+      base: ${{ steps.lab.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: research-state
+          path: ledger
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: lab
+        env:
+          MODE: ${{ inputs.mode || 'next' }}
+        run: |
+          echo "base=$(git -C ledger rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          timeout 600 python -B research/queue/run.py ledger "$MODE"
+          if test -f report/STATUS.md; then
+            cat report/STATUS.md >> "$GITHUB_STEP_SUMMARY"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo 'No new records. See logs for replay or empty queue.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.lab.outputs.changed == 'true'
+        with:
+          name: report
+          path: report/
+          retention-days: 2
+          if-no-files-found: error
+  publish:
+    needs: test
+    if: needs.test.outputs.changed == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research-state
+          path: ledger
+      - uses: actions/download-artifact@v4
+        with:
+          name: report
+          path: report
+      - env:
+          BASE: ${{ needs.test.outputs.base }}
+        run: |
+          test "$(git -C ledger rev-parse HEAD)" = "$BASE"
+          python -I - <<'PY'
+          import json, pathlib, shutil
+          for name in ('STATUS.md','state.json'):
+              f = pathlib.Path('report',name)
+              target = pathlib.Path('ledger',name)
+              if not f.is_file() or f.is_symlink() or target.is_symlink() or f.stat().st_size > 8000000:
+                  raise ValueError(name)
+              if name.endswith('.json'):
+                  obj = json.loads(f.read_text())
+                  if obj['version'] != 1 or not isinstance(obj['runs'],list):
+                      raise ValueError(name)
+              shutil.copyfile(f, target)
+          PY
+          cd ledger
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add STATUS.md state.json
+          git commit -m "Record verified queue batch $GITHUB_RUN_ID"
+          git push origin HEAD:research-state
