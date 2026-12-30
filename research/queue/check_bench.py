@@ -42,6 +42,15 @@ assert len(new['prior_savings'])==2 and min(new['prior_savings'])>=0
 assert forge.replay(new['evidence'])['saving']>0
 print('feedback',new['prior_savings'],new['score'])
 run('-I','repair.py','examples/cache.json','--record','proof.json')
+run('make_questions.py','session','--rounds','2')
+run('planner.py','session/1/plan-replay.json','--replay')
+run('planner.py','session/2/plan-replay.json','--replay')
+first=json.loads(Path('session/1/question.json').read_bytes())
+second=json.loads(Path('session/2/question.json').read_bytes())
+assert second['policies']['parent']==first['policies'][first.get('parent_override',first['winner'])]
+demo=run('-I','research_planner.py','examples/tasks.json','--record','task-record.json')
+assert json.loads(demo.stdout)['costs']==dict(fixed=221,simple=220,combined=218)
+assert run('-I','research_planner.py','task-record.json','--replay').stdout==demo.stdout
 train,test=run_lab.samples('cache')
 try: bench.conduct('cache',train,Path('examples/loss.json'),3,87,Path('loss.json'))
 except ValueError: pass

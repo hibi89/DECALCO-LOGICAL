@@ -198,7 +198,7 @@ def summary(book):
     if not r['blocks']:
         return ['## Q13 · 독립된 시험 입력 부족으로 보류','']
     return ['## Q13 · 문제와 해법을 함께 변형하기','',
-            f"누적 {book['total']}회 · 두 묶음 모두 통과 {book['passes']}회 · 다음 규칙의 부모 {r['winner']}",
+            f"누적 {book['total']}회 · 두 묶음 모두 통과 {book['passes']}회 · 다음 규칙의 부모 {r.get('parent_override',r['winner'])}",
             '다음 문제의 재료 '+spec['source']+' → '+' → '.join(f'{k}({n})' for k,n in spec['steps']),
             '단순 대조군 중 사례별 최저 읽기 비용 대비 순절감이다. 후보는 사례마다 비용 1을 더 낸다.',
             '새 입력 '+str(r['blocks'][0]['net'])+' · 원천 변경 '+str(r['blocks'][1]['net']),

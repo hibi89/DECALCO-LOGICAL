@@ -1,5 +1,17 @@
 # 피터의 실험실
 
+## 문제를 스스로 만드는 실험 077·078
+
+압축을 푼 폴더에서 Python 3.11 이상으로 실행한다. 이 기능은 명령줄에서 쓴다.
+
+1. `python -B -X utf8 make_questions.py session --rounds 3`으로 새 폴더에 실험 세 번을 이어서 생성한다. GitHub와 같은 시작 시드에서 재현한다. 각 번호 폴더의 result.md는 요약, question.json은 후보와 반례, fragments.json은 구간 조합 시험이다. 같은 이름의 기존 폴더는 덮어쓰지 않는다.
+2. `python -B planner.py session/1/plan-replay.json --replay`로 첫 회차의 최악 사례를 다시 계산한다. 자료가 부족하면 기록을 만들지 않는다. 두 검증 묶음을 통과한 경우에만 task_planner.py 또는 window_planner.py를 내보낸다.
+3. `python -I research_planner.py examples/tasks.json --record plan.json`으로 별도 연구용 예제를 시험한다. `python -I research_planner.py plan.json --replay`로 재생한다. 이 도구는 077에서 탈락한 규칙을 포함해 비교하는 078 실험용이다. 자동 채택된 도구가 아니다.
+
+내 파일 형식은 `{"tasks":[["a","b"],["c"],["b","a"]],"deps":[[0,1]],"window":3,"capacity":2,"fee":1}`이다. tasks는 작업마다 순서대로 읽을 문서 ID다. deps는 선행과 후행 작업 번호 쌍이다. 번호는 0부터 시작하고 기존 순서는 선행 조건을 만족해야 한다. window개씩 묶은 경계를 넘지 않는다. capacity는 보관 가능한 문서 개수다. fee는 재조합 방식에 부과할 읽기 환산 비용이다. costs의 fixed는 단순 규칙 중 최저, simple은 그 규칙들의 구간 조합, combined는 탈락 규칙까지 섞은 조합이다. 동점이면 앞선 방식을 택한다. order는 제안한 순서다. 실제 파일은 옮기지 않는다. 기록 파일에는 입력 내용이 들어간다.
+
+## 화면으로 실험하기
+
 ZIP을 새 폴더에 모두 풀고 Python 3.11 이상과 Tk가 설치된 PC에서 studio.pyw를 연다. Windows에서 파일 연결이 안 되어 있으면 압축을 푼 폴더에서 `python studio.pyw`를 실행한다. 프로그램은 인터넷에 연결하지 않는다. cache.html과 grid.html은 브라우저에서도 바로 열 수 있다.
 
 1. 여섯 분야 중 하나를 선택하고 기본 예제로 실험 실행을 누른다.

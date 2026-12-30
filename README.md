@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[077 · 문제와 해법을 함께 만들기](experiments/077/) · [078 · 실패한 규칙의 구간 재사용](experiments/078/) · [로컬 생성기 사용법](research/queue/LAB.md)
+
 [076 · 예측이 갈리는 격자를 먼저 골라 시험하기](experiments/076/)
 
 [피터의 실험실 · 사용법](research/queue/LAB.md) · [075 · 반례에서 다음 질문 만들기](experiments/075/) · [자동 연구 장부](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)

@@ -192,6 +192,9 @@ def status(state):
     if 'worlds' in state:
         import worlds
         rows[5:5] = worlds.summary(state['worlds'])
+    if 'recombine' in state:
+        import recombine
+        rows[5:5] = recombine.summary(state['recombine'])
     return '\n'.join(rows)+'\n'
 
 
@@ -247,6 +250,8 @@ def main(ledger,mode):
             active_lab.tick(state)
             import worlds
             worlds.tick(state)
+            import recombine
+            recombine.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -258,6 +263,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'recombine' in state:
+            import recombine
+            recombine.release(state['recombine'],release)
         if 'worlds' in state:
             import worlds
             worlds.release(state['worlds'],release)

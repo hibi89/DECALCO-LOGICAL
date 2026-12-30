@@ -1,0 +1,9 @@
+source,tasks,capacity,fixed,simple,combined,gain,contribution,pruned
+experiments,204,2,239,239,239,-1,-1,0
+experiments,204,4,221,219,217,1,1,0
+experiments,204,8,165,162,160,2,1,0
+experiments,204,16,102,101,101,0,-1,0
+research/queue,253,2,290,290,290,-1,-1,0
+research/queue,253,4,272,272,270,-1,1,0
+research/queue,253,8,235,232,232,2,-1,0
+research/queue,253,16,160,160,160,-1,-1,0

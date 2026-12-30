@@ -17,6 +17,14 @@ def build(dest):
     samples.mkdir()
     files=['bench.py','studio.pyw','forge.py','relation.py','sequence.py','tablecodec.py','LAB.md','run_lab.py']
     for f in files: (out/f).write_bytes((HERE/f).read_bytes())
+    for f in ('planner.py','splice.py','worlds.py','recombine.py','make_questions.py'):
+        (out/f).write_bytes((HERE/f).read_bytes())
+    from check_splice import testsets
+    from check_worlds import LOCKED
+    import splice
+    splice.export(LOCKED,out/'research_planner.py')
+    example=next(case for _,case in testsets() if case['capacity']==4)
+    (samples/'tasks.json').write_text(json.dumps(example),encoding='utf8')
     demo=json.loads((HERE/'demo.json').read_text())
     def sample(name,obj):
         (samples/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False),encoding='utf8')
