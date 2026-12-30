@@ -1,0 +1,1101 @@
+{
+ "version": 1,
+ "cards": [
+  {
+   "id": "Q1-060",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-001",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-100",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-107",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-115",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-049",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-058",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-059",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-020",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-118",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-071",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-037",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-042",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-014",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-098",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-015",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-117",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-095",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-032",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-030",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-073",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-110",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-035",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-024",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-019",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-120",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-090",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-094",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-028",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-093",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-007",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-079",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-009",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-084",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-076",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-041",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-089",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-002",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-012",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-081",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-119",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-055",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-052",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-045",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-023",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-099",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-067",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-083",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-027",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-112",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-082",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-103",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-105",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-097",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-008",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-022",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-044",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-091",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-096",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-026",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-003",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-064",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-070",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-033",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-043",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-013",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-047",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-061",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-062",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-048",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-004",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-075",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-040",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-101",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-057",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-074",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-066",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-114",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-092",
+   "window": 4,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-039",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-102",
+   "window": 4,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-021",
+   "window": 1,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-006",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-080",
+   "window": 3,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-025",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-010",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-068",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-104",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-018",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-065",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-016",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-072",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-029",
+   "window": 1,
+   "threshold": 8,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-017",
+   "window": 1,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-005",
+   "window": 1,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-108",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-050",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-031",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-113",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-077",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-069",
+   "window": 3,
+   "threshold": 2,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-078",
+   "window": 3,
+   "threshold": 4,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-053",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-051",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-085",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-111",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-088",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-056",
+   "window": 2,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-086",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-109",
+   "window": 4,
+   "threshold": 6,
+   "exit_loss": 1,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-046",
+   "window": 2,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-034",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-116",
+   "window": 4,
+   "threshold": 8,
+   "exit_loss": 1,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-063",
+   "window": 3,
+   "threshold": 0,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-036",
+   "window": 2,
+   "threshold": 0,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-087",
+   "window": 3,
+   "threshold": 8,
+   "exit_loss": 3,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-011",
+   "window": 1,
+   "threshold": 2,
+   "exit_loss": 5,
+   "cooldown": 0
+  },
+  {
+   "id": "Q1-054",
+   "window": 2,
+   "threshold": 6,
+   "exit_loss": 5,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-106",
+   "window": 4,
+   "threshold": 4,
+   "exit_loss": 3,
+   "cooldown": 2
+  },
+  {
+   "id": "Q1-038",
+   "window": 2,
+   "threshold": 2,
+   "exit_loss": 1,
+   "cooldown": 2
+  }
+ ],
+ "runs": [
+  {
+   "stage": 0,
+   "shift": 6,
+   "scan": 4,
+   "first_seed": 1000,
+   "prior": {
+    "stable": 35.55,
+    "moving": 0,
+    "uniform": -20.85,
+    "pairs": -0.27,
+    "switch": 0.28
+   },
+   "scores": {
+    "Q1-060": {
+     "stable": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -0.32,
+      "worst": -12,
+      "worst_seed": 1047,
+      "active": 19,
+      "switches": 5,
+      "wins": 0,
+      "losses": 4
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "Q1-001": {
+     "stable": {
+      "avg": 35.55,
+      "worst": 33,
+      "worst_seed": 1041,
+      "active": 1000,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -16.99,
+      "worst": -39,
+      "worst_seed": 1003,
+      "active": 563,
+      "switches": 443,
+      "wins": 9,
+      "losses": 90
+     },
+     "pairs": {
+      "avg": -0.27,
+      "worst": -14,
+      "worst_seed": 1016,
+      "active": 2,
+      "switches": 4,
+      "wins": 0,
+      "losses": 2
+     },
+     "switch": {
+      "avg": 0.28,
+      "worst": -2,
+      "worst_seed": 1004,
+      "active": 500,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-100": {
+     "stable": {
+      "avg": 35.53,
+      "worst": 31,
+      "worst_seed": 1041,
+      "active": 999,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -5.76,
+      "worst": -28,
+      "worst_seed": 1011,
+      "active": 413,
+      "switches": 150,
+      "wins": 13,
+      "losses": 67
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": 0.26,
+      "worst": -3,
+      "worst_seed": 1041,
+      "active": 499,
+      "switches": 200,
+      "wins": 46,
+      "losses": 26
+     }
+    },
+    "Q1-107": {
+     "stable": {
+      "avg": 31.61,
+      "worst": 27,
+      "worst_seed": 1041,
+      "active": 899,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -2.76,
+      "worst": -27,
+      "worst_seed": 1039,
+      "active": 356,
+      "switches": 71,
+      "wins": 14,
+      "losses": 45
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -3.66,
+      "worst": -7,
+      "worst_seed": 1041,
+      "active": 399,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    },
+    "Q1-115": {
+     "stable": {
+      "avg": 27.63,
+      "worst": 23,
+      "worst_seed": 1041,
+      "active": 799,
+      "switches": 100,
+      "wins": 100,
+      "losses": 0
+     },
+     "moving": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "uniform": {
+      "avg": -1.51,
+      "worst": -13,
+      "worst_seed": 1024,
+      "active": 58,
+      "switches": 39,
+      "wins": 2,
+      "losses": 22
+     },
+     "pairs": {
+      "avg": 0,
+      "worst": 0,
+      "worst_seed": 1000,
+      "active": 0,
+      "switches": 0,
+      "wins": 0,
+      "losses": 0
+     },
+     "switch": {
+      "avg": -7.64,
+      "worst": -11,
+      "worst_seed": 1041,
+      "active": 299,
+      "switches": 200,
+      "wins": 0,
+      "losses": 100
+     }
+    }
+   },
+   "sha": "6917f16fdecca3efa09ee00a0de533561f4dc7f5",
+   "run": "52706875093",
+   "utc": "2026-12-30T07:54:27.541516+00:00",
+   "seconds": 0.133
+  }
+ ]
+}
