@@ -8,6 +8,7 @@ from statistics import mean
 from datetime import datetime, timezone
 import plan
 import cadence
+import groups
 
 CARDS = plan.build()
 KINDS = plan.kinds
@@ -138,7 +139,7 @@ def advance(state, mode):
     return result
 
 
-def status(state):
+def status(state,sections=None):
     runs = state['runs']
     last = runs[-1]
     n = sum(len(r['scores']) for r in runs if not r['stage'])
@@ -163,42 +164,13 @@ def status(state):
     if 'evolution' in state:
         import evolve
         rows = evolve.summary(state['evolution'])+rows
-    if 'transfer' in state:
-        import transfer
-        rows[5:5] = transfer.summary(state['transfer'])
-    if 'invent' in state:
-        import invent
-        rows[5:5] = invent.summary(state['invent'])
-    if 'adapt' in state:
-        import adapt
-        rows[5:5] = adapt.summary(state['adapt'])
-    if 'mine' in state:
-        import mine
-        rows[5:5] = mine.summary(state['mine'])
-    if 'tables' in state:
-        import tables
-        rows[5:5] = tables.summary(state['tables'])
-    if 'codec' in state:
-        import codec_lab
-        rows[5:5] = codec_lab.summary(state['codec'])
-    if 'arena' in state:
-        import arena
-        rows[5:5] = arena.summary(state['arena'])
-    if 'repair' in state:
-        import repair
-        rows[5:5] = repair.summary(state['repair'])
-    if 'active' in state:
-        import active_lab
-        rows[5:5] = active_lab.summary(state['active'])
-    if 'worlds' in state:
-        import worlds
-        rows[5:5] = worlds.summary(state['worlds'])
-    if 'recombine' in state:
-        import recombine
-        rows[5:5] = recombine.summary(state['recombine'])
-    if 'operators' in state:
-        import operators
-        rows[5:5] = operators.summary(state['operators'])
+    if sections is None:
+        held={key for name,record in state.get('health',{}).get('groups',{}).items()
+              if record['status']!='ok' for key in groups.GROUPS[name]}
+        sections=groups.render(state,[key for key in groups.ORDER if key not in held])
+    for key in groups.ORDER:
+        if key in sections: rows[5:5]=sections[key]
+    rows[5:5]=groups.summary(state)
     if 'cadence' in state:
         rows[5:5] = cadence.summary(state['cadence'])
     return '\n'.join(rows)+'\n'
@@ -233,36 +205,14 @@ def main(ledger,mode):
     event=os.getenv('GITHUB_EVENT_NAME','local')
     hour=os.getenv('BATCH_HOUR') or cadence.slot(datetime.now(timezone.utc))
     if not cadence.due(state,event,hour): return
+    sections,files=None,{}
     changed = drain(state,mode)
     if mode=='next' and len(state.get('q2',{}).get('checks',[]))==4:
         import evolve
         if evolve.tick(state,series,plan.engine['compare'],os.getenv('GITHUB_RUN_ID','local'),
                        int(os.getenv('GITHUB_RUN_NUMBER','0')),os.getenv('GITHUB_SHA','local')):
             state['evolution']['utc'] = datetime.now(timezone.utc).isoformat()
-            import transfer
-            transfer.tick(state)
-            import repair
-            repair.tick(state)
-            import invent
-            invent.tick(state)
-            import adapt
-            adapt.tick(state)
-            import mine
-            mine.tick(state)
-            import tables
-            tables.tick(state)
-            import codec_lab
-            codec_lab.tick(state)
-            import arena
-            arena.tick(state)
-            import active_lab
-            active_lab.tick(state)
-            import worlds
-            worlds.tick(state)
-            import recombine
-            recombine.tick(state)
-            import operators
-            operators.tick(state)
+            sections,files=groups.advance(state)
             cadence.record(state,event,hour)
             changed = True
     if not changed:
@@ -270,43 +220,14 @@ def main(ledger,mode):
         return
     root = Path('report')
     root.mkdir(exist_ok=False)
-    if 'transfer' in state:
-        import forge
-        release = Path('trial')
-        release.mkdir(exist_ok=False)
-        probe = state['transfer']['history'][-1]
-        if 'operators' in state:
-            import operators
-            operators.release(state['operators'],release)
-        if 'recombine' in state:
-            import recombine
-            recombine.release(state['recombine'],release)
-        if 'worlds' in state:
-            import worlds
-            worlds.release(state['worlds'],release)
-        if 'active' in state:
-            import active_lab
-            active_lab.release(state['active'],release)
-        if 'repair' in state:
-            import repair
-            repair.release(state['repair'],release)
-        if 'arena' in state:
-            import arena
-            arena.release(state['arena'],release)
-        if 'codec' in state:
-            import codec_lab
-            codec_lab.release(state['codec'],release)
-        if 'mine' in state:
-            import mine
-            mine.release(state['mine'],release)
-        forge.export(probe['expr'],release/'rule.py')
-        if state.get('adapt',{}).get('history') and state['adapt']['history'][-1]['passed']:
-            forge.export(state['adapt']['history'][-1]['selected'],release/'order_candidate.py')
-        if probe['failure']:
-            (release/'counterexample.json').write_text(json.dumps(probe['failure']),encoding='utf8')
+    release=Path('trial')
+    release.mkdir(exist_ok=False)
+    for name,content in files.items():
+        (release/name).write_bytes(content)
+    overview=status(state,sections)
     (root/'state.json').write_text(json.dumps(state,ensure_ascii=False,indent=1),encoding='utf8')
-    (root/'STATUS.md').write_text(status(state),encoding='utf8')
-    print(status(state)[:650])
+    (root/'STATUS.md').write_text(overview,encoding='utf8')
+    print(overview[:650])
 
 
 if __name__=='__main__':

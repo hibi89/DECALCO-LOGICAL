@@ -47,6 +47,7 @@ jobs:
           MODE: ${{ inputs.mode || 'next' }}
         run: |
           echo "base=$(git -C ledger rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          python -B research/queue/check_groups.py
           python -B research/queue/check_forge.py
           python -B research/queue/check_invent.py
           python -B research/queue/check_sequence.py
