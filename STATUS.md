@@ -1,16 +1,17 @@
 # DECALCO · 자율 연구 현황
 
-누적 12세대 · 부모 유지 1 · 실패 기반 7 · 무작위 4
-다음 13세대 · 고정 문서 이득 부족 · 교체 시작 / 훑기 길이 [4, 7] · 후보 24개 준비
-[최근 실행](https://github.com/hibi89/DECALCO-LOGICAL/actions/runs/52718159428) · 2026-12-30T09:09:02.436343+00:00 · [재생 정보](state.json) · [방법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)
+누적 16세대 · 부모 유지 3 · 실패 기반 7 · 무작위 6
+다음 17세대 · 급변 직전 진입 손해 · 교체 시작 / 훑기 길이 [6, 4] · 후보 24개 준비
+[최근 실행](https://github.com/hibi89/DECALCO-LOGICAL/actions/runs/52718267798) · 2026-12-30T09:09:46.084437+00:00 · [재생 정보](state.json) · [방법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)
 ## Q4 · 규칙 합성과 다른 문제로의 이식
 
-최근 규칙 `["unless", ["xor", ["xor", "dense", "pair"], ["xor", "recent", "near"]], ["unless", "hot", ["unless", "pair", "hot"]]]`
+최근 규칙 `["or", ["or", ["or", "return", "hot"], ["unless", "pair", "return"]], ["xor", "pair", "quiet"]]`
 
 문서 보관에서 정한 규칙을 바꾸지 않고 작업 순서와 격자 방문 기록에 적용했다. 아래는 기존 방식 복귀 전 순절감 합계다. 문서와 격자는 읽기, 작업은 준비 횟수다. 서로 다른 열은 합산하지 않는다.
 
 |실험|선정 방식|문서 12건|작업 12건|격자 4건|이번 추가 탐색|
 |---|---|---|---|---|---|
+|2|random|-8|-2|26|random|
 |1|random|8|-56|-14|없음|
 
 다음 추가 탐색은 random · [도구와 사용법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue) · 실사용 전 새 목록으로 확인 필요
@@ -20,6 +21,10 @@
 
 |세대|이전 약점|부모|실패 기반|무작위|다음 부모|
 |---|---|---|---|---|---|
+|16|급변 직전 진입 손해|-4.29|-8.0|-3.93|random|
+|15|고정 문서 이득 부족|-8.0|-8.0|-3.89|random|
+|14|고정 문서 이득 부족|-8.0|-8.0|-8.0|parent|
+|13|고정 문서 이득 부족|-8.0|-8.0|-8.0|parent|
 |12|균등 요청 오진입|-8.0|-8.0|-8.0|random|
 |11|균등 요청 오진입|-3.13|-0.13|-7.47|guided|
 |10|급변 직전 진입 손해|-3.52|-3.52|-3.15|random|
