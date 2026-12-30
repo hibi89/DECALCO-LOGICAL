@@ -171,6 +171,9 @@ def status(state):
     if 'adapt' in state:
         import adapt
         rows[5:5] = adapt.summary(state['adapt'])
+    if 'mine' in state:
+        import mine
+        rows[5:5] = mine.summary(state['mine'])
     return '\n'.join(rows)+'\n'
 
 
@@ -212,6 +215,8 @@ def main(ledger,mode):
             invent.tick(state)
             import adapt
             adapt.tick(state)
+            import mine
+            mine.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -223,6 +228,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'mine' in state:
+            import mine
+            mine.release(state['mine'],release)
         forge.export(probe['expr'],release/'rule.py')
         if state.get('adapt',{}).get('history') and state['adapt']['history'][-1]['passed']:
             forge.export(state['adapt']['history'][-1]['selected'],release/'order_candidate.py')

@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[071 · 숫자 열 자동 탐색과 정수열 압축](experiments/071/) · [독립 파이썬 도구](research/queue/sequence.py)
+
 [Forge 독립 실험 도구](research/queue/QUICKSTART.md) · [069 규칙 이식과 실제 변경 순서 시험](experiments/069/)
 
 [연구 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md) · [실험 대기열](research/queue/) · [예약 실행 기록](https://github.com/hibi89/DECALCO-LOGICAL/actions/workflows/research.yml)
