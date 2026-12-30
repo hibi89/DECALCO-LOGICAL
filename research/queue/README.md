@@ -20,6 +20,8 @@
 
 최근 8회 자료를 invent.history에 보관한다. check_invent.py에서 별도 모의 자료를 넣어 인계 경로를 검증한다. 이는 실제로 새 절차가 승리했다는 증거가 아니다. 탐색은 정의된 문법과 세 문제에 한정된다.
 
+실행 페이지에서 experimental-rule을 내려받아 압축을 풀고, 저장소 루트에서 `git fetch origin research-state` 후 `python -B research/queue/replay_release.py 결과커밋 압축을푼폴더`로 대조한다. 결과 커밋은 research-state에서 해당 실행 번호를 담은 커밋이다. 내려받은 파이썬 코드를 실행하지 않고 원본과 비교하며 28개 이식 사례와 Q5 평가를 다시 계산한다. 첫 실행 52718852262의 결과 커밋은 1619ebf다. Python 3.11과 3.12의 부동소수점 합산 차이가 관찰되어 첫 판은 보정 합산으로 재생하고 판본 2부터는 분수로 평균을 계산한 뒤 저장할 때 변환한다.
+
 ### Q4 · 규칙 합성, 이식, 탐색 방법 평가
 
 [실행 방법](QUICKSTART.md) · [계산 코드](forge.py) · [생성기 대조](transfer.py) · [실험 069](../../experiments/069/)

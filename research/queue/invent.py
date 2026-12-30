@@ -1,5 +1,6 @@
 """Q5. Breed generators, not just individual admission rules. No eval or source execution."""
 import json
+from fractions import Fraction
 import random
 import forge
 import transfer
@@ -62,8 +63,8 @@ def pool(recipe,source,seed):
 
 def criterion(stats):
     # Equal vote per domain, then worst fraction of harmed cases. Never add unlike units.
-    margins = [(r['wins']-r['losses'])/len(r['values']) for r in stats.values()]
-    return [min(margins),sum(margins)/len(margins),
+    margins = [Fraction(r['wins']-r['losses'],len(r['values'])) for r in stats.values()]
+    return [float(min(margins)),float(sum(margins)/len(margins)),
             -max(r['losses']/len(r['values']) for r in stats.values())]
 
 
@@ -133,7 +134,7 @@ def advance(book,source,env):
                    and metric(c['proposal'])[0]>=0 and metric(c['proposal'])[1]>0
                    for c in checks))
     book['incumbent'] = proposal if promote else incumbent
-    entry = dict(n=n,source=src,seed=seed,env=env,other=other,recipes=recipes,rounds=rounds,
+    entry = dict(n=n,metric_version=2,source=src,seed=seed,env=env,other=other,recipes=recipes,rounds=rounds,
                  proposal=proposal,checks=checks,promote=promote)
     book['total'] = n
     book['promotions'] += int(promote)

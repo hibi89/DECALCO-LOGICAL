@@ -6,6 +6,8 @@ import transfer
 
 
 def check():
+    rates = [dict(wins=w,losses=l,values=[0]*12) for w,l in [(9,0),(0,8),(0,1)]]
+    assert invent.criterion(dict(enumerate(rates)))[1]==0
     source = {'expr':['or','quiet','recent'],'rival':['xor','near','burst'],'failure':None}
     book = {'total':0,'history':[],'promotions':0}
     entry = invent.advance(book,source,[4,7])
