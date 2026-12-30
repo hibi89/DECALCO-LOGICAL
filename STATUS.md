@@ -1,65 +1,65 @@
 # DECALCO · 자율 연구 현황
 
-누적 44세대 · 부모 유지 10 · 실패 기반 18 · 무작위 16
-다음 45세대 · 고정 문서 이득 부족 · 교체 시작 / 훑기 길이 [4, 5] · 후보 24개 준비
-[최근 실행](https://github.com/hibi89/DECALCO-LOGICAL/actions/runs/52723061595) · 2026-12-30T09:39:36.058171+00:00 · [재생 정보](state.json) · [방법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)
+누적 48세대 · 부모 유지 10 · 실패 기반 20 · 무작위 18
+다음 49세대 · 고정 문서 이득 부족 · 교체 시작 / 훑기 길이 [4, 1] · 후보 24개 준비
+[최근 실행](https://github.com/hibi89/DECALCO-LOGICAL/actions/runs/52724207174) · 2026-12-30T09:47:05.000766+00:00 · [재생 정보](state.json) · [방법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)
 ## Q9 · 식을 활용한 CSV 원본 복원
 
-누적 8회 중 3회 크기 비교 통과. 기준은 원본 zlib, 열 단위 zlib, XZ다. 모든 평가는 원본 바이트와 대조한다.
+누적 12회 중 4회 크기 비교 통과. 기준은 원본 zlib, 열 단위 zlib, XZ다. 모든 평가는 원본 바이트와 대조한다.
 
 |표|열 단위 B|식 적용 후 B|XZ B|판정|
 |---|---|---|---|---|
-|experiments/016/subsets.csv|—|—|—|조건 밖|
-|experiments/011/results.csv|511|511|712|보류|
-|experiments/049/cost.csv|1871|1871|1716|보류|
-|experiments/040/compare.csv|3886|2116|6004|통과|
+|experiments/053/results.csv|3376|3173|3096|보류|
+|experiments/012/check.csv|2190|573|2772|통과|
+|experiments/063/counterexamples.csv|1731|1731|7680|보류|
+|experiments/015/strategies.csv|581|581|660|보류|
 
 
 ## Q8 · 표에서 입력 열과 설명할 열을 함께 고르기
 
-누적 표 12개 · 질문 57개 · 뒤 구간 정확 일치 10개
+누적 표 16개 · 질문 83개 · 뒤 구간 정확 일치 15개
 표 안에서 발견한 관계다. 파생 열의 정의나 중복 기록일 수 있다. 원인이나 보편 공식을 확인한 결과는 아니다.
 
-- experiments/016/subsets.csv · 채택 보류
-- experiments/011/results.csv · predicted = -1 + 2×height + width×height / last_left = -1 + 2×height + width×height
-- experiments/049/cost.csv · 채택 보류
-- experiments/040/compare.csv · up = -1 + 2×height + width×height / east = -1 + 2×width + width×height
+- experiments/053/results.csv · saved = 0 + base − minimum_reads
+- experiments/012/check.csv · predicted = 0 + 2×height + index + width×height / observed = 0 + 2×height + index + width×height
+- experiments/063/counterexamples.csv · 채택 보류
+- experiments/015/strategies.csv · baseline = -1 + 2×h + w×h / saved = 0 + baseline − visits
 
 
 ## Q7 · 공개 실험 자료의 정수열 압축
 
-후보 열 184개 · 누적 질문 16개 · 두 평가를 통과한 사례 2개
+후보 열 184개 · 누적 질문 20개 · 두 평가를 통과한 사례 2개
 기준은 이진 원본·1차·2차 차분·십진 문자열·간격의 약수를 각각 zlib로 압축한 최소 크기다. 음수면 더 작은 대안을 쓴다. 숫자만 복원하며 CSV 형식은 대상에서 제외한다.
 
 |원본|다른 실험|차분 간격|원본 뒷부분 절감 B|다른 열 뒷부분 절감 B|
 |---|---|---|---|---|
-|014/paired.csv#finish|058/summary.csv#minimum|[4]|136|39|
-|054/results.csv#base|051/observed.csv#win|[8]|-18|-71|
-|049/cost.csv#long|058/omissions.csv#x|[10]|-22|-340|
-|014/paired.csv#delay|058/omissions.csv#visits_or_lower|[4]|42|592|
+|053/results.csv#minimum_reads|014/paired.csv#finish|[4]|-8|136|
+|053/results.csv#cold_marks|063/counterexamples.csv#y|[8]|-75|-12|
+|054/results.csv#reads|058/summary.csv#k|[4]|-16|-3|
+|049/cost.csv#lru|055/out.csv#w|[5]|8|-35|
 
 
 ## Q6 · 작업 순서로 옮긴 규칙과 단순한 방법의 비교
 
-누적 5회 중 0회 통과. 이번 회차는 보류다.
+누적 6회 중 0회 통과. 이번 회차는 보류다.
 입력 순서 대비 준비 횟수 순절감 합계다. 각 방식에 사례당 추가 비용 1회를 부과했다.
 
 |검증 12건씩|그대로 이식|작업용 변형|같은 유형 우선|
 |---|---|---|---|
-|새 시드|-39|11|18|
-|묶음 확대와 선행 조건 변경|-64|19|26|
+|새 시드|-50|36|53|
+|묶음 확대와 선행 조건 변경|-74|41|66|
 
 
 ## Q5 · 규칙을 만드는 절차의 실험
 
-누적 7회 · 새 절차 채택 0회 · 최근 판정 기존 유지
+누적 8회 · 새 절차 채택 0회 · 최근 판정 기존 유지
 
-이번 제안 `["choose", ["unless", "locality", "atom"], "fresh"]`
+이번 제안 `["choose", ["and", "winner", "fresh"], "fresh"]`
 
 |새 평가|기존 절차|제안 절차|무작위|
 |---|---|---|---|
-|[7, 8]|9승 3패 / 6승 4패 / 4승 0패|7승 4패 / 5승 6패 / 4승 0패|9승 3패 / 4승 6패 / 1승 2패|
-|[8, 2]|8승 4패 / 9승 2패 / 4승 0패|8승 3패 / 7승 2패 / 4승 0패|8승 4패 / 5승 6패 / 4승 0패|
+|[4, 5]|5승 6패 / 4승 7패 / 4승 0패|5승 7패 / 10승 1패 / 4승 0패|4승 8패 / 4승 6패 / 4승 0패|
+|[5, 4]|6승 5패 / 3승 8패 / 4승 0패|5승 6패 / 4승 6패 / 4승 0패|7승 5패 / 9승 3패 / 4승 0패|
 
 각 칸은 문서 12건 / 작업 12건 / 격자 4건 순서다. 나머지는 동점이다.
 이번에는 Q4 추가 후보 전달 없음
@@ -67,12 +67,13 @@
 
 ## Q4 · 규칙 합성과 다른 문제로의 이식
 
-최근 규칙 `["unless", "dense", "hot"]`
+최근 규칙 `["xor", "dense", ["unless", ["or", "recent", "burst"], ["or", "return", "burst"]]]`
 
 문서 보관에서 정한 규칙을 바꾸지 않고 작업 순서와 격자 방문 기록에 적용했다. 아래는 기존 방식 복귀 전 순절감 합계다. 문서와 격자는 읽기, 작업은 준비 횟수다. 서로 다른 열은 합산하지 않는다.
 
 |실험|선정 방식|문서 12건|작업 12건|격자 4건|이번 추가 탐색|
 |---|---|---|---|---|---|
+|10|mutate|1|-61|-16|mutate|
 |9|bonus|-30|-48|16|mutate|
 |8|mutate|-6|9|15|mutate|
 |7|cross|-4|-6|0|mutate|
@@ -80,7 +81,6 @@
 |5|cross|45|5|-13|mutate|
 |4|mutate|17|-49|0|random|
 |3|mutate|20|-2|20|random|
-|2|random|-8|-2|26|random|
 
 다음 추가 탐색은 mutate · [도구와 사용법](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue) · 실사용 전 새 목록으로 확인 필요
 
@@ -89,6 +89,10 @@
 
 |세대|이전 약점|부모|실패 기반|무작위|다음 부모|
 |---|---|---|---|---|---|
+|48|고정 문서 이득 부족|-8.0|-4.57|-4.57|guided|
+|47|고정 문서 이득 부족|-8.0|-7.5|-5.12|random|
+|46|급변 직전 진입 손해|-8.95|-8.0|-8.0|guided|
+|45|고정 문서 이득 부족|-8.0|-8.0|-7.34|random|
 |44|고정 문서 이득 부족|-8.0|-8.0|-8.0|parent|
 |43|급변 직전 진입 손해|-10.45|-8.0|-8.0|guided|
 |42|급변 직전 진입 손해|-12.85|-7.92|-4.54|random|
@@ -101,10 +105,6 @@
 |35|급변 직전 진입 손해|-4.14|-4.14|-8.0|parent|
 |34|급변 직전 진입 손해|-3.89|-3.89|-8.0|parent|
 |33|급변 직전 진입 손해|-8.0|-8.0|-4.06|random|
-|32|급변 직전 진입 손해|-3.65|-3.65|-7.55|guided|
-|31|급변 직전 진입 손해|-2.35|-2.35|-3.7|parent|
-|30|고정 문서 이득 부족|-6.54|-2.44|-8.0|guided|
-|29|급변 직전 진입 손해|-8.83|-7.68|-6.75|random|
 
 ---
 
