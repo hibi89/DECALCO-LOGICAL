@@ -2,7 +2,7 @@ name: Decalco research
 on:
   push:
     branches: [main]
-    paths: ['research/queue/*.py', 'experiments/068/forward.py']
+    paths: ['research/queue/*.py', 'research/queue/*.tpl', 'experiments/068/forward.py']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -47,6 +47,7 @@ jobs:
           python -B research/queue/check_sequence.py
           timeout 600 python -B research/queue/run.py ledger "$MODE"
           if test -f report/STATUS.md; then
+            python -B research/queue/check_relation.py --export trial/grid_rule.py --html trial/grid.html
             cat report/STATUS.md >> "$GITHUB_STEP_SUMMARY"
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else

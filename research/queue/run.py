@@ -174,6 +174,9 @@ def status(state):
     if 'mine' in state:
         import mine
         rows[5:5] = mine.summary(state['mine'])
+    if 'tables' in state:
+        import tables
+        rows[5:5] = tables.summary(state['tables'])
     return '\n'.join(rows)+'\n'
 
 
@@ -217,6 +220,8 @@ def main(ledger,mode):
             adapt.tick(state)
             import mine
             mine.tick(state)
+            import tables
+            tables.tick(state)
             changed = True
     if not changed:
         print('No pending work')
