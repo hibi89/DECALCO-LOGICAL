@@ -186,6 +186,9 @@ def status(state):
     if 'repair' in state:
         import repair
         rows[5:5] = repair.summary(state['repair'])
+    if 'active' in state:
+        import active_lab
+        rows[5:5] = active_lab.summary(state['active'])
     return '\n'.join(rows)+'\n'
 
 
@@ -237,6 +240,8 @@ def main(ledger,mode):
             codec_lab.tick(state)
             import arena
             arena.tick(state)
+            import active_lab
+            active_lab.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -248,6 +253,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'active' in state:
+            import active_lab
+            active_lab.release(state['active'],release)
         if 'repair' in state:
             import repair
             repair.release(state['repair'],release)
