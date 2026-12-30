@@ -42,7 +42,8 @@ def measure(deltas, card):
             start = i+1
             ready = start+card['cooldown']
             count += 1
-        elif not active and i >= ready and sum(deltas[max(start,i+1-card['window']):i+1]) > card['threshold']:
+        elif (not active and i >= ready and sum(deltas[max(start,i+1-card['window']):i+1]) > card['threshold']
+              and all(i >= j and deltas[i-j] >= card['floor'] for j in range(card.get('streak',0)))):
             active = True
             count += 1
     net = total-4*count
@@ -93,6 +94,19 @@ def freeze(scores):
     return sorted(active,key=lambda k:sum(v['avg'] for v in scores[k].values()),reverse=True)[:3], '기각 원인 조사용'
 
 
+def offspring(parents):
+    rng = plan.random.Random(87069)
+    children = []
+    for parent in parents:
+        directed = [(2,2),(2,3)]
+        other = [(s,f) for s in (1,2,3,4) for f in (1,2,3,4) if (s,f) not in directed]
+        for group,settings in [('D',directed),('R',rng.sample(other,2))]:
+            for n,(streak,floor) in enumerate(settings):
+                children.append(dict(parent,id=parent['id']+'-'+group+str(n+1),
+                                     streak=streak,floor=floor))
+    return children
+
+
 def advance(state, mode):
     runs = state['runs']
     scores = {k:v for r in runs if r['stage']==0 for k,v in r['scores'].items()}
@@ -111,6 +125,9 @@ def advance(state, mode):
             print('EMPTY: refill requested')
             return None
         todo = [c for c in CARDS if c['id'] in state['frozen']]
+        if 'variants' not in state:
+            state['variants'] = offspring(todo)
+        todo += state['variants']
     result = evaluate(todo,stage)
     if not stage:
         scores.update(result['scores'])
@@ -132,7 +149,7 @@ def status(state):
             '보충 필요' if left<=2 else '대기열 진행 중','',
             state.get('role','탐색 중')+' '+', '.join(state.get('frozen',[])),
             '', '합성 입력 100개씩 다섯 조건. LRU 대비 평균 순절감 횟수이며 음수는 손해다. 전환당 4회 차감, 계산 시간과 메모리는 미반영. 자동 채택 없음.',
-            '', '각 시험에서 가장 나쁜 단일 사례와 시드는 [전체 결과](state.json)에 기록한다. [코드와 운영 설명](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)','','|단계|시드 시작|교체 시작 / 훑기 길이|후보|고정|교체|균등|쌍|급변|최악|','|---|---|---|---|---|---|---|---|---|---|']
+            '', 'D는 연속 이득을 요구한 변형, R은 무작위 대조군이다. [전체 결과](state.json) · [코드와 운영 설명](https://github.com/hibi89/DECALCO-LOGICAL/tree/main/research/queue)','','|단계|시드 시작|교체 시작 / 훑기 길이|후보|고정|교체|균등|쌍|급변|최악|','|---|---|---|---|---|---|---|---|---|---|']
     for r in runs:
         for k,x in r['scores'].items():
             if not r['stage'] and n==120 and k not in state['frozen']:

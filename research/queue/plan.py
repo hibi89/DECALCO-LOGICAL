@@ -45,7 +45,9 @@ def simulate(deltas, card):
         elif not active:
             if wait:
                 wait -= 1
-            elif sum(recent) > card["threshold"]:
+            elif (sum(recent) > card["threshold"] and
+                  all(x >= card.get("floor", -100) for x in
+                      deltas[i+1-card.get("streak", 1):i+1]) and i+1 >= card.get("streak",1)):
                 active = True
                 total -= 4
     return total, used

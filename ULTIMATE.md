@@ -1,6 +1,6 @@
 # DECALCO-LOGICAL · 완성 장면에서 내려온 설계 2.1
 
-[연구 대기열 설계와 Q1 예비 시험](research/queue/) · 예약 미가동
+[연구 대기열과 Q1 시험](research/queue/) · [실험 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)
 
 2026-12-30 · [문서 보관 MVP](prototypes/loop/)에서 요청 입력부터 규칙 추출과 다른 입력 재생까지 연결했다. [068](experiments/068/)의 급변 시험에서 긴 이력을 쓰는 전환 방식이 100번 모두 져서, 다음 검증은 진입과 복귀 조건을 분리한다.
 
