@@ -165,6 +165,9 @@ def status(state):
     if 'transfer' in state:
         import transfer
         rows[5:5] = transfer.summary(state['transfer'])
+    if 'invent' in state:
+        import invent
+        rows[5:5] = invent.summary(state['invent'])
     return '\n'.join(rows)+'\n'
 
 
@@ -202,6 +205,8 @@ def main(ledger,mode):
             state['evolution']['utc'] = datetime.now(timezone.utc).isoformat()
             import transfer
             transfer.tick(state)
+            import invent
+            invent.tick(state)
             changed = True
     if not changed:
         print('No pending work')

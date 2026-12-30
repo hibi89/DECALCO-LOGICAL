@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL · 완성 장면에서 내려온 설계 2.1
 
+2026-12-30 · [Q5](research/queue/)에서 후보를 만드는 절차 자체를 변형하고, 같은 평가 횟수를 부여한 대조군과 경쟁시킨다. 판정은 연구용이며 기존 방법에 대한 일반적 우위와 실사용 성능은 아직 확인되지 않았다.
+
 2026-12-30 · [Forge](research/queue/QUICKSTART.md)에서 문서에 맞춰 선택한 규칙을 작업 순서와 격자 방문 기록에 이식했다. [069](experiments/069/)에서 코드 변경 이력의 앞뒤 구간 손익이 모두 뒤집혔다. 후보 선정과 사용자의 결정을 분리하고, 실제 문서 요청과 변경 기록의 차이를 검증 과제로 남긴다.
 
 [연구 대기열과 Q1 시험](research/queue/) · [실험 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)
