@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['research/queue/*.py', 'research/queue/*.pyw', 'research/queue/LAB.md', 'research/queue/*.tpl', 'experiments/068/forward.py']
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -34,11 +34,16 @@ jobs:
           ref: research-state
           path: ledger
           persist-credentials: false
+      - id: cadence
+        run: python3 -I -B research/queue/cadence.py ledger
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        if: steps.cadence.outputs.ready == 'true'
         with:
           python-version: '3.12'
       - id: lab
+        if: steps.cadence.outputs.ready == 'true'
         env:
+          BATCH_HOUR: ${{ steps.cadence.outputs.hour }}
           MODE: ${{ inputs.mode || 'next' }}
         run: |
           echo "base=$(git -C ledger rev-parse HEAD)" >> "$GITHUB_OUTPUT"

@@ -7,6 +7,7 @@ from pathlib import Path
 from statistics import mean
 from datetime import datetime, timezone
 import plan
+import cadence
 
 CARDS = plan.build()
 KINDS = plan.kinds
@@ -195,6 +196,8 @@ def status(state):
     if 'recombine' in state:
         import recombine
         rows[5:5] = recombine.summary(state['recombine'])
+    if 'cadence' in state:
+        rows[5:5] = cadence.summary(state['cadence'])
     return '\n'.join(rows)+'\n'
 
 
@@ -224,6 +227,9 @@ def main(ledger,mode):
     state = json.loads(path.read_text(encoding='utf8')) if path.exists() else dict(version=1,cards=CARDS,runs=[])
     if state['version']!=1 or state['cards']!=CARDS or mode not in ('pilot','next'):
         raise ValueError('queue version or mode mismatch')
+    event=os.getenv('GITHUB_EVENT_NAME','local')
+    hour=os.getenv('BATCH_HOUR') or cadence.slot(datetime.now(timezone.utc))
+    if not cadence.due(state,event,hour): return
     changed = drain(state,mode)
     if mode=='next' and len(state.get('q2',{}).get('checks',[]))==4:
         import evolve
@@ -252,6 +258,7 @@ def main(ledger,mode):
             worlds.tick(state)
             import recombine
             recombine.tick(state)
+            cadence.record(state,event,hour)
             changed = True
     if not changed:
         print('No pending work')
