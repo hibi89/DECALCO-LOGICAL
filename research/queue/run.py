@@ -180,6 +180,9 @@ def status(state):
     if 'codec' in state:
         import codec_lab
         rows[5:5] = codec_lab.summary(state['codec'])
+    if 'arena' in state:
+        import arena
+        rows[5:5] = arena.summary(state['arena'])
     return '\n'.join(rows)+'\n'
 
 
@@ -227,6 +230,8 @@ def main(ledger,mode):
             tables.tick(state)
             import codec_lab
             codec_lab.tick(state)
+            import arena
+            arena.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -238,6 +243,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'arena' in state:
+            import arena
+            arena.release(state['arena'],release)
         if 'codec' in state:
             import codec_lab
             codec_lab.release(state['codec'],release)

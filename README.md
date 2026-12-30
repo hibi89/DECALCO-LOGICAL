@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[074 · 탐색 절차를 만드는 실험](experiments/074/)
+
 [073 · 수식으로 CSV를 압축하고 복원하기](experiments/073/)
 
 [072 · 격자 식 재발견과 보류 조건](experiments/072/)

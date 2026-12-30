@@ -37,5 +37,13 @@ def check(policy):
 
 if __name__=='__main__':
     lock=league.FOLDER/'locked.json'
-    policy=json.loads(lock.read_text())['policy'] if lock.exists() else league.propose(random.Random(74032),[])
+    policy=json.loads(lock.read_text())['policy']
     check(policy)
+    report=json.loads((league.FOLDER/'holdout.json').read_text())
+    assert league.summary(report['rows'])==report['summary']
+    for row in report['rows'].values():
+        for method in ('fixed','random','q7','evolved'):
+            item=row['report'][method]
+            assert len(item['tried'])==len(item['sizes'])==12
+            assert item['size']==min(item['sizes'])
+            assert item['winner']==item['tried'][item['sizes'].index(item['size'])]
