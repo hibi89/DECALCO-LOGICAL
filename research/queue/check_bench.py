@@ -1,0 +1,78 @@
+"""Check the actual deliverable in a clean directory with no source checkout on sys.path."""
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import zipfile
+import package_lab
+
+CHECK = """
+import sys, json, time, subprocess
+from pathlib import Path
+sys.path.insert(0,str(Path.cwd()))
+import bench, run_lab, forge
+def run(*args):
+    return subprocess.run([sys.executable,'-B','-X','utf8',*args],check=True,capture_output=True)
+for d in bench.LABELS:
+    r=bench.conduct(d,*run_lab.samples(d),0,87)
+    print(d,r['score']['accepted'],r['score']['base'],r['score']['trial'],flush=True)
+    if d in ('cache','table','sequence','formula'): assert r['score']['accepted']
+    if r['score']['accepted']:
+        tool=Path('export_'+d+'.py')
+        bench.save(r,tool)
+        try: bench.save(r,tool)
+        except ValueError: pass
+        else: raise AssertionError('overwrote tool')
+        if d in ('table','sequence'):
+            src=run_lab.samples(d)[1]
+            dest=Path('out'+src.suffix)
+            run('-I',tool,'pack',src,d+'.bin')
+            run('-I',tool,'unpack',d+'.bin',dest)
+            if d=='table': assert src.read_bytes()==dest.read_bytes()
+            else: assert json.loads(src.read_bytes())==json.loads(dest.read_bytes())
+        if d=='formula':
+            print(r['score']['rule'])
+            run('-I',tool,'examples/row.json')
+run('run_lab.py','cache','--test','examples/loss.json','--record','loss.json')
+old=json.loads(Path('loss.json').read_bytes())
+assert old['evidence']['result']['saving']<0
+run('run_lab.py','cache','--feedback','loss.json','--record','repair.json','--export','repair.py')
+new=json.loads(Path('repair.json').read_bytes())
+assert len(new['prior_savings'])==2 and min(new['prior_savings'])>=0
+assert forge.replay(new['evidence'])['saving']>0
+print('feedback',new['prior_savings'],new['score'])
+run('-I','repair.py','examples/cache.json','--record','proof.json')
+train,test=run_lab.samples('cache')
+try: bench.conduct('cache',train,Path('examples/loss.json'),3,87,Path('loss.json'))
+except ValueError: pass
+else: raise AssertionError('reused loss')
+old['evidence']['result']['saving']-=1
+Path('bad.json').write_text(json.dumps(old))
+try: bench.conduct('cache',train,test,0,87,Path('bad.json'))
+except ValueError: pass
+else: raise AssertionError('bad proof')
+if '--ui' in sys.argv:
+    import tkinter as tk,runpy
+    root=tk.Tk()
+    root.withdraw()
+    studio=runpy.run_path('studio.pyw')['Studio'](root)
+    for d in bench.LABELS:
+        studio.select(d)
+        studio.run()
+        while studio.busy:
+            root.update()
+            time.sleep(.01)
+        assert studio.report['domain']==d and studio.record['state']=='normal'
+        assert (studio.export['state']=='normal')==studio.report['score']['accepted']
+    root.destroy()
+    print('hidden UI passed')
+"""
+
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as td:
+        temp=Path(td)
+        out=Path(sys.argv[sys.argv.index('--deliver')+1]) if '--deliver' in sys.argv else temp/'Lab'
+        with zipfile.ZipFile(package_lab.archive(package_lab.build(out))) as z:
+            z.extractall(temp/'clean')
+        subprocess.run([sys.executable,'-I','-B','-X','utf8','-c',CHECK,*sys.argv[1:]],
+                       cwd=temp/'clean'/out.name,check=True,timeout=110)

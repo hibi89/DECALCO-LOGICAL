@@ -2,7 +2,7 @@ name: Decalco research
 on:
   push:
     branches: [main]
-    paths: ['research/queue/*.py', 'research/queue/*.tpl', 'experiments/068/forward.py']
+    paths: ['research/queue/*.py', 'research/queue/*.pyw', 'research/queue/LAB.md', 'research/queue/*.tpl', 'experiments/068/forward.py']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -47,6 +47,7 @@ jobs:
           python -B research/queue/check_sequence.py
           python -B research/queue/check_codec.py
           python -B research/queue/check_strategy.py
+          python -B research/queue/check_bench.py --deliver Decalco-Lab
           timeout 600 python -B research/queue/run.py ledger "$MODE"
           if test -f report/STATUS.md; then
             python -B research/queue/check_relation.py --export trial/grid_rule.py --html trial/grid.html
@@ -55,6 +56,13 @@ jobs:
           else
             echo 'No new records. See logs for replay or empty queue.' >> "$GITHUB_STEP_SUMMARY"
           fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: github.event_name != 'schedule'
+        with:
+          name: Decalco-Lab
+          path: Decalco-Lab.zip
+          retention-days: 2
+          if-no-files-found: error
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: steps.lab.outputs.changed == 'true'
         with:

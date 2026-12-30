@@ -183,6 +183,9 @@ def status(state):
     if 'arena' in state:
         import arena
         rows[5:5] = arena.summary(state['arena'])
+    if 'repair' in state:
+        import repair
+        rows[5:5] = repair.summary(state['repair'])
     return '\n'.join(rows)+'\n'
 
 
@@ -220,6 +223,8 @@ def main(ledger,mode):
             state['evolution']['utc'] = datetime.now(timezone.utc).isoformat()
             import transfer
             transfer.tick(state)
+            import repair
+            repair.tick(state)
             import invent
             invent.tick(state)
             import adapt
@@ -243,6 +248,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'repair' in state:
+            import repair
+            repair.release(state['repair'],release)
         if 'arena' in state:
             import arena
             arena.release(state['arena'],release)
