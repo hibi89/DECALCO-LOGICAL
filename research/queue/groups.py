@@ -14,18 +14,20 @@ GROUPS={
     'search':('arena',),
     'routes':('active',),
     'tasks':('worlds','recombine','operators'),
+    'allocation':('allocator',),
 }
-LABELS=dict(rules='Q4·5·6·11·16·17·18',series='Q7',tables='Q8·9',search='Q10',routes='Q12',tasks='Q13·14·15')
+LABELS=dict(rules='Q4·5·6·11·16·17·18',series='Q7',tables='Q8·9',search='Q10',routes='Q12',tasks='Q13·14·15',allocation='Q19')
 FILES={
     'rules':{'rule.py','counterexample.json','order_candidate.py','loss-record.json','online-replay.json'},
     'series':{'series_tool.py'},
     'tables':{'table_candidate.py'},
     'search':{'accepted_search.py','experimental_search.py'},
     'routes':{'route_adviser.py'},
+    'allocation':{'allocation.json','research_candidate.py'},
     'tasks':{'operation-replay.json','learned_priority.py','window_planner.py',
              'window_plan.json','plan-replay.json','task_planner.py'},
 }
-ORDER=('transfer','invent','adapt','mine','tables','codec','arena','repair','active','worlds','recombine','operators','pairs','online','reuse')
+ORDER=('transfer','invent','adapt','mine','tables','codec','arena','repair','active','worlds','recombine','operators','pairs','online','reuse','allocator')
 MODULES=dict(active='active_lab',codec='codec_lab',pairs='interactions')
 TIMEOUT=60
 

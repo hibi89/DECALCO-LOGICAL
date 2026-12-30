@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[083 · 실험 방식 배정](experiments/083/) · [084 · 공개 기록에 이식](experiments/084/) · [실험실 v6 · 텍스트 한 파일로 시험](research/queue/LAB.md)
+
 [082 · 같은 판단을 다시 계산하지 않으면](experiments/082/) · [피터의 실험실 v5 · 번호 검산](research/queue/LAB.md)
 
 [081 · 미래를 보지 않고 두 결정을 연결하면](experiments/081/) · [연구 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)

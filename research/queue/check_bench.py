@@ -11,8 +11,34 @@ import sys, json, time, subprocess
 from pathlib import Path
 sys.path.insert(0,str(Path.cwd()))
 import bench, run_lab, forge
+import trace_lab
 def run(*args):
     return subprocess.run([sys.executable,'-B','-X','utf8',*args],check=True,capture_output=True)
+g=json.loads(Path('examples/history.json').read_bytes())
+trace=trace_lab.research(g,8,1)
+assert trace['rows']['learn']['realized']==47
+assert trace['rows']['uniform']['test']==48 and not trace['rows']['uniform']['accepted']
+Path('numbered-trace.json').write_text(json.dumps(trace))
+run('trace_lab.py','numbered-trace.json','--replay','--export','trace-tool.py')
+last=trace_lab.split(g,8,1)[2]['items']
+Path('held.txt').write_text(chr(10).join(map(str,last)))
+observed=json.loads(run('-I','trace-tool.py','held.txt').stdout)
+assert observed['cost']==132 and observed['processed']==184 and observed['chosen']=='rule'
+for opt,v,reason in [('--capacity','4','outside_capacity'),('--fee','2','over_budget')]:
+    report=json.loads(run('-I','trace-tool.py','held.txt',opt,v).stdout)
+    assert report['chosen']=='LRU' and report['reason']==reason and report['trial'] is None
+Path('short.txt').write_text(chr(10).join(['HIDDEN_NAME']*20))
+assert json.loads(run('-I','trace-tool.py','short.txt').stdout)['reason']=='no_saving'
+run('trace_lab.py','short.txt','--record','short.json')
+assert 'HIDDEN_NAME' not in Path('short.json').read_text()
+try: trace_lab.export(trace,'uniform',Path('rejected.py'))
+except ValueError: pass
+else: raise AssertionError('rejected rule exported')
+assert not Path('rejected.py').exists()
+trace['rows']['learn']['test']+=1
+try: trace_lab.verify(trace)
+except ValueError: pass
+else: raise AssertionError('changed trace accepted')
 for d in bench.LABELS:
     r=bench.conduct(d,*run_lab.samples(d),0,87)
     print(d,r['score']['accepted'],r['score']['base'],r['score']['trial'],flush=True)
@@ -93,6 +119,21 @@ if '--ui' in sys.argv:
     root=tk.Tk()
     root.withdraw()
     studio=runpy.run_path('studio.pyw')['Studio'](root)
+    view=studio.trace()
+    view.win.withdraw()
+    for kind,path in [('sample',None),('replay',Path('numbered-trace.json')),('text',Path('short.txt'))]:
+        view.start(kind,path)
+        while view.busy:
+            root.update()
+            time.sleep(.01)
+        assert view.ready and len(view.table.get_children())==7
+        assert (str(view.tool['state'])=='normal')==(kind!='text')
+        view.table.selection_set('uniform')
+        view.selected()
+        assert str(view.tool['state'])=='disabled'
+        view.fee.set('1')
+        assert not view.ready
+    view.win.destroy()
     for d in bench.LABELS:
         studio.select(d)
         studio.run()

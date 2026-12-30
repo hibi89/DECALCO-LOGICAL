@@ -51,6 +51,7 @@ class Studio:
         self.button(header,'격자 계산기',lambda:self.show('grid.html')).pack(side='right')
         self.button(header,'문서 재생실',lambda:self.show('cache.html')).pack(side='right',padx=8)
         self.button(header,'자율 연구',self.research,True).pack(side='right')
+        self.button(header,'내 요청 기록',self.trace).pack(side='right',padx=6)
         panel=tk.Frame(root,bg=PAPER,padx=26,pady=16)
         panel.pack(fill='both',expand=True)
         self.panel=panel
@@ -106,6 +107,10 @@ class Studio:
                     padx=10,pady=6,fg=WHITE if primary else INK,activebackground='#c9e7dc',cursor='hand2')
         self.buttons.append(b)
         return b
+
+    def trace(self):
+        from trace_window import Trace
+        return Trace(self.root)
 
     def research(self):
         from research_window import Research

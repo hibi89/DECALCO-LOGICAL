@@ -1,0 +1,712 @@
+[
+ {
+  "record": {
+   "version": 1,
+   "capacity": 4,
+   "fee": 1,
+   "rows": {
+    "learn": {
+     "rule": [
+      "xor",
+      [
+       "or",
+       [
+        "unless",
+        "recent",
+        "pair"
+       ],
+       [
+        "xor",
+        "recent",
+        "recent"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "xor",
+        "quiet",
+        "return"
+       ],
+       [
+        "and",
+        "pair",
+        "hot"
+       ]
+      ]
+     ],
+     "index": 12,
+     "unique": 46,
+     "train": 50,
+     "validation": 11,
+     "keep": true,
+     "test": 26,
+     "accepted": true,
+     "realized": 26
+    },
+    "uniform": {
+     "rule": [
+      "or",
+      [
+       "and",
+       "crowd",
+       "return"
+      ],
+      [
+       "unless",
+       "recent",
+       "crowd"
+      ]
+     ],
+     "index": 0,
+     "unique": 46,
+     "train": 48,
+     "validation": 4,
+     "keep": true,
+     "test": 28,
+     "accepted": true,
+     "realized": 28
+    },
+    "free": {
+     "rule": [
+      "xor",
+      [
+       "or",
+       [
+        "unless",
+        "recent",
+        "pair"
+       ],
+       [
+        "xor",
+        "recent",
+        "recent"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "xor",
+        "quiet",
+        "return"
+       ],
+       [
+        "and",
+        "pair",
+        "hot"
+       ]
+      ]
+     ],
+     "index": 12,
+     "unique": 48,
+     "train": 50,
+     "validation": 11,
+     "keep": true,
+     "test": 26,
+     "accepted": true,
+     "realized": 26
+    },
+    "and": {
+     "rule": [
+      "and",
+      "return",
+      "crowd"
+     ],
+     "index": 0,
+     "unique": 42,
+     "train": 48,
+     "validation": 3,
+     "keep": true,
+     "test": 28,
+     "accepted": true,
+     "realized": 28
+    },
+    "or": {
+     "rule": [
+      "or",
+      "recent",
+      [
+       "unless",
+       [
+        "unless",
+        "return",
+        "pair"
+       ],
+       [
+        "unless",
+        "burst",
+        "pair"
+       ]
+      ]
+     ],
+     "index": 26,
+     "unique": 43,
+     "train": 50,
+     "validation": 11,
+     "keep": true,
+     "test": 26,
+     "accepted": true,
+     "realized": 26
+    },
+    "switch": {
+     "rule": [
+      "or",
+      [
+       "and",
+       "crowd",
+       "return"
+      ],
+      [
+       "unless",
+       "recent",
+       "crowd"
+      ]
+     ],
+     "index": 0,
+     "unique": 38,
+     "train": 48,
+     "validation": 4,
+     "keep": true,
+     "test": 28,
+     "accepted": true,
+     "realized": 28
+    },
+    "atom": {
+     "rule": "return",
+     "index": 7,
+     "unique": 10,
+     "train": 48,
+     "validation": 3,
+     "keep": true,
+     "test": 28,
+     "accepted": true,
+     "realized": 28
+    }
+   },
+   "replays": 48,
+   "lengths": [
+    287,
+    145,
+    184
+   ],
+   "baseline": [
+    284,
+    135,
+    184
+   ]
+  },
+  "reverse": {
+   "learn": [
+    48,
+    15,
+    25
+   ],
+   "uniform": [
+    51,
+    6,
+    25
+   ],
+   "free": [
+    48,
+    15,
+    25
+   ],
+   "and": [
+    51,
+    4,
+    25
+   ],
+   "or": [
+    51,
+    13,
+    25
+   ],
+   "switch": [
+    51,
+    6,
+    25
+   ],
+   "atom": [
+    51,
+    4,
+    25
+   ]
+  }
+ },
+ {
+  "record": {
+   "version": 1,
+   "capacity": 8,
+   "fee": 1,
+   "rows": {
+    "learn": {
+     "rule": [
+      "or",
+      [
+       "unless",
+       "return",
+       [
+        "or",
+        "recent",
+        "near"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "or",
+        "burst",
+        "recent"
+       ],
+       [
+        "and",
+        "burst",
+        "repeat"
+       ]
+      ]
+     ],
+     "index": 20,
+     "unique": 46,
+     "train": 39,
+     "validation": 1,
+     "keep": true,
+     "test": 47,
+     "accepted": true,
+     "realized": 47
+    },
+    "uniform": {
+     "rule": [
+      "or",
+      [
+       "xor",
+       [
+        "or",
+        "recent",
+        "burst"
+       ],
+       [
+        "unless",
+        "repeat",
+        "recent"
+       ]
+      ],
+      "hot"
+     ],
+     "index": 35,
+     "unique": 46,
+     "train": 35,
+     "validation": -1,
+     "keep": false,
+     "test": 48,
+     "accepted": false,
+     "realized": 0
+    },
+    "free": {
+     "rule": [
+      "or",
+      [
+       "unless",
+       "return",
+       [
+        "or",
+        "recent",
+        "near"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "or",
+        "burst",
+        "recent"
+       ],
+       [
+        "and",
+        "burst",
+        "repeat"
+       ]
+      ]
+     ],
+     "index": 20,
+     "unique": 48,
+     "train": 39,
+     "validation": 1,
+     "keep": true,
+     "test": 47,
+     "accepted": true,
+     "realized": 47
+    },
+    "and": {
+     "rule": [
+      "and",
+      "recent",
+      [
+       "or",
+       [
+        "and",
+        "dense",
+        "pair"
+       ],
+       "crowd"
+      ]
+     ],
+     "index": 44,
+     "unique": 42,
+     "train": 35,
+     "validation": -1,
+     "keep": false,
+     "test": 48,
+     "accepted": false,
+     "realized": 0
+    },
+    "or": {
+     "rule": [
+      "or",
+      "recent",
+      [
+       "unless",
+       [
+        "unless",
+        "return",
+        "pair"
+       ],
+       [
+        "unless",
+        "burst",
+        "pair"
+       ]
+      ]
+     ],
+     "index": 26,
+     "unique": 43,
+     "train": 39,
+     "validation": 1,
+     "keep": true,
+     "test": 47,
+     "accepted": true,
+     "realized": 47
+    },
+    "switch": {
+     "rule": [
+      "or",
+      [
+       "and",
+       "crowd",
+       "recent"
+      ],
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "index": 8,
+     "unique": 38,
+     "train": 35,
+     "validation": -2,
+     "keep": false,
+     "test": 48,
+     "accepted": false,
+     "realized": 0
+    },
+    "atom": {
+     "rule": "recent",
+     "index": 0,
+     "unique": 10,
+     "train": 35,
+     "validation": -1,
+     "keep": false,
+     "test": 48,
+     "accepted": false,
+     "realized": 0
+    }
+   },
+   "replays": 80,
+   "lengths": [
+    287,
+    145,
+    184
+   ],
+   "baseline": [
+    266,
+    117,
+    179
+   ]
+  },
+  "reverse": {
+   "learn": [
+    41,
+    -2,
+    47
+   ],
+   "uniform": [
+    37,
+    -3,
+    46
+   ],
+   "free": [
+    41,
+    -2,
+    47
+   ],
+   "and": [
+    37,
+    -3,
+    46
+   ],
+   "or": [
+    41,
+    -2,
+    47
+   ],
+   "switch": [
+    37,
+    -5,
+    46
+   ],
+   "atom": [
+    37,
+    -3,
+    46
+   ]
+  }
+ },
+ {
+  "record": {
+   "version": 1,
+   "capacity": 16,
+   "fee": 1,
+   "rows": {
+    "learn": {
+     "rule": [
+      "xor",
+      [
+       "or",
+       [
+        "unless",
+        "recent",
+        "pair"
+       ],
+       [
+        "xor",
+        "recent",
+        "recent"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "xor",
+        "quiet",
+        "return"
+       ],
+       [
+        "and",
+        "pair",
+        "hot"
+       ]
+      ]
+     ],
+     "index": 12,
+     "unique": 46,
+     "train": 11,
+     "validation": 4,
+     "keep": true,
+     "test": 14,
+     "accepted": true,
+     "realized": 14
+    },
+    "uniform": {
+     "rule": [
+      "or",
+      [
+       "and",
+       "crowd",
+       "quiet"
+      ],
+      [
+       "unless",
+       "near",
+       "crowd"
+      ]
+     ],
+     "index": 3,
+     "unique": 46,
+     "train": 10,
+     "validation": 1,
+     "keep": true,
+     "test": 10,
+     "accepted": true,
+     "realized": 10
+    },
+    "free": {
+     "rule": [
+      "xor",
+      [
+       "or",
+       [
+        "unless",
+        "recent",
+        "pair"
+       ],
+       [
+        "xor",
+        "recent",
+        "recent"
+       ]
+      ],
+      [
+       "xor",
+       [
+        "xor",
+        "quiet",
+        "return"
+       ],
+       [
+        "and",
+        "pair",
+        "hot"
+       ]
+      ]
+     ],
+     "index": 12,
+     "unique": 48,
+     "train": 11,
+     "validation": 4,
+     "keep": true,
+     "test": 14,
+     "accepted": true,
+     "realized": 14
+    },
+    "and": {
+     "rule": [
+      "and",
+      "recent",
+      [
+       "or",
+       [
+        "and",
+        "dense",
+        "pair"
+       ],
+       "crowd"
+      ]
+     ],
+     "index": 44,
+     "unique": 42,
+     "train": 6,
+     "validation": -7,
+     "keep": false,
+     "test": 19,
+     "accepted": false,
+     "realized": 0
+    },
+    "or": {
+     "rule": [
+      "or",
+      "repeat",
+      [
+       "xor",
+       "dense",
+       [
+        "or",
+        "near",
+        "quiet"
+       ]
+      ]
+     ],
+     "index": 32,
+     "unique": 43,
+     "train": 11,
+     "validation": -1,
+     "keep": false,
+     "test": 10,
+     "accepted": false,
+     "realized": 0
+    },
+    "switch": {
+     "rule": [
+      "or",
+      [
+       "and",
+       "crowd",
+       "quiet"
+      ],
+      [
+       "unless",
+       "near",
+       "crowd"
+      ]
+     ],
+     "index": 3,
+     "unique": 38,
+     "train": 10,
+     "validation": 1,
+     "keep": true,
+     "test": 10,
+     "accepted": true,
+     "realized": 10
+    },
+    "atom": {
+     "rule": "quiet",
+     "index": 6,
+     "unique": 10,
+     "train": 10,
+     "validation": 1,
+     "keep": true,
+     "test": 10,
+     "accepted": true,
+     "realized": 10
+    }
+   },
+   "replays": 125,
+   "lengths": [
+    287,
+    145,
+    184
+   ],
+   "baseline": [
+    232,
+    108,
+    141
+   ]
+  },
+  "reverse": {
+   "learn": [
+    11,
+    0,
+    11
+   ],
+   "uniform": [
+    8,
+    2,
+    10
+   ],
+   "free": [
+    11,
+    0,
+    11
+   ],
+   "and": [
+    8,
+    -6,
+    16
+   ],
+   "or": [
+    8,
+    -5,
+    10
+   ],
+   "switch": [
+    8,
+    2,
+    10
+   ],
+   "atom": [
+    8,
+    -3,
+    10
+   ]
+  }
+ }
+]
