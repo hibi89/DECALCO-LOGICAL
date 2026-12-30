@@ -1,0 +1,9 @@
+path,n,capacity,original,join,greedy,overlap,reuse,generated,net,chosen
+043-044/ranks.csv,155,2,177,177,177,177,179,176,1,generated
+043-044/ranks.csv,155,4,159,159,156,156,154,157,-3,reuse
+043-044/ranks.csv,155,8,140,140,137,137,132,132,0,reuse
+043-044/ranks.csv,155,16,87,87,86,86,83,89,-6,reuse
+049/edges.csv,723,2,806,809,803,803,822,814,-11,greedy
+049/edges.csv,723,4,765,766,760,760,764,764,-4,greedy
+049/edges.csv,723,8,671,671,667,666,669,668,-2,overlap
+049/edges.csv,723,16,549,549,549,549,549,549,0,original

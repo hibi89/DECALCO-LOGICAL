@@ -189,6 +189,9 @@ def status(state):
     if 'active' in state:
         import active_lab
         rows[5:5] = active_lab.summary(state['active'])
+    if 'worlds' in state:
+        import worlds
+        rows[5:5] = worlds.summary(state['worlds'])
     return '\n'.join(rows)+'\n'
 
 
@@ -242,6 +245,8 @@ def main(ledger,mode):
             arena.tick(state)
             import active_lab
             active_lab.tick(state)
+            import worlds
+            worlds.tick(state)
             changed = True
     if not changed:
         print('No pending work')
@@ -253,6 +258,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'worlds' in state:
+            import worlds
+            worlds.release(state['worlds'],release)
         if 'active' in state:
             import active_lab
             active_lab.release(state['active'],release)
