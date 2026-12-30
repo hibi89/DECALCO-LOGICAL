@@ -45,6 +45,28 @@ def audit(data,order):
     return misses
 
 
+ARITH=('add','sub','mul','lo','hi','gap')
+
+
+def valid_term(x,depth=0):
+    if isinstance(x,str): return x in FIELDS or (x.startswith('-') and x[1:] in FIELDS)
+    return (depth<4 and type(x)==list and len(x)==3 and x[0] in ARITH
+            and all(valid_term(a,depth+1) for a in x[1:]))
+
+
+def score_term(x,s):
+    if isinstance(x,str): return -s[x[1:]] if x.startswith('-') else s[x]
+    op,a,b=x
+    a,b=score_term(a,s),score_term(b,s)
+    if op=='add': return a+b
+    if op=='sub': return a-b
+    if op=='mul': return a*b
+    if op=='lo': return min(a,b)
+    if op=='hi': return max(a,b)
+    if op=='gap': return abs(a-b)
+    raise ValueError('unrecognized operation')
+
+
 def plan(data,policy):
     tasks=data['tasks']
     cap,window=data['capacity'],data['window']
@@ -76,7 +98,7 @@ def plan(data,policy):
                              unlock=sum(parents[k]-done=={j} for k in remaining),
                              early=-j,recent=sum(cache.index(x)+1 for x in tasks[j] if x in cache),
                              next=sum(x in future for x in after))
-                key=tuple((-1 if op.startswith('-') else 1)*signals[op.lstrip('-')] for op in policy)
+                key=tuple(score_term(op,signals) for op in policy)
                 if best is None or key>best[0]: best=key,j,after,len(tasks[j])-hits
             _,j,cache,extra=best
             order.append(j)
@@ -109,7 +131,7 @@ def main():
     data=payload['case'] if a.replay else payload
     policy=payload['result']['policy'] if a.replay else FIXED
     if (not isinstance(policy,list) or not 1<=len(policy)<=6 or
-        any(type(op)!=str or op not in FIELDS and op not in ['-'+x for x in FIELDS] for op in policy)):
+        not all(valid_term(op) for op in policy)):
         raise ValueError('requires an exported policy or a replay record')
     result=decide(data,policy)
     if a.replay and result!=payload['result']: raise ValueError('record mismatch')
