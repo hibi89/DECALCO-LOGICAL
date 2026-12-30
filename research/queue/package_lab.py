@@ -16,7 +16,7 @@ def build(dest):
     samples=out/'examples'
     samples.mkdir()
     (samples/'history.json').write_bytes((ROOT/'experiments/084/history.json').read_bytes())
-    for f in ('trace_lab.py','trace_window.py','trace_tool.tpl','allocator.py','transfer.py'):
+    for f in ('trace_lab.py','trace_window.py','trace_tool.tpl','allocator.py','transfer.py','reduction.py','witness.py','explain_rule.py'):
         (out/f).write_bytes((HERE/f).read_bytes())
     (out/'chain.html').write_bytes((ROOT/'experiments/080/index.html').read_bytes())
     files=['bench.py','studio.pyw','forge.py','cache_scores.py','cache_audit.py','receipt.py','relation.py','sequence.py','tablecodec.py','LAB.md','run_lab.py']

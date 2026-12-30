@@ -19,7 +19,15 @@ trace=trace_lab.research(g,8,1)
 assert trace['rows']['learn']['realized']==47
 assert trace['rows']['uniform']['test']==48 and not trace['rows']['uniform']['accepted']
 Path('numbered-trace.json').write_text(json.dumps(trace))
+import explain_rule,reduction
+proof=explain_rule.analysis(trace,'learn')
+assert reduction.size(proof['original'])==6 and reduction.size(proof['safe'])==2
+assert proof['challenge']['chain']['first']['original']==20
+assert proof['challenge']['chain']['first']['alternative']==19
+run('trace_lab.py','numbered-trace.json','--replay','--explain')
 run('trace_lab.py','numbered-trace.json','--replay','--export','trace-tool.py')
+import runpy
+assert runpy.run_path('trace-tool.py')['RULE']==proof['safe']
 last=trace_lab.split(g,8,1)[2]['items']
 Path('held.txt').write_text(chr(10).join(map(str,last)))
 observed=json.loads(run('-I','trace-tool.py','held.txt').stdout)
@@ -127,12 +135,17 @@ if '--ui' in sys.argv:
             root.update()
             time.sleep(.01)
         assert view.ready and len(view.table.get_children())==7
+        assert str(view.proof['state'])=='normal'
+        proof_win=view.explain()
+        proof_win.withdraw()
+        proof_win.destroy()
         assert (str(view.tool['state'])=='normal')==(kind!='text')
         view.table.selection_set('uniform')
         view.selected()
         assert str(view.tool['state'])=='disabled'
         view.fee.set('1')
         assert not view.ready
+        assert str(view.proof['state'])=='disabled'
     view.win.destroy()
     for d in bench.LABELS:
         studio.select(d)

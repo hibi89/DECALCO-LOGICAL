@@ -52,6 +52,8 @@ jobs:
           python -B research/queue/check_online.py
           python -B research/queue/check_reuse.py
           python -B research/queue/check_allocator.py
+          python -B research/queue/check_reduction.py
+          python -B research/queue/check_witness.py
           python -B research/queue/check_trace.py
           python -B research/queue/receipt.py experiments/082/numbered.json
           python -B experiments/080/chainproof.py

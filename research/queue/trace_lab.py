@@ -115,7 +115,13 @@ def export(record,method,target):
     root=Path(__file__).resolve().parent
     helper=(root/'cache_audit.py').read_text(encoding='utf8').replace('import forge','ATOMS='+repr(forge.ATOMS)).replace('forge.ATOMS','ATOMS')
     template=(root/'trace_tool.tpl').read_text(encoding='utf8')
-    payload=(record['capacity'],record['fee'],row['rule'])
+    from reduction import reduce_rule
+    reduced=reduce_rule(row['rule'])
+    for case in split(record['groups'],record['capacity'],record['fee']):
+        args=case['items'],case['capacity']
+        if reference(*args,row['rule'])!=reference(*args,reduced):
+            raise ValueError('단축 식의 읽기 위치가 다릅니다.')
+    payload=(record['capacity'],record['fee'],reduced)
     source=helper+'\n'+template.replace('__POLICY__',repr(payload))
     compile(source,str(target),'exec')
     with Path(target).open('x',encoding='utf8') as f: f.write(source)
@@ -130,11 +136,15 @@ if __name__=='__main__':
     p.add_argument('--replay',action='store_true')
     p.add_argument('--method',choices=METHODS,default='learn')
     p.add_argument('--export',type=Path)
+    p.add_argument('--explain',action='store_true')
     args=p.parse_args()
     raw=read(args.input)
     if args.replay: result=verify(json.loads(raw))
     else: result=research(numbered(raw.splitlines()),args.capacity,args.fee)
     print(describe(result))
+    if args.explain:
+        from explain_rule import describe_rule
+        print(describe_rule(result,args.method))
     if args.record:
         with args.record.open('x',encoding='utf8') as f: json.dump(result,f)
     if args.export: export(result,args.method,args.export)

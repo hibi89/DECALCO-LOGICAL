@@ -62,7 +62,9 @@ class Trace:
         self.tool.pack(side='right')
         self.packet=ttk.Button(footer,text='번호 기록 저장',command=lambda:self.save(False),state='disabled')
         self.packet.pack(side='right',padx=6)
-        tk.Label(footer,text='로컬 전용 · 번호 기록에 반복 패턴이 남습니다.',fg=INK,bg=PAPER).pack(side='left')
+        self.proof=ttk.Button(footer,text='규칙과 반례',command=self.explain,state='disabled')
+        self.proof.pack(side='right')
+        tk.Label(footer,text='번호 기록에 반복 패턴이 남습니다.',fg=INK,bg=PAPER).pack(side='left')
         label(textvariable=self.detail)
 
     def clear(self,*args):
@@ -71,6 +73,7 @@ class Trace:
         self.table.delete(*self.table.get_children())
         self.tool.configure(state='disabled')
         self.packet.configure(state='disabled')
+        self.proof.configure(state='disabled')
         self.notice.set('설정을 확인하고 입력을 선택하세요.')
         self.detail.set('')
 
@@ -117,6 +120,7 @@ class Trace:
             self.table.insert('','end',iid=k,values=(name,r['unique'],r['train'],r['validation'],r['test'],
                                                     '연구 후보' if r['accepted'] else 'LRU 유지'))
         self.packet.configure(state='normal')
+        self.proof.configure(state='normal')
         self.table.selection_set('learn')
         self.selected()
 
@@ -125,6 +129,22 @@ class Trace:
         r=self.ready['rows'][self.table.selection()[0]]
         self.tool.configure(state='normal' if r['accepted'] else 'disabled')
         self.detail.set(f"최종 적용 시 절감 {r['realized']}회 · 규칙 {r['rule']}")
+
+    def explain(self):
+        if not self.ready or not self.table.selection(): return
+        from explain_rule import describe_rule
+        from tkinter.scrolledtext import ScrolledText
+        key=self.table.selection()[0]
+        text=describe_rule(self.ready,key)
+        win=tk.Toplevel(self.win)
+        win.title('규칙과 반례  /  '+LABELS[lab.METHODS.index(key)])
+        win.geometry('800x620')
+        body=ScrolledText(win,wrap='word',padx=22,pady=18,bg=PAPER,fg=INK,
+                          font=('Malgun Gothic',11),spacing3=7)
+        body.pack(fill='both',expand=True)
+        body.insert('1.0',text)
+        body.configure(state='disabled')
+        return win
 
     def save(self,tool):
         dest=filedialog.asksaveasfilename(parent=self.win,defaultextension='.py' if tool else '.json')

@@ -1,0 +1,3858 @@
+{
+ "summary": {
+  "eligible": 51,
+  "trials": 59,
+  "refuted": 31,
+  "stopped": {
+   "exhausted": 23,
+   "unresolved": 28
+  },
+  "count": 20,
+  "count_streams": 42,
+  "path": 22,
+  "path_streams": 45,
+  "repeat": 26,
+  "repeat_streams": 64
+ },
+ "cases": [
+  {
+   "original": [
+    "or",
+    "burst",
+    [
+     "xor",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     [
+      "and",
+      "near",
+      "near"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "burst",
+    [
+     "xor",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "near"
+    ]
+   ],
+   "mask": "9445471556129865521919",
+   "seed": 86000820,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "near",
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86000820,
+     "count": 1,
+     "path": 1,
+     "repeat": 1,
+     "example": {
+      "items": [
+       2,
+       4,
+       6,
+       6,
+       7,
+       0,
+       3,
+       3,
+       7,
+       4,
+       5,
+       0,
+       3,
+       1,
+       3,
+       3
+      ],
+      "capacity": 4,
+      "index": 14,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       12,
+       13
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "burst",
+    [
+     "unless",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "pair"
+    ]
+   ],
+   "safe": [
+    "or",
+    "burst",
+    [
+     "unless",
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "pair"
+    ]
+   ],
+   "mask": "82206956202169180069223167",
+   "seed": 86001320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "pair",
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86001320,
+     "count": 1,
+     "path": 1,
+     "repeat": 4,
+     "example": {
+      "items": [
+       4,
+       5,
+       4,
+       4,
+       3,
+       1,
+       3,
+       2,
+       4,
+       4,
+       4
+      ],
+      "capacity": 3,
+      "index": 9,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       8,
+       7
+      ]
+     }
+    },
+    {
+     "guess": [
+      "unless",
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ],
+      "pair"
+     ],
+     "seed": 86001321,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "unless",
+    [
+     "or",
+     "quiet",
+     "crowd"
+    ],
+    "pair"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "return",
+    [
+     "or",
+     [
+      "and",
+      "dense",
+      "recent"
+     ],
+     [
+      "unless",
+      "burst",
+      "near"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "return",
+    [
+     "or",
+     [
+      "and",
+      "dense",
+      "recent"
+     ],
+     [
+      "unless",
+      "burst",
+      "near"
+     ]
+    ]
+   ],
+   "mask": "2478300292009098595264286975",
+   "seed": 86002720,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "return",
+      [
+       "and",
+       "recent",
+       "dense"
+      ]
+     ],
+     "seed": 86002720,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "return",
+    [
+     "and",
+     "recent",
+     "dense"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "return",
+    [
+     "unless",
+     [
+      "xor",
+      "pair",
+      "burst"
+     ],
+     [
+      "and",
+      "repeat",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "return",
+    [
+     "unless",
+     "pair",
+     "burst"
+    ]
+   ],
+   "mask": "3022314587317273019218175",
+   "seed": 86003120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "pair",
+      "return"
+     ],
+     "seed": 86003120,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "pair",
+    "return"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "hot",
+    [
+     "or",
+     [
+      "xor",
+      "return",
+      "return"
+     ],
+     [
+      "or",
+      "crowd",
+      "dense"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "hot",
+    [
+     "or",
+     "crowd",
+     "dense"
+    ]
+   ],
+   "mask": "2918341474934251263",
+   "seed": 86100520,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      "crowd"
+     ],
+     "seed": 86100520,
+     "count": 2,
+     "path": 2,
+     "repeat": 2,
+     "example": {
+      "items": [
+       2,
+       4,
+       2,
+       4,
+       2,
+       0,
+       0,
+       3,
+       1,
+       4,
+       4,
+       2,
+       2
+      ],
+      "capacity": 3,
+      "index": 11,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       7,
+       8
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "hot",
+    [
+     "or",
+     [
+      "xor",
+      "dense",
+      "near"
+     ],
+     [
+      "xor",
+      "dense",
+      "repeat"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "hot",
+    [
+     "or",
+     [
+      "xor",
+      "dense",
+      "near"
+     ],
+     [
+      "xor",
+      "dense",
+      "repeat"
+     ]
+    ]
+   ],
+   "mask": "3022315161526861702025471",
+   "seed": 86100920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "repeat",
+      [
+       "or",
+       "dense",
+       "near"
+      ]
+     ],
+     "seed": 86100920,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       4,
+       9,
+       3,
+       8,
+       4,
+       1,
+       8,
+       7,
+       1,
+       1,
+       4,
+       1,
+       7,
+       9,
+       1,
+       8,
+       5,
+       0,
+       8,
+       1,
+       4,
+       4
+      ],
+      "capacity": 5,
+      "index": 20,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       10,
+       11
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "burst",
+    [
+     "or",
+     [
+      "xor",
+      "return",
+      "quiet"
+     ],
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    "burst",
+    [
+     "or",
+     [
+      "xor",
+      "return",
+      "quiet"
+     ],
+     "crowd"
+    ]
+   ],
+   "mask": "91270920587694964760820677664511",
+   "seed": 86101420,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "crowd",
+      [
+       "xor",
+       "quiet",
+       "return"
+      ]
+     ],
+     "seed": 86101420,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "crowd",
+    [
+     "xor",
+     "quiet",
+     "return"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "hot",
+    [
+     "unless",
+     "dense",
+     [
+      "and",
+      "near",
+      "recent"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "hot",
+    [
+     "unless",
+     "dense",
+     "near"
+    ]
+   ],
+   "mask": "10141670880739065162303369311743",
+   "seed": 86101720,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      "hot"
+     ],
+     "seed": 86101720,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       6,
+       5,
+       2,
+       3,
+       2,
+       0,
+       3,
+       5,
+       2,
+       5,
+       4,
+       4,
+       5,
+       7,
+       4,
+       7,
+       7
+      ],
+      "capacity": 4,
+      "index": 15,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       9,
+       8
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "repeat",
+    [
+     "or",
+     [
+      "or",
+      "quiet",
+      "near"
+     ],
+     [
+      "or",
+      "hot",
+      "near"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "repeat",
+    [
+     "or",
+     "near",
+     [
+      "or",
+      "hot",
+      "quiet"
+     ]
+    ]
+   ],
+   "mask": "2417860862601896679887103",
+   "seed": 86102420,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "near",
+      [
+       "or",
+       "hot",
+       "quiet"
+      ]
+     ],
+     "seed": 86102420,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "near",
+    [
+     "or",
+     "hot",
+     "quiet"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "unless",
+    [
+     "xor",
+     [
+      "and",
+      "return",
+      "near"
+     ],
+     [
+      "or",
+      "quiet",
+      "crowd"
+     ]
+    ],
+    [
+     "and",
+     [
+      "and",
+      "repeat",
+      "dense"
+     ],
+     "burst"
+    ]
+   ],
+   "safe": [
+    "unless",
+    [
+     "or",
+     "quiet",
+     "crowd"
+    ],
+    [
+     "and",
+     "dense",
+     "burst"
+    ]
+   ],
+   "mask": "612489583727139583",
+   "seed": 86200120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "seed": 86200120,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "quiet",
+    "crowd"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "xor",
+    [
+     "or",
+     [
+      "and",
+      "pair",
+      "repeat"
+     ],
+     "burst"
+    ],
+    "dense"
+   ],
+   "safe": [
+    "xor",
+    [
+     "or",
+     [
+      "and",
+      "pair",
+      "repeat"
+     ],
+     "burst"
+    ],
+    "dense"
+   ],
+   "mask": "1395289890788399125949772543",
+   "seed": 86200320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      [
+       "and",
+       "repeat",
+       "near"
+      ]
+     ],
+     "seed": 86200320,
+     "count": 1,
+     "path": 1,
+     "repeat": 3,
+     "example": {
+      "items": [
+       5,
+       7,
+       4,
+       1,
+       2,
+       1,
+       1,
+       0,
+       5,
+       0,
+       8,
+       6,
+       0,
+       3,
+       4,
+       1,
+       0,
+       0,
+       8,
+       7,
+       8,
+       8
+      ],
+      "capacity": 5,
+      "index": 20,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       13,
+       12
+      ]
+     }
+    },
+    {
+     "guess": [
+      "or",
+      "dense",
+      [
+       "and",
+       "repeat",
+       "pair"
+      ]
+     ],
+     "seed": 86200321,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       8,
+       9,
+       8,
+       1,
+       4,
+       8,
+       6,
+       1,
+       6,
+       6,
+       0,
+       3,
+       4,
+       7,
+       9,
+       5,
+       9,
+       6,
+       9,
+       7,
+       9,
+       9
+      ],
+      "capacity": 5,
+      "index": 20,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       14,
+       15
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "xor",
+    [
+     "xor",
+     "recent",
+     [
+      "and",
+      "pair",
+      "dense"
+     ]
+    ],
+    [
+     "xor",
+     [
+      "unless",
+      "hot",
+      "hot"
+     ],
+     [
+      "or",
+      "quiet",
+      "quiet"
+     ]
+    ]
+   ],
+   "safe": [
+    "xor",
+    [
+     "xor",
+     "recent",
+     [
+      "and",
+      "pair",
+      "dense"
+     ]
+    ],
+    "quiet"
+   ],
+   "mask": "263671326661450740752467189494527",
+   "seed": 86200720,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "recent",
+      "quiet"
+     ],
+     "seed": 86200720,
+     "count": 1,
+     "path": 1,
+     "repeat": 1,
+     "example": {
+      "items": [
+       4,
+       2,
+       4,
+       1,
+       5,
+       0,
+       2,
+       2,
+       0,
+       0,
+       0,
+       0
+      ],
+      "capacity": 3,
+      "index": 10,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "guess": [
+      "xor",
+      "recent",
+      [
+       "xor",
+       "quiet",
+       "burst"
+      ]
+     ],
+     "seed": 86200721,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       6,
+       3,
+       4,
+       7,
+       5,
+       5,
+       7,
+       1,
+       3,
+       1,
+       7,
+       7,
+       1,
+       0,
+       7,
+       3,
+       3,
+       3
+      ],
+      "capacity": 4,
+      "index": 16,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       12,
+       11
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "dense",
+     [
+      "xor",
+      "near",
+      "dense"
+     ]
+    ],
+    [
+     "xor",
+     "pair",
+     "repeat"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "unless",
+     "dense",
+     "near"
+    ],
+    [
+     "xor",
+     "pair",
+     "repeat"
+    ]
+   ],
+   "mask": "1488084925588729301486205333759",
+   "seed": 86201820,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      [
+       "xor",
+       "repeat",
+       "pair"
+      ]
+     ],
+     "seed": 86201820,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "dense",
+    [
+     "xor",
+     "repeat",
+     "pair"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "or",
+     [
+      "unless",
+      "hot",
+      "burst"
+     ],
+     [
+      "xor",
+      "recent",
+      "dense"
+     ]
+    ],
+    "hot"
+   ],
+   "safe": [
+    "or",
+    "hot",
+    [
+     "xor",
+     "recent",
+     "dense"
+    ]
+   ],
+   "mask": "81129638414606681704774290567423",
+   "seed": 86201920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "recent",
+      "dense"
+     ],
+     "seed": 86201920,
+     "count": 2,
+     "path": 2,
+     "repeat": 2,
+     "example": {
+      "items": [
+       1,
+       2,
+       0,
+       6,
+       0,
+       0,
+       5,
+       4,
+       7,
+       2,
+       7,
+       4,
+       6,
+       7,
+       7,
+       6,
+       6
+      ],
+      "capacity": 4,
+      "index": 15,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       12,
+       11
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "xor",
+    [
+     "xor",
+     [
+      "unless",
+      "quiet",
+      "recent"
+     ],
+     [
+      "xor",
+      "recent",
+      "repeat"
+     ]
+    ],
+    [
+     "and",
+     [
+      "or",
+      "pair",
+      "near"
+     ],
+     [
+      "and",
+      "pair",
+      "dense"
+     ]
+    ]
+   ],
+   "safe": [
+    "xor",
+    [
+     "xor",
+     "repeat",
+     [
+      "or",
+      "recent",
+      "quiet"
+     ]
+    ],
+    [
+     "and",
+     "pair",
+     "dense"
+    ]
+   ],
+   "mask": "618970029442532307533495039",
+   "seed": 86202020,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "repeat",
+      [
+       "or",
+       "recent",
+       "quiet"
+      ]
+     ],
+     "seed": 86202020,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "xor",
+    "repeat",
+    [
+     "or",
+     "recent",
+     "quiet"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    [
+     "xor",
+     "quiet",
+     [
+      "and",
+      "burst",
+      "repeat"
+     ]
+    ],
+    "quiet"
+   ],
+   "safe": [
+    "unless",
+    "quiet",
+    "burst"
+   ],
+   "mask": "11484809805944760064471291",
+   "seed": 86202420,
+   "cap": null,
+   "steps": [
+    {
+     "guess": "quiet",
+     "seed": 86202420,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": "quiet",
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "xor",
+    [
+     "xor",
+     [
+      "xor",
+      "burst",
+      "quiet"
+     ],
+     "return"
+    ],
+    "repeat"
+   ],
+   "safe": [
+    "xor",
+    [
+     "xor",
+     [
+      "xor",
+      "burst",
+      "quiet"
+     ],
+     "return"
+    ],
+    "repeat"
+   ],
+   "mask": "78580805529552800452637439",
+   "seed": 86300020,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "repeat",
+      [
+       "xor",
+       "quiet",
+       "return"
+      ]
+     ],
+     "seed": 86300020,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       5,
+       8,
+       7,
+       3,
+       3,
+       9,
+       9,
+       7,
+       4,
+       2,
+       7,
+       9,
+       8,
+       3,
+       8,
+       8,
+       5,
+       4,
+       8,
+       8
+      ],
+      "capacity": 5,
+      "index": 18,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       12,
+       13
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "unless",
+    [
+     "or",
+     [
+      "unless",
+      "pair",
+      "burst"
+     ],
+     [
+      "xor",
+      "quiet",
+      "hot"
+     ]
+    ],
+    [
+     "or",
+     "pair",
+     "burst"
+    ]
+   ],
+   "safe": [
+    "unless",
+    [
+     "or",
+     [
+      "unless",
+      "pair",
+      "burst"
+     ],
+     [
+      "xor",
+      "quiet",
+      "hot"
+     ]
+    ],
+    [
+     "or",
+     "pair",
+     "burst"
+    ]
+   ],
+   "mask": "162302917540892116808979670032127",
+   "seed": 86300320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "unless",
+      [
+       "xor",
+       "hot",
+       "quiet"
+      ],
+      "pair"
+     ],
+     "seed": 86300320,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "unless",
+    [
+     "xor",
+     "hot",
+     "quiet"
+    ],
+    "pair"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "unless",
+    "crowd",
+    [
+     "and",
+     [
+      "or",
+      "pair",
+      "quiet"
+     ],
+     "hot"
+    ]
+   ],
+   "safe": [
+    "unless",
+    "crowd",
+    [
+     "and",
+     [
+      "or",
+      "pair",
+      "quiet"
+     ],
+     "hot"
+    ]
+   ],
+   "mask": "253602384795439373802605809425151",
+   "seed": 86300920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "unless",
+      "crowd",
+      [
+       "and",
+       "hot",
+       "quiet"
+      ]
+     ],
+     "seed": 86300920,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "unless",
+    "crowd",
+    [
+     "and",
+     "hot",
+     "quiet"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "or",
+     [
+      "or",
+      "crowd",
+      "quiet"
+     ],
+     [
+      "xor",
+      "pair",
+      "repeat"
+     ]
+    ],
+    "return"
+   ],
+   "safe": [
+    "or",
+    [
+     "or",
+     [
+      "or",
+      "crowd",
+      "quiet"
+     ],
+     [
+      "xor",
+      "pair",
+      "repeat"
+     ]
+    ],
+    "return"
+   ],
+   "mask": "2918332575728197375",
+   "seed": 86301120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "quiet",
+      [
+       "or",
+       "return",
+       "crowd"
+      ]
+     ],
+     "seed": 86301120,
+     "count": 2,
+     "path": 2,
+     "repeat": 3,
+     "example": {
+      "items": [
+       3,
+       3,
+       0,
+       1,
+       2,
+       2,
+       2
+      ],
+      "capacity": 3,
+      "index": 5,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       5,
+       6
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "unless",
+     [
+      "xor",
+      "quiet",
+      "return"
+     ],
+     [
+      "and",
+      "near",
+      "crowd"
+     ]
+    ],
+    [
+     "xor",
+     "quiet",
+     [
+      "or",
+      "near",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "unless",
+     [
+      "xor",
+      "quiet",
+      "return"
+     ],
+     [
+      "and",
+      "near",
+      "crowd"
+     ]
+    ],
+    [
+     "xor",
+     "quiet",
+     [
+      "or",
+      "near",
+      "burst"
+     ]
+    ]
+   ],
+   "mask": "10276460393038691712162559",
+   "seed": 86301320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "near",
+      [
+       "or",
+       "quiet",
+       "return"
+      ]
+     ],
+     "seed": 86301320,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "xor",
+    "near",
+    [
+     "or",
+     "quiet",
+     "return"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     [
+      "unless",
+      "dense",
+      "recent"
+     ],
+     "dense"
+    ],
+    [
+     "and",
+     [
+      "xor",
+      "hot",
+      "near"
+     ],
+     "burst"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "unless",
+     "dense",
+     "recent"
+    ],
+    [
+     "unless",
+     "burst",
+     "near"
+    ]
+   ],
+   "mask": "81130192714344599476809914831615",
+   "seed": 86301920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      "burst"
+     ],
+     "seed": 86301920,
+     "count": 5,
+     "path": 5,
+     "repeat": 5,
+     "example": {
+      "items": [
+       3,
+       0,
+       7,
+       6,
+       0,
+       3,
+       1,
+       2,
+       6,
+       6,
+       8,
+       7,
+       1,
+       2,
+       6,
+       1,
+       7,
+       7
+      ],
+      "capacity": 5,
+      "index": 16,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       10,
+       9
+      ]
+     }
+    },
+    {
+     "guess": [
+      "or",
+      "burst",
+      [
+       "unless",
+       "dense",
+       "recent"
+      ]
+     ],
+     "seed": 86301921,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       4,
+       8,
+       2,
+       5,
+       4,
+       4,
+       8,
+       3,
+       0,
+       5,
+       1,
+       6,
+       5,
+       1,
+       8,
+       6,
+       0,
+       7,
+       1,
+       8,
+       1,
+       1
+      ],
+      "capacity": 5,
+      "index": 20,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       14,
+       13
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     [
+      "xor",
+      "hot",
+      "crowd"
+     ],
+     "crowd"
+    ],
+    [
+     "and",
+     "recent",
+     [
+      "xor",
+      "recent",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "unless",
+     "crowd",
+     "hot"
+    ],
+    [
+     "xor",
+     "recent",
+     "burst"
+    ]
+   ],
+   "mask": "48423677670126335",
+   "seed": 86302020,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "recent",
+      [
+       "unless",
+       "crowd",
+       "hot"
+      ]
+     ],
+     "seed": 86302020,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "recent",
+    [
+     "unless",
+     "crowd",
+     "hot"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "unless",
+    [
+     "or",
+     [
+      "xor",
+      "burst",
+      "quiet"
+     ],
+     [
+      "unless",
+      "pair",
+      "crowd"
+     ]
+    ],
+    [
+     "unless",
+     [
+      "unless",
+      "hot",
+      "burst"
+     ],
+     "return"
+    ]
+   ],
+   "safe": [
+    "unless",
+    [
+     "or",
+     [
+      "xor",
+      "burst",
+      "quiet"
+     ],
+     [
+      "unless",
+      "pair",
+      "crowd"
+     ]
+    ],
+    [
+     "unless",
+     [
+      "unless",
+      "hot",
+      "burst"
+     ],
+     "return"
+    ]
+   ],
+   "mask": "12089849248561989326524671",
+   "seed": 86302120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "unless",
+      "quiet",
+      "hot"
+     ],
+     "seed": 86302120,
+     "count": 6,
+     "path": 6,
+     "repeat": 7,
+     "example": {
+      "items": [
+       3,
+       2,
+       5,
+       1,
+       1,
+       1
+      ],
+      "capacity": 3,
+      "index": 4,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       5,
+       6
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "crowd",
+    [
+     "or",
+     "near",
+     [
+      "unless",
+      "repeat",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "crowd",
+    [
+     "or",
+     "near",
+     [
+      "unless",
+      "repeat",
+      "burst"
+     ]
+    ]
+   ],
+   "mask": "91431775421540232401222755080959",
+   "seed": 86302320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "repeat",
+      [
+       "or",
+       "near",
+       "crowd"
+      ]
+     ],
+     "seed": 86302320,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "repeat",
+    [
+     "or",
+     "near",
+     "crowd"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "or",
+      "return",
+      "return"
+     ],
+     [
+      "xor",
+      "repeat",
+      "hot"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "recent",
+    [
+     "xor",
+     "repeat",
+     "hot"
+    ]
+   ],
+   "mask": "10143684007115278592077060690175",
+   "seed": 86400520,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "xor",
+      "repeat",
+      "hot"
+     ],
+     "seed": 86400520,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "xor",
+    "repeat",
+    "hot"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "unless",
+      "hot",
+      "dense"
+     ],
+     [
+      "xor",
+      "repeat",
+      "hot"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "unless",
+      "hot",
+      "dense"
+     ],
+     [
+      "xor",
+      "repeat",
+      "hot"
+     ]
+    ]
+   ],
+   "mask": "10143847516924135489053625602303",
+   "seed": 86400720,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "repeat",
+      "hot"
+     ],
+     "seed": 86400720,
+     "count": 0,
+     "path": 1,
+     "repeat": 1,
+     "example": {
+      "items": [
+       5,
+       5,
+       1,
+       5,
+       0,
+       4,
+       1,
+       6,
+       6,
+       4,
+       6,
+       6,
+       0,
+       4,
+       5,
+       5
+      ],
+      "capacity": 4,
+      "index": 14,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       9,
+       8
+      ]
+     }
+    },
+    {
+     "guess": [
+      "and",
+      "recent",
+      [
+       "or",
+       "repeat",
+       "hot"
+      ]
+     ],
+     "seed": 86400721,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "and",
+    "recent",
+    [
+     "or",
+     "repeat",
+     "hot"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "xor",
+      "quiet",
+      "burst"
+     ],
+     [
+      "xor",
+      "quiet",
+      "pair"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "xor",
+      "quiet",
+      "burst"
+     ],
+     [
+      "xor",
+      "quiet",
+      "pair"
+     ]
+    ]
+   ],
+   "mask": "10143688842744193609698327318783",
+   "seed": 86400820,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "and",
+      "recent",
+      [
+       "or",
+       "pair",
+       "quiet"
+      ]
+     ],
+     "seed": 86400820,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "and",
+    "recent",
+    [
+     "or",
+     "pair",
+     "quiet"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "and",
+      "hot",
+      "dense"
+     ],
+     "repeat"
+    ]
+   ],
+   "safe": [
+    "and",
+    "recent",
+    [
+     "or",
+     [
+      "and",
+      "hot",
+      "dense"
+     ],
+     "repeat"
+    ]
+   ],
+   "mask": "10163646094924466879653891330303",
+   "seed": 86400920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": "repeat",
+     "seed": 86400920,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": "repeat",
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "unless",
+     "near",
+     [
+      "and",
+      "pair",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "unless",
+    "near",
+    [
+     "and",
+     "pair",
+     "burst"
+    ]
+   ],
+   "mask": "15211811435169632278221846147327",
+   "seed": 86401120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": "near",
+     "seed": 86401120,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": "near",
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "hot",
+    [
+     "or",
+     [
+      "or",
+      "near",
+      "quiet"
+     ],
+     [
+      "or",
+      "dense",
+      "recent"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "hot",
+    [
+     "or",
+     "recent",
+     [
+      "or",
+      "dense",
+      "quiet"
+     ]
+    ]
+   ],
+   "mask": "261982498434204387512870428792575",
+   "seed": 86401420,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "and",
+      "hot",
+      [
+       "or",
+       "recent",
+       "quiet"
+      ]
+     ],
+     "seed": 86401420,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "and",
+    "hot",
+    [
+     "or",
+     "recent",
+     "quiet"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "and",
+    "repeat",
+    [
+     "or",
+     "quiet",
+     [
+      "or",
+      "burst",
+      "burst"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "repeat",
+    [
+     "or",
+     "quiet",
+     "burst"
+    ]
+   ],
+   "mask": "91299581235375516914196091032319",
+   "seed": 86401520,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "and",
+      "repeat",
+      "quiet"
+     ],
+     "seed": 86401520,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       5,
+       0,
+       3,
+       3,
+       7,
+       0,
+       3,
+       5,
+       6,
+       6,
+       7,
+       5,
+       0,
+       2,
+       6,
+       6,
+       6
+      ],
+      "capacity": 4,
+      "index": 15,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       9,
+       10
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "and",
+    "repeat",
+    [
+     "and",
+     "quiet",
+     "dense"
+    ]
+   ],
+   "safe": [
+    "and",
+    "repeat",
+    [
+     "and",
+     "quiet",
+     "dense"
+    ]
+   ],
+   "mask": "254186308361954038653751018705663",
+   "seed": 86402320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "and",
+      "repeat",
+      "dense"
+     ],
+     "seed": 86402320,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       7,
+       4,
+       5,
+       5,
+       1,
+       3,
+       1,
+       3,
+       0,
+       0,
+       7,
+       2,
+       7,
+       2,
+       0,
+       6,
+       0,
+       0
+      ],
+      "capacity": 4,
+      "index": 16,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       14,
+       13
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "and",
+    "recent",
+    [
+     "xor",
+     "repeat",
+     [
+      "unless",
+      "dense",
+      "quiet"
+     ]
+    ]
+   ],
+   "safe": [
+    "and",
+    "recent",
+    [
+     "xor",
+     "repeat",
+     [
+      "unless",
+      "dense",
+      "quiet"
+     ]
+    ]
+   ],
+   "mask": "91273322121777829579110301364475",
+   "seed": 86402620,
+   "cap": null,
+   "steps": [
+    {
+     "guess": "repeat",
+     "seed": 86402620,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": "repeat",
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "916973344381622137938170111",
+   "seed": 86500120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "burst",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86500120,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       6,
+       7,
+       0,
+       5,
+       1,
+       8,
+       4,
+       2,
+       7,
+       8,
+       4,
+       4,
+       4,
+       7,
+       7,
+       9,
+       8,
+       2,
+       7,
+       6,
+       4,
+       4
+      ],
+      "capacity": 5,
+      "index": 20,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       18,
+       17
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "hot"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "hot"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "310089474658693213522417919",
+   "seed": 86501120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "hot",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86501120,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       4,
+       1,
+       4,
+       0,
+       1,
+       3,
+       3,
+       5,
+       1,
+       3,
+       0,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "index": 11,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       9,
+       8
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "repeat"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "repeat"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "467288356152731222071505663",
+   "seed": 86501320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "repeat",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86501320,
+     "count": 2,
+     "path": 2,
+     "repeat": 3,
+     "example": {
+      "items": [
+       2,
+       4,
+       3,
+       4,
+       2,
+       5,
+       4,
+       7,
+       3,
+       9,
+       7,
+       7,
+       5,
+       6,
+       9,
+       5,
+       3,
+       2,
+       9,
+       9
+      ],
+      "capacity": 5,
+      "index": 18,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       11,
+       10
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "recent"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "recent"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "997111558911",
+   "seed": 86502120,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "recent",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86502120,
+     "count": 0,
+     "path": 2,
+     "repeat": 3,
+     "example": {
+      "items": [
+       0,
+       2,
+       1,
+       0,
+       0,
+       1,
+       1,
+       5,
+       2,
+       5,
+       2,
+       4,
+       1,
+       1
+      ],
+      "capacity": 3,
+      "index": 12,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       8,
+       7
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "1090451090193124271690928383",
+   "seed": 86502920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "unless",
+      "quiet",
+      [
+       "unless",
+       "crowd",
+       "burst"
+      ]
+     ],
+     "seed": 86502920,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "unless",
+    "quiet",
+    [
+     "unless",
+     "crowd",
+     "burst"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "repeat",
+    [
+     "or",
+     [
+      "or",
+      "repeat",
+      "return"
+     ],
+     [
+      "and",
+      "quiet",
+      "hot"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "or",
+     "repeat",
+     "return"
+    ],
+    [
+     "and",
+     "quiet",
+     "hot"
+    ]
+   ],
+   "mask": "10163487724903507023224060571903",
+   "seed": 86600720,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "repeat",
+      "return"
+     ],
+     "seed": 86600720,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "repeat",
+    "return"
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "repeat",
+    [
+     "or",
+     "crowd",
+     [
+      "or",
+      "quiet",
+      "hot"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "repeat",
+    [
+     "or",
+     "crowd",
+     [
+      "or",
+      "quiet",
+      "hot"
+     ]
+    ]
+   ],
+   "mask": "9421530455238169343",
+   "seed": 86600920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "seed": 86600920,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       1,
+       4,
+       3,
+       2,
+       4,
+       2,
+       0,
+       3,
+       2,
+       2
+      ],
+      "capacity": 3,
+      "index": 8,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       7,
+       8
+      ]
+     }
+    },
+    {
+     "guess": [
+      "or",
+      "repeat",
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86600921,
+     "count": 0,
+     "path": 0,
+     "repeat": 1,
+     "example": {
+      "items": [
+       4,
+       1,
+       1,
+       3,
+       4,
+       3,
+       2,
+       0,
+       4,
+       2,
+       1,
+       4,
+       1,
+       1
+      ],
+      "capacity": 3,
+      "index": 12,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       7,
+       8
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "return",
+    [
+     "or",
+     "dense",
+     [
+      "or",
+      "burst",
+      "crowd"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "return",
+    [
+     "or",
+     "dense",
+     [
+      "or",
+      "burst",
+      "crowd"
+     ]
+    ]
+   ],
+   "mask": "10141204801836103419175616043775",
+   "seed": 86601520,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      [
+       "or",
+       "return",
+       "crowd"
+      ]
+     ],
+     "seed": 86601520,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "dense",
+    [
+     "or",
+     "return",
+     "crowd"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "hot",
+    [
+     "or",
+     [
+      "or",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "quiet",
+      "repeat"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "hot",
+    [
+     "or",
+     [
+      "or",
+      "crowd",
+      "near"
+     ],
+     [
+      "unless",
+      "quiet",
+      "repeat"
+     ]
+    ]
+   ],
+   "mask": "12393906226109274879",
+   "seed": 86601920,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "quiet",
+      "crowd"
+     ],
+     "seed": 86601920,
+     "count": 5,
+     "path": 5,
+     "repeat": 6,
+     "example": {
+      "items": [
+       0,
+       3,
+       2,
+       4,
+       4,
+       4
+      ],
+      "capacity": 3,
+      "index": 4,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       5,
+       6
+      ]
+     }
+    },
+    {
+     "guess": [
+      "or",
+      "near",
+      [
+       "or",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86601921,
+     "count": 0,
+     "path": 0,
+     "repeat": 2,
+     "example": {
+      "items": [
+       3,
+       4,
+       1,
+       2,
+       3,
+       2,
+       8,
+       4,
+       5,
+       7,
+       1,
+       8,
+       8,
+       7,
+       1,
+       6,
+       0,
+       5,
+       8,
+       8
+      ],
+      "capacity": 5,
+      "index": 18,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       13,
+       14
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    "burst",
+    [
+     "or",
+     [
+      "unless",
+      "return",
+      "quiet"
+     ],
+     [
+      "or",
+      "crowd",
+      "quiet"
+     ]
+    ]
+   ],
+   "safe": [
+    "or",
+    "burst",
+    [
+     "or",
+     "quiet",
+     [
+      "or",
+      "return",
+      "crowd"
+     ]
+    ]
+   ],
+   "mask": "612489601033624319",
+   "seed": 86602320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "quiet",
+      [
+       "or",
+       "return",
+       "crowd"
+      ]
+     ],
+     "seed": 86602320,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "quiet",
+    [
+     "or",
+     "return",
+     "crowd"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    "recent",
+    [
+     "xor",
+     [
+      "and",
+      "hot",
+      "dense"
+     ],
+     "return"
+    ]
+   ],
+   "safe": [
+    "or",
+    "recent",
+    [
+     "xor",
+     [
+      "and",
+      "hot",
+      "dense"
+     ],
+     "return"
+    ]
+   ],
+   "mask": "38290733639070463",
+   "seed": 86602620,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "recent",
+      [
+       "xor",
+       "hot",
+       "return"
+      ]
+     ],
+     "seed": 86602620,
+     "count": 1,
+     "path": 1,
+     "repeat": 1,
+     "example": {
+      "items": [
+       6,
+       3,
+       7,
+       5,
+       7,
+       3,
+       7,
+       8,
+       0,
+       9,
+       1,
+       9,
+       5,
+       2,
+       1,
+       4,
+       6,
+       7,
+       7
+      ],
+      "capacity": 5,
+      "index": 17,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       14,
+       15
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "hot"
+    ],
+    [
+     "unless",
+     "dense",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "hot"
+    ],
+    "dense"
+   ],
+   "mask": "162259985865019052773885333134075",
+   "seed": 86700220,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "dense",
+      "hot"
+     ],
+     "seed": 86700220,
+     "count": 3,
+     "path": 3,
+     "repeat": 3,
+     "example": {
+      "items": [
+       4,
+       7,
+       6,
+       5,
+       5,
+       3,
+       0,
+       0,
+       4,
+       4,
+       4,
+       4
+      ],
+      "capacity": 4,
+      "index": 10,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       11,
+       10
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "dense",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    "dense"
+   ],
+   "mask": "16925709486474840239962879",
+   "seed": 86700620,
+   "cap": null,
+   "steps": [
+    {
+     "guess": "dense",
+     "seed": 86700620,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": "dense",
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "burst",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "burst",
+     "crowd"
+    ]
+   ],
+   "mask": "258623009599189474709703935971583",
+   "seed": 86701020,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "and",
+      "pair",
+      [
+       "or",
+       "burst",
+       "crowd"
+      ]
+     ],
+     "seed": 86701020,
+     "count": 1,
+     "path": 1,
+     "repeat": 2,
+     "example": {
+      "items": [
+       2,
+       3,
+       4,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1
+      ],
+      "capacity": 3,
+      "index": 7,
+      "admit": [
+       true,
+       false
+      ],
+      "reads": [
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "guess": [
+      "or",
+      "burst",
+      [
+       "and",
+       "pair",
+       "crowd"
+      ]
+     ],
+     "seed": 86701021,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "or",
+    "burst",
+    [
+     "and",
+     "pair",
+     "crowd"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "burst"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "2635043633622831895882432255",
+   "seed": 86701320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "unless",
+      "quiet",
+      [
+       "unless",
+       "crowd",
+       "burst"
+      ]
+     ],
+     "seed": 86701320,
+     "count": 0,
+     "path": 0,
+     "repeat": 0,
+     "example": null
+    }
+   ],
+   "guess": [
+    "unless",
+    "quiet",
+    [
+     "unless",
+     "crowd",
+     "burst"
+    ]
+   ],
+   "stop": "unresolved"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "467552208922402895750426879",
+   "seed": 86702320,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "pair",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86702320,
+     "count": 2,
+     "path": 2,
+     "repeat": 2,
+     "example": {
+      "items": [
+       2,
+       5,
+       1,
+       3,
+       1,
+       2,
+       5,
+       3,
+       3,
+       3
+      ],
+      "capacity": 3,
+      "index": 8,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       7,
+       6
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  },
+  {
+   "original": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "safe": [
+    "or",
+    [
+     "and",
+     "crowd",
+     "pair"
+    ],
+    [
+     "unless",
+     "quiet",
+     "crowd"
+    ]
+   ],
+   "mask": "316738722599242889074241791",
+   "seed": 86703020,
+   "cap": null,
+   "steps": [
+    {
+     "guess": [
+      "or",
+      "pair",
+      [
+       "unless",
+       "quiet",
+       "crowd"
+      ]
+     ],
+     "seed": 86703020,
+     "count": 3,
+     "path": 3,
+     "repeat": 3,
+     "example": {
+      "items": [
+       6,
+       5,
+       3,
+       1,
+       8,
+       7,
+       6,
+       2,
+       3,
+       3,
+       2,
+       8,
+       7,
+       8,
+       1,
+       3,
+       4,
+       2,
+       2,
+       2
+      ],
+      "capacity": 5,
+      "index": 18,
+      "admit": [
+       false,
+       true
+      ],
+      "reads": [
+       13,
+       12
+      ]
+     }
+    }
+   ],
+   "guess": null,
+   "stop": "exhausted"
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[085 · 동등한 단축 식 찾기](experiments/085/) · [086 · 판단 차이를 드러내는 요청 만들기](experiments/086/) · [실험실 v7 · 규칙과 반례](research/queue/LAB.md)
+
 [083 · 실험 방식 배정](experiments/083/) · [084 · 공개 기록에 이식](experiments/084/) · [실험실 v6 · 텍스트 한 파일로 시험](research/queue/LAB.md)
 
 [082 · 같은 판단을 다시 계산하지 않으면](experiments/082/) · [피터의 실험실 v5 · 번호 검산](research/queue/LAB.md)
