@@ -20,7 +20,7 @@ TIPS={
     'grid':'격자 방문 위치를 문서로 봅니다. 87번과 빈 격자를 비교하고 같은 경로에서 보관 규칙을 시험합니다.',
     'sequence':'정수 JSON 배열 두 개를 선택하세요. 압축한 뒤 모든 값이 복원되는지 확인합니다.',
     'table':'서로 다른 CSV 두 개를 선택하세요. 계산한 식으로 압축하고 원본 바이트를 확인합니다.',
-    'formula':'두 CSV에 같은 이름의 정수 열이 필요합니다. 평가용 표의 앞 절반에서 보류 조건을 찾고 뒤 절반으로 검산합니다.'
+    'formula':'두 CSV에 같은 이름의 정수 열이 필요합니다. 평가 행을 섞고 절반에서 보류 조건을 찾은 뒤 나머지로 검산합니다.'
 }
 
 
@@ -49,6 +49,7 @@ class Studio:
         tk.Label(header,text='DECALCO  /  실험실',fg=WHITE,bg=INK,font=('Malgun Gothic',17,'bold')).pack(side='left')
         self.button(header,'격자 계산기',lambda:self.show('grid.html')).pack(side='right')
         self.button(header,'문서 재생실',lambda:self.show('cache.html')).pack(side='right',padx=8)
+        self.button(header,'자율 연구',self.research,True).pack(side='right')
         panel=tk.Frame(root,bg=PAPER,padx=26,pady=16)
         panel.pack(fill='both',expand=True)
         self.panel=panel
@@ -102,6 +103,10 @@ class Studio:
                     padx=10,pady=6,fg=WHITE if primary else INK,activebackground='#c9e7dc',cursor='hand2')
         self.buttons.append(b)
         return b
+
+    def research(self):
+        from research_window import Research
+        return Research(self.root)
 
     def show(self,name):
         webbrowser.open((bench.ROOT/name).as_uri())

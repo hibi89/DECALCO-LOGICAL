@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[079 · 연산 상속과 같은 예산의 무작위 비교](experiments/079/) · [피터의 실험실 v3 · 자율 연구와 내 작업 검산](research/queue/LAB.md)
+
 [077 · 문제와 해법을 함께 만들기](experiments/077/) · [078 · 실패한 규칙의 구간 재사용](experiments/078/) · [로컬 생성기 사용법](research/queue/LAB.md)
 
 [076 · 예측이 갈리는 격자를 먼저 골라 시험하기](experiments/076/)

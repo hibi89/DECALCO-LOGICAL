@@ -1,8 +1,17 @@
 # 피터의 실험실
 
-## 문제를 스스로 만드는 실험 077·078
+## 자율 연구 077·078·079
 
-압축을 푼 폴더에서 Python 3.11 이상으로 실행한다. 이 기능은 명령줄에서 쓴다.
+Python 3.11 이상과 Tk가 설치된 PC에서 ZIP을 모두 풀고 studio.pyw를 연다. 상단의 **자율 연구**를 누른다. 이 프로그램은 인터넷에 연결하지 않는다.
+
+1. **새 연구**에서 새 폴더의 이름을 정한다. 첫 회차는 연산을 만들고 두 번째부터 재사용 효과를 잰다. 한 번에 1~100회를 선택한다. **회차 끝나면 중지**를 누르면 진행 중인 회차를 저장하고 멈춘다.
+2. **이어서 연구**에서 번호 폴더가 모여 있는 상위 폴더를 선택한다. 직전 한 회차의 입력과 결과를 재생하고 앞 기록과의 연결을 대조한다. 이 기능은 v3부터 만든 폴더를 지원한다. 같은 시드와 코드로 다시 시작하면 같은 결과를 얻는다. GitHub와 로컬의 장부는 별개다.
+3. **내 작업 검산**으로 examples/tasks.json이나 같은 형식의 작업 목록을 연다. 마지막 회차에서 재사용한 연산을 다섯 대조군과 비교한다. 한 번의 검산은 수동 비교이며, 새 입력을 다음 학습에 사용하거나 외부로 보내지 않는다. 처음 실험을 연 경우에는 기존 연구 폴더를 먼저 선택한다.
+4. **검산 기록 저장**으로 저장한 파일은 입력을 포함한다. `python -B planner.py 파일명.json --replay`로 순서와 비용을 대조한다. 미지의 입력에서 이득이 난다는 보장은 없다.
+
+## 명령줄
+
+이전에 중지한 연구는 `python -B -X utf8 make_questions.py session --resume --rounds 2`로 재개한다. `python -B -X utf8 try_rule.py session examples/tasks.json --record my-check.json`은 화면의 검산과 같다. operation.json에는 학습과 검증 내역, checkpoint.json에는 회차 전후의 인계 자료가 있다. 연산 검증 기준을 넘으면 learned_priority.py가 생성된다.
 
 1. `python -B -X utf8 make_questions.py session --rounds 3`으로 새 폴더에 실험 세 번을 이어서 생성한다. GitHub와 같은 시작 시드에서 재현한다. 각 번호 폴더의 result.md는 요약, question.json은 후보와 반례, fragments.json은 구간 조합 시험이다. 같은 이름의 기존 폴더는 덮어쓰지 않는다.
 2. `python -B planner.py session/1/plan-replay.json --replay`로 첫 회차의 최악 사례를 다시 계산한다. 자료가 부족하면 기록을 만들지 않는다. 두 검증 묶음을 통과한 경우에만 task_planner.py 또는 window_planner.py를 내보낸다.

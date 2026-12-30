@@ -17,7 +17,7 @@ def build(dest):
     samples.mkdir()
     files=['bench.py','studio.pyw','forge.py','relation.py','sequence.py','tablecodec.py','LAB.md','run_lab.py']
     for f in files: (out/f).write_bytes((HERE/f).read_bytes())
-    for f in ('planner.py','splice.py','worlds.py','recombine.py','make_questions.py'):
+    for f in ('planner.py','splice.py','worlds.py','recombine.py','make_questions.py','operators.py','research_window.py','try_rule.py'):
         (out/f).write_bytes((HERE/f).read_bytes())
     from check_splice import testsets
     from check_worlds import LOCKED

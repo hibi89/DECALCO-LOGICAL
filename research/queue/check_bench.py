@@ -43,6 +43,18 @@ assert forge.replay(new['evidence'])['saving']>0
 print('feedback',new['prior_savings'],new['score'])
 run('-I','repair.py','examples/cache.json','--record','proof.json')
 run('make_questions.py','session','--rounds','2')
+run('make_questions.py','split','--rounds','1')
+run('make_questions.py','split','--resume','--rounds','1')
+for item in Path('session/2').iterdir():
+    assert item.read_bytes()==(Path('split/2')/item.name).read_bytes(),item
+run('planner.py','session/2/operation-replay.json','--replay')
+run('try_rule.py','session','examples/tasks.json','--record','probe.json')
+run('planner.py','probe.json','--replay')
+Path('split/2/operation.json').write_text('null')
+try: run('make_questions.py','split','--resume','--rounds','1')
+except subprocess.CalledProcessError: pass
+else: raise AssertionError('changed record accepted')
+assert not Path('split/3').exists()
 run('planner.py','session/1/plan-replay.json','--replay')
 run('planner.py','session/2/plan-replay.json','--replay')
 first=json.loads(Path('session/1/question.json').read_bytes())
@@ -73,6 +85,22 @@ if '--ui' in sys.argv:
             time.sleep(.01)
         assert studio.report['domain']==d and studio.record['state']=='normal'
         assert (studio.export['state']=='normal')==studio.report['score']['accepted']
+    pane=studio.research()
+    pane.win.withdraw()
+    pane.count.set('1')
+    for resume in (False,True):
+        pane.start(Path('ui-session'),resume)
+        while pane.running:
+            root.update()
+            time.sleep(.01)
+    assert Path('ui-session/2/operation.json').read_bytes()==Path('session/2/operation.json').read_bytes()
+    assert pane.again['state']=='normal'
+    pane.start(Path('ui-session'),False,Path('examples/tasks.json'))
+    while pane.running:
+        root.update()
+        time.sleep(.01)
+    assert pane.payload==json.loads(Path('probe.json').read_bytes()) and pane.save['state']=='normal'
+    pane.close()
     root.destroy()
     print('hidden UI passed')
 """
@@ -84,4 +112,4 @@ if __name__=='__main__':
         with zipfile.ZipFile(package_lab.archive(package_lab.build(out))) as z:
             z.extractall(temp/'clean')
         subprocess.run([sys.executable,'-I','-B','-X','utf8','-c',CHECK,*sys.argv[1:]],
-                       cwd=temp/'clean'/out.name,check=True,timeout=110)
+                       cwd=temp/'clean'/out.name,check=True,timeout=220)

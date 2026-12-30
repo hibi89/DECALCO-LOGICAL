@@ -196,6 +196,9 @@ def status(state):
     if 'recombine' in state:
         import recombine
         rows[5:5] = recombine.summary(state['recombine'])
+    if 'operators' in state:
+        import operators
+        rows[5:5] = operators.summary(state['operators'])
     if 'cadence' in state:
         rows[5:5] = cadence.summary(state['cadence'])
     return '\n'.join(rows)+'\n'
@@ -258,6 +261,8 @@ def main(ledger,mode):
             worlds.tick(state)
             import recombine
             recombine.tick(state)
+            import operators
+            operators.tick(state)
             cadence.record(state,event,hour)
             changed = True
     if not changed:
@@ -270,6 +275,9 @@ def main(ledger,mode):
         release = Path('trial')
         release.mkdir(exist_ok=False)
         probe = state['transfer']['history'][-1]
+        if 'operators' in state:
+            import operators
+            operators.release(state['operators'],release)
         if 'recombine' in state:
             import recombine
             recombine.release(state['recombine'],release)
