@@ -1,0 +1,145 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>데칼코 로지컬 · 실험 재생실</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2ea;color:#172f32;font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:4vw 3vw}header,nav,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;border-top:4px solid;padding-top:12px;font-weight:700;letter-spacing:.08em}h1{font-size:clamp(26px,4vw,43px);letter-spacing:-.045em;margin:30px 0 6px}p{margin:8px 0 18px}button,input,select,label.file{font:inherit;color:inherit;padding:7px 10px;background:white;border:1px solid #bfc9c5;border-radius:6px;max-width:100%}button,select,label.file{cursor:pointer}button:hover,label.file:hover{border-color:#087663}button.main{background:#14584e;color:white}input[type=number]{width:94px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 12px}article{min-width:0;background:#fff;border-radius:12px;padding:clamp(8px,2vw,20px)}canvas{width:100%;display:block;background:#102a30;border-radius:6px;margin:12px 0}strong{display:block;font-size:clamp(18px,3vw,30px)}small{display:block;color:#456061}#slider{width:100%;accent-color:#167863;padding:0}aside{background:#dceae3;padding:16px;margin:18px 0;border-left:4px solid #12695a}footer{margin-top:20px}#msg{color:#9a3414}label{display:inline-flex;gap:6px;align-items:center}#upload{width:180px}summary{cursor:pointer}details{margin:16px 0}code{overflow-wrap:anywhere}
+</style><main>
+<header>DECALCO-LOGICAL <span>실험 재생실　01</span></header>
+<h1>기억 세 곳을 바꾸면 이득일까?</h1>
+<p id="intro"></p>
+<nav><select id="domain" aria-label="문제"><option>격자 순회</option><option>문서 보관</option></select>
+<select id="size" aria-label="격자"><option>13×17</option><option>17×13</option><option>41×81</option><option selected>81×81</option></select>
+<select id="mode" aria-label="후보"><option>87번 배치</option><option>무작위 세 곳</option></select>
+<label>시드<input id="seed" type="number" min="1" max="999999" value="87"></label>
+<label>표시 비용<select id="cost"><option>0</option><option selected>1</option><option>2</option></select></label>
+<select id="omit" aria-label="누락"><option>누락 없음</option><option>첫 표시 누락</option><option>둘째 누락</option><option>셋째 누락</option></select></nav>
+<section><article><b id="a"></b><canvas width="500" height="400" id="left"></canvas><strong id="ca"></strong><small id="da"></small></article>
+<article><b id="b"></b><canvas width="500" height="400" id="right"></canvas><strong id="cb"></strong><small id="db"></small></article></section>
+<nav><button id="play" class="main">재생</button><button id="next">한 걸음</button><button id="jump">첫 차이</button><button id="end">끝까지</button><output id="pos"></output></nav>
+<input type="range" min="1" id="slider" aria-label="재생 위치">
+<aside id="claim"></aside><small id="info"></small>
+<footer><button id="fail">손실 사례 찾기</button><button id="transfer">다른 문제로</button><button id="save">기록 저장</button><label>다시 열기<input type="file" id="upload" accept=".json"></label></footer>
+<p id="msg" role="status"></p>
+<details><summary>비용과 비교 조건</summary>격자는 첫 칸을 포함한 방문 수, 문서는 캐시에서 찾지 못한 횟수에 성공한 표시 쓰기 비용을 더한다. 누락은 쓰기 전 발생한다. 격자 양쪽 모두 긴 변 방향으로 출발한다. 지그재그는 지도를 아는 경우의 참고치다. 문서에서는 합성 요청 96개를 4칸 캐시로 처리한다. 세 문서를 보호해도 모두 보호되면 가장 오래 안 쓴 문서를 내보낸다. 손실 탐색은 현재 시드부터 12개까지 누락 조건을 바꾼다. 탐색 자체의 비용과 실제 지연은 점수에 포함하지 않는다.</details></main>
+<script>
+const $=id=>document.getElementById(id), ids=['domain','size','mode','seed','cost','omit']
+function rng(s){return n=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return Math.floor(s*n/4294967296)}}
+function pick(n,r){let a=[];while(a.length<3){let x=r(n);if(!a.includes(x))a.push(x)}return a}
+function run(v){
+ const [dom,sz,mode,seed,cost,omit]=v,r=rng(seed),drop=a=>a.filter((_,i)=>i+1!==omit)
+ let A,B,marks,w,h,span
+ if(!dom){
+  ;[w,h]=$('size').options[sz].text.split('×').map(Number)
+  const east=w>h,m=Math.min(w,h),n=w*h
+  span=Math.max(w,h)
+  const map=(x,y)=>east?y+w*((h-x)%h):x+w*y
+  marks=drop(mode?pick((m-1)*span,r).map(i=>map(1+i%(m-1),Math.floor(i/(m-1)))):[map(m-1,0),map(m-1,span-1),map(m-2,span-1)])
+  function walk(pins){
+   const cells=new Uint8Array(n),seen=new Uint8Array(n),path=[],counts=[]
+   let x=0,y=0,d=+east,count=0
+   while(count<n&&path.length<64*n){
+    if(path.length===span)for(const p of pins)cells[p]=2
+    let j=x+w*y
+    path.push(j)
+    if(!seen[j]){seen[j]=1;count++}
+    counts.push(count)
+    d=(d+[0,1,3,0][cells[j]])%4;cells[j]=(cells[j]+1)%4
+    x=(x+[0,1,0,-1][d]+w)%w;y=(y+[1,0,-1,0][d]+h)%h
+   }
+   return {path,counts,done:count===n,raw:path.length}
+  }
+  A=walk([]);B=walk(marks)
+ }else{
+  w=12;h=8;span=0
+  marks=drop(mode?pick(12,rng(seed+9)):[0,1,2])
+  const req=Array.from({length:96},()=>r(10)<6?r(3):r(12))
+  function cache(pins){
+   let q=[],path=[],counts=[],miss=0
+   for(let x of req){
+    let i=q.indexOf(x),hit=i>=0
+    if(hit)q.splice(i,1)
+    else{miss++;if(q.length===4)q.splice(Math.max(0,q.findIndex(y=>!pins.includes(y))),1)}
+    q.push(x);path.push([x,hit,q.slice()]);counts.push(miss)
+   }
+   return {path,counts,done:true,raw:miss}
+  }
+  A=cache([]);B=cache(marks)
+ }
+ let split=A.path.findIndex((p,i)=>dom?JSON.stringify(p)!==JSON.stringify(B.path[i]):p!==B.path[i])+1
+ const score=t=>t.done?t.raw:null
+ return {A,B,w,h,span,card:{version:1,v,marks,base:score(A),trial:score(B),total:B.done?B.raw+marks.length*cost:null,split}}
+}
+let R,timer
+function read(){return ids.map(id=>id==='seed'?Math.min(999999,Math.max(1,Math.floor(+$(id).value)||1)):$(id).selectedIndex)}
+function stop(){clearInterval(timer);$('play').textContent='재생';timer=null}
+function paint(id,T,k,pins){
+ let {w,h,span,card:{v}}=R,c=$(id).getContext('2d'),dom=v[0],s=Math.min(490/w,390/h),n=Math.min(k,T.path.length)
+ c.clearRect(0,0,500,400)
+ function dot(p,color,txt){
+  let x=(500-s*w)/2+p%w*s,y=(400-s*h)/2+(dom?Math.floor(p/w):h-1-Math.floor(p/w))*s
+  c.fillStyle=color;c.fillRect(x+.3,y+.3,s-.6,s-.6)
+  if(txt!==undefined){c.fillStyle='#102a30';c.font='bold 20px sans-serif';c.textAlign='center';c.fillText(txt,x+s/2,y+s*.67)}
+ }
+ if(dom){for(let i=0;i<n;i++){let [x,hit]=T.path[i];dot(i,hit?'#73d8bd':'#ffac72',x)}}
+ else{
+  for(let i=0;i<n;i++)dot(T.path[i],'#57bcac')
+  if(k>span)for(let p of pins)dot(p,'#ffac72')
+  dot(T.path[n-1],'white')
+ }
+ return dom?'누적 읽기 '+T.counts[n-1]+' · 보관 '+T.path[n-1][2].join(' '):'방문한 칸 '+T.counts[n-1]+' / '+w*h
+}
+function show(k){
+ const {A,B,card}=R
+ k=Math.max(1,Math.min(k,+$('slider').max));$('slider').value=k
+ $('pos').textContent=k+' / '+$('slider').max
+ $('da').textContent=paint('left',A,k,[])
+ $('db').textContent=paint('right',B,k,card.marks)
+}
+function build(v=read(),k){
+ stop();ids.forEach((id,i)=>{if(i===3)$(id).value=v[i];else $(id).selectedIndex=v[i]})
+ R=run(v);let {A,B,w,h,card:{base,total,split,marks}}=R,d=v[0],diff=total-base
+ $('size').hidden=!!d;$('mode').options[0].text=d?'문서 0·1·2 보호':'87번 배치'
+ $('seed').disabled=!d&&!v[2]
+ $('intro').textContent=d?'같은 요청을 처리하며 어떤 문서를 남길지 비교한다. 주황은 다시 읽기, 숫자는 문서 번호다.':'첫 열을 돈 뒤 주황색 위치에 좌회전을 쓴다. 흰 칸은 현재 위치다.'
+ $('a').textContent=d?'최근 사용 순서 · LRU':'빈 판 · 같은 방향'
+ $('b').textContent=$('mode').selectedOptions[0].text
+ $('ca').textContent='비용 '+base;$('cb').textContent=B.done?'비용 '+total:'미완주 · 상한 도달'
+ $('claim').textContent=(B.done?(diff===0?'동률':diff>0?'후보가 '+diff+' 더 썼다':'후보가 '+(-diff)+' 아꼈다')+'　·　'+B.raw+' + '+marks.length+' × '+v[4]:'방문 '+B.raw+'회에서 중단해 순위 제외')+'　·　첫 차이 '+(split||'없음')
+ $('info').textContent=(d?'보호 문서 '+marks.join(', ')+' · 합성 예제에서 자주 쓰는 번호를 미리 아는 조건':'표시 '+marks.map(x=>'('+x%w+', '+Math.floor(x/w)+')').join(' ')+' · 지그재그 '+w*h+'회')+' · 판본 1'
+ $('msg').textContent='';$('slider').max=Math.max(A.path.length,B.path.length);show(k||split||1)
+}
+ids.forEach(id=>$(id).onchange=()=>build())
+$('slider').oninput=()=>{stop();show(+$('slider').value)}
+$('next').onclick=()=>{stop();show(+$('slider').value+1)}
+$('jump').onclick=()=>{stop();show(R.card.split||1)}
+$('end').onclick=()=>{stop();show(+$('slider').max)}
+$('play').onclick=()=>{
+ if(timer)return stop()
+ const s=$('slider');if(s.value===s.max)show(1)
+ $('play').textContent='정지';timer=setInterval(()=>{show(+s.value+Math.ceil(s.max/300));if(s.value===s.max)stop()},40)
+}
+$('transfer').onclick=()=>{let v=read();v[0]=1-v[0];build(v);$('msg').textContent='세 곳에 개입하는 조건만 옮겼다. 두 문제의 점수 단위는 다르다.'}
+$('fail').onclick=()=>{
+ let v=read()
+ for(let i=0;i<(v[0]||v[2]?12:1);i++)for(let j=1;j<=3;j++){
+  let q=v.slice();q[3]=(v[3]-1+i)%999999+1;q[5]=j
+  let c=run(q).card
+  if(c.total!==null&&c.total>c.base){build(q);$('msg').textContent='손실 사례를 열었다. 누락 없음을 선택해 같은 조건과 비교할 수 있다.';return}
+ }
+ $('msg').textContent='탐색 범위에서 완주한 손실 사례를 찾지 못했다.'
+}
+$('save').onclick=()=>{
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({card:R.card,k:+$('slider').value})],{type:'application/json'}));a.download='decalco.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('upload').onchange=async e=>{
+ try{
+  let f=e.target.files[0];if(!f||f.size>4096)throw Error()
+  let {card,k}=JSON.parse(await f.text()),v=card.v
+  if(!Array.isArray(v)||v.length!==6||!v.every((x,i)=>Number.isInteger(x)&&x>=(i===3?1:0)&&x<=[1,3,1,999999,2,3][i]))throw Error()
+  let t=run(v)
+  if(JSON.stringify(t.card)!==JSON.stringify(card)||!Number.isInteger(k)||k<1||k>Math.max(t.A.path.length,t.B.path.length))throw Error()
+  build(v,k);$('msg').textContent='재계산 결과 일치 · 재생 위치 복원'
+ }catch{$('msg').textContent='판본이나 기록이 일치하지 않아 열지 않았다.'}
+ e.target.value=''
+}
+build()
+</script></html>
