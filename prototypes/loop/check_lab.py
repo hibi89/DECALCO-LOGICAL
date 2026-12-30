@@ -61,17 +61,24 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as tmp:
         original = state()
         page.click("#bad")
         page.set_input_files("#load", path)
-        page.wait_for_function("record && record.a.length === "+str(len(original["a"])))
+        page.locator("#decision").filter(has_text="후보 선택").wait_for()
         assert state() == original
         path.write_text(json.dumps(dict(original, trial=-1)), encoding="utf8")
         page.set_input_files("#load", path)
-        page.wait_for_function("!record && document.getElementById('error').textContent.length>0")
+        page.locator("#error").filter(has_text="다릅니다").wait_for()
         page.click("#demo")
     def mobile():
         page.set_viewport_size({"width":360, "height":800})
         page.locator("#pool").evaluate("e=>e.open=true")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     demo = state()
+    sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"research"/"queue"))
+    from forge import replay as replay_old
+    assert replay_old(demo)["selected"]=="candidate"
+    page.click("#bad")
+    rejected=state()
+    assert replay_old(rejected)["selected"]=="LRU" and rejected["trial"]>rejected["baseline"]
+    page.click("#demo")
     print(demo["r"], demo["pool"][0]["n"], demo["base"], demo["baseline"], demo["trial"],demo["counter"],flush=True)
     assert demo["selected"] == "candidate"
     page.fill("#fee","16")

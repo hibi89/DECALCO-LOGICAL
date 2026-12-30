@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL
 
+[Forge 독립 실험 도구](research/queue/QUICKSTART.md) · [069 규칙 이식과 실제 변경 순서 시험](experiments/069/)
+
 [연구 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md) · [실험 대기열](research/queue/) · [예약 실행 기록](https://github.com/hibi89/DECALCO-LOGICAL/actions/workflows/research.yml)
 
 [문서 실험실 MVP 내려받기](https://github.com/hibi89/DECALCO-LOGICAL/raw/refs/heads/main/prototypes/loop/lab.html) · [068 결과와 반례](experiments/068/) · [최종 설계 2.1](ULTIMATE.md) · [실행 방법](prototypes/loop/) · [067 방향 전환 가설](experiments/067/)

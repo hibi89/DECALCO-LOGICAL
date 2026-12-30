@@ -152,8 +152,10 @@ $('load').onchange=async e=>{
  }catch{put('error','올바른 재생 기록을 선택하세요.')}
 };
 function example(bad){
- const a=bad?'A B C D E E F F G G H H': 'A B C D A B C D X Y Z U V W A B C D';
- $('data').value=Array(12).fill(a).join(' ');$('cap').value=fixed?fixed.c:4;$('seed').value=87;$('fee').value=0;run();
+ const a='A B C D A B C D X Y Z U V W A B C D';
+ const pairs=Array.from({length:36},(_,i)=>'K'+i+' K'+i).join(' ');
+ $('data').value=bad?(fixed?loss(fixed.c,fixed).join(' '):Array(8).fill(a).join(' ')+' '+pairs):Array(12).fill(a).join(' ');
+ $('cap').value=fixed?fixed.c:4;$('seed').value=87;$('fee').value=0;run();
 }
 $('try').onclick=()=>{
  const x=record.counter.join(' ');

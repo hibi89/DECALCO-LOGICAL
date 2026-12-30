@@ -42,6 +42,7 @@ jobs:
           MODE: ${{ inputs.mode || 'next' }}
         run: |
           echo "base=$(git -C ledger rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          python -B research/queue/check_forge.py
           timeout 600 python -B research/queue/run.py ledger "$MODE"
           if test -f report/STATUS.md; then
             cat report/STATUS.md >> "$GITHUB_STEP_SUMMARY"
@@ -49,6 +50,13 @@ jobs:
           else
             echo 'No new records. See logs for replay or empty queue.' >> "$GITHUB_STEP_SUMMARY"
           fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: steps.lab.outputs.changed == 'true'
+        with:
+          name: experimental-rule
+          path: trial/
+          retention-days: 2
+          if-no-files-found: warn
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: steps.lab.outputs.changed == 'true'
         with:

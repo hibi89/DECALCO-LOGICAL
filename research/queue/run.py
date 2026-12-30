@@ -162,6 +162,9 @@ def status(state):
     if 'evolution' in state:
         import evolve
         rows = evolve.summary(state['evolution'])+rows
+    if 'transfer' in state:
+        import transfer
+        rows[5:5] = transfer.summary(state['transfer'])
     return '\n'.join(rows)+'\n'
 
 
@@ -197,12 +200,22 @@ def main(ledger,mode):
         if evolve.tick(state,series,plan.engine['compare'],os.getenv('GITHUB_RUN_ID','local'),
                        int(os.getenv('GITHUB_RUN_NUMBER','0')),os.getenv('GITHUB_SHA','local')):
             state['evolution']['utc'] = datetime.now(timezone.utc).isoformat()
+            import transfer
+            transfer.tick(state)
             changed = True
     if not changed:
         print('No pending work')
         return
     root = Path('report')
     root.mkdir(exist_ok=False)
+    if 'transfer' in state:
+        import forge
+        release = Path('trial')
+        release.mkdir(exist_ok=False)
+        probe = state['transfer']['history'][-1]
+        forge.export(probe['expr'],release/'rule.py')
+        if probe['failure']:
+            (release/'counterexample.json').write_text(json.dumps(probe['failure']),encoding='utf8')
     (root/'state.json').write_text(json.dumps(state,ensure_ascii=False,indent=1),encoding='utf8')
     (root/'STATUS.md').write_text(status(state),encoding='utf8')
     print(status(state)[:650])

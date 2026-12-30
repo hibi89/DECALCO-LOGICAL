@@ -1,5 +1,7 @@
 # DECALCO-LOGICAL · 완성 장면에서 내려온 설계 2.1
 
+2026-12-30 · [Forge](research/queue/QUICKSTART.md)에서 문서에 맞춰 선택한 규칙을 작업 순서와 격자 방문 기록에 이식했다. [069](experiments/069/)에서 코드 변경 이력의 앞뒤 구간 손익이 모두 뒤집혔다. 후보 선정과 사용자의 결정을 분리하고, 실제 문서 요청과 변경 기록의 차이를 검증 과제로 남긴다.
+
 [연구 대기열과 Q1 시험](research/queue/) · [실험 현황](https://github.com/hibi89/DECALCO-LOGICAL/blob/research-state/STATUS.md)
 
 2026-12-30 · [문서 보관 MVP](prototypes/loop/)에서 요청 입력부터 규칙 추출과 다른 입력 재생까지 연결했다. [068](experiments/068/)의 급변 시험에서 긴 이력을 쓰는 전환 방식이 100번 모두 져서, 다음 검증은 진입과 복귀 조건을 분리한다.
